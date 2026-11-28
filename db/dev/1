@@ -2936,6 +2936,7 @@ l:Repot
 l:RasterDraw
 l:Boomerang_Tracker
 l:Eleven
+l:Beam_Research_Toolkit
 l:iota1k
 l:Rokkr
 l:Rigby2D
@@ -2979,7 +2980,6 @@ l:Kye
 l:Optimum
 l:Blakecoin
 l:Deviload
-l:Beam_Research_Toolkit
 l:FriendlyTerminal
 l:Reactotron
 l:TeslaCam_Viewer
@@ -3099,6 +3099,7 @@ l:Tumblr_Downloader_GUI
 l:DataWeave_Studio
 l:OctoShrink
 l:Sourcerer
+l:DDClock
 l:Euphony
 l:Around
 l:Novelist
@@ -3924,6 +3925,7 @@ l:Snakie
 l:Snap_Desk
 l:MiniZinc_IDE
 l:Sonic_Ripper
+l:Alpine_Client
 l:VZT_Flow
 l:Universal_Session_Viewer
 l:PaperDuet
@@ -4032,11 +4034,9 @@ l:Responsively
 l:LibreMerge
 l:Ripes
 l:BibaVPN
-l:DuoDesk
 l:InferencePort_AI
 l:Jacksum
 l:OpenOnyx
-l:Alpine_Client
 l:alttp-zig
 l:Splitlane
 l:Podscape
@@ -4093,6 +4093,7 @@ l:Brewtarget
 l:PillsNative
 l:Restless
 l:Thunderbird_Nightly
+l:DuoDesk
 l:Zalux
 l:OmniPacker
 l:Qv2ray
