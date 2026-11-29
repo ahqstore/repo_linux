@@ -77,7 +77,6 @@ l:Lentigram
 l:Clipaste
 l:Catalyst_Browser
 l:Laigter
-l:Vivi_Music_DE
 l:SSH_Key_Manager
 l:CaretFlow
 l:mosaic
@@ -463,6 +462,7 @@ l:SubCast
 l:OLL
 l:Article.Saver
 l:RHB
+l:Portablr
 l:KeyStore_Explorer
 l:Rimelight
 l:Magnetite
@@ -3099,7 +3099,6 @@ l:tnt
 l:Aktar
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
-l:Cryptocam_Companion
 l:Android-debloater
 l:Knowte
 l:CP2130_Commander
@@ -3131,7 +3130,7 @@ l:SkillVault
 l:DJ_USB_Tkit
 l:iss2000-recomp
 l:Annimate
-l:Beam_Research_Toolkit
+l:Cryptocam_Companion
 l:Vessel_Browser
 l:KOBridge
 l:TikTools
@@ -3800,7 +3799,6 @@ l:SeriousSamClassic-VK
 l:Freelens
 l:doom-ascii
 l:QuickTwitch
-l:Alpine_Client
 l:CoreHunt
 l:unified-communications
 l:grid-apps
@@ -3961,6 +3959,7 @@ l:Y_A_W_N
 l:Spectra_PDF
 l:celPix
 l:Standard_of_Iron
+l:Beam_Research_Toolkit
 l:tldraw_offline_nightly
 l:KCalc
 l:Doriterm
@@ -4177,4 +4176,5 @@ l:PlanCraft
 l:IGdm
 l:DuoDesk
 l:DeepAI
+l:Alpine_Client
 l:Crescat
