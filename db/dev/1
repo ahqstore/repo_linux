@@ -131,6 +131,7 @@ l:Clarity
 l:ECA_Desktop
 l:Factoruide
 l:UmlCraft
+l:Crannia
 l:Calsolo
 l:VivifyScrum
 l:Zoom
@@ -217,6 +218,7 @@ l:Stream_Deck_Emulator
 l:Singlebox
 l:WatchIt
 l:Myanmar.Glyph.Studio
+l:Gridline
 l:PCPanel
 l:Aegis
 l:RegionBool
@@ -352,6 +354,7 @@ l:climaxima
 l:agenda-heritage-generator
 l:Tarahi
 l:Bobix
+l:Friday_Code
 l:Bayesian_SSH
 l:agt
 l:yaya
@@ -376,6 +379,7 @@ l:AtCore
 l:EpixNet
 l:GridcoinResearch
 l:glulxe
+l:Ozgurceizle
 l:jsBudbrainsMarbles
 l:SIGNA
 l:SuperCelik
@@ -412,7 +416,9 @@ l:OpenCompare
 l:Geph
 l:ChipDX
 l:warlock3
+l:Kodare
 l:Packwright
+l:Kurumi
 l:TableCraft
 l:LayerZero
 l:Moonlight_Tizen_Installer
@@ -491,6 +497,7 @@ l:Overte
 l:PocketCasts_Electron
 l:BYDLO
 l:Open_Terminal
+l:Ploq
 l:Gqrx
 l:Turtle-Tracer
 l:Clipper
@@ -778,6 +785,7 @@ l:Skales
 l:cr2xt
 l:Cortask
 l:LiteIDE
+l:Penna
 l:Fraktal
 l:Museeks
 l:Agent_Desktop
@@ -797,6 +805,7 @@ l:Pomodoro
 l:bytepad
 l:Konjugate
 l:DzLinux
+l:PowerWhittle
 l:PREVU
 l:QMPlay2
 l:rimworld-go
@@ -826,6 +835,7 @@ l:blubVolley
 l:SceneForge
 l:streamcapture2
 l:LumaBrowser
+l:Rex_Desk
 l:Shannon_Calculator
 l:ARStack61850
 l:vrchat-scanner
@@ -877,6 +887,7 @@ l:LibreWolf
 l:FH2MP
 l:Gemalaya
 l:Lumitype
+l:Video_Cut
 l:TaratorMusic
 l:windows2usb
 l:Syncative
@@ -1105,6 +1116,7 @@ l:Engclaw
 l:HookshotDownloads
 l:BDSup2Sub
 l:sessiongraph
+l:Vellora
 l:dukto
 l:kimo
 l:Fauxx_Desktop
@@ -1212,6 +1224,7 @@ l:weweChat
 l:Another
 l:DwarfTherapist
 l:Cabal_Desktop_Mini
+l:Picasso
 l:Cloister
 l:claudget
 l:Vegord
@@ -1870,6 +1883,7 @@ l:SSPlot
 l:Barcode-to-PC-server
 l:local-media-server
 l:Stremio_Offline
+l:Hiraku_Setup_Manager
 l:Unified.Auctions.UI
 l:PyroCade
 l:Agora
@@ -2170,6 +2184,7 @@ l:Horizon
 l:LibreGet
 l:Proxmark_Studio
 l:Karpa
+l:limpet
 l:swyh-rs
 l:Rusty_Riffs
 l:dh-to-do
@@ -2287,6 +2302,7 @@ l:sideswapclient
 l:AvantGarde
 l:wxMEdit
 l:Astroffers
+l:GlassTube
 l:devo
 l:tada
 l:Filmulator
@@ -2387,6 +2403,7 @@ l:Fiamy
 l:SigmaSpectra
 l:NimiTV
 l:Domestique
+l:Heins_True_Diyae_Pro
 l:VINYLflowplus
 l:Clearcote_Profile_Manager
 l:Abject
@@ -2833,6 +2850,7 @@ l:Vivi
 l:ZenPod
 l:data-peek
 l:Wowthing_Sync
+l:ArkMD
 l:RedDiamond
 l:LibreDB_Studio
 l:ElDumper
@@ -2895,6 +2913,7 @@ l:SupraFit
 l:Abbon
 l:Widelands
 l:xbased
+l:BeamDeck
 l:Playbox
 l:MetroFuse
 l:avogadroapp
@@ -2936,7 +2955,6 @@ l:Repot
 l:RasterDraw
 l:Boomerang_Tracker
 l:Eleven
-l:Beam_Research_Toolkit
 l:iota1k
 l:Rokkr
 l:Rigby2D
@@ -3081,6 +3099,7 @@ l:tnt
 l:Aktar
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
+l:Cryptocam_Companion
 l:Android-debloater
 l:Knowte
 l:CP2130_Commander
@@ -3112,6 +3131,7 @@ l:SkillVault
 l:DJ_USB_Tkit
 l:iss2000-recomp
 l:Annimate
+l:Beam_Research_Toolkit
 l:Vessel_Browser
 l:KOBridge
 l:TikTools
@@ -3124,7 +3144,6 @@ l:PopDroidCam
 l:SquishPic
 l:ProtoFlow
 l:Self-hosted_Git_Client
-l:Cryptocam_Companion
 l:crow-desktop
 l:Mio_Music
 l:CasterSoundboard
@@ -3244,6 +3263,7 @@ l:Quiver_Launcher
 l:RandMatQuGeA
 l:Wajha
 l:OmnySSH
+l:DozerEncore
 l:UltraScreen
 l:PostyBirb
 l:AWS_SSM_Manager
@@ -3261,6 +3281,7 @@ l:CrossCode_Map_Editor
 l:Open_Recruiter
 l:paint.software
 l:Aria2_Desktop
+l:CircuitMuse
 l:Athas
 l:Maestro
 l:Clutch
@@ -3499,6 +3520,7 @@ l:TRACE_Boardviewer
 l:Punch-Drunk
 l:Querybird
 l:Vayu
+l:Frame
 l:TorrentLinker
 l:Dead_Rising_2_Case_Zero_Xenon_Recomp
 l:Kement
@@ -3557,6 +3579,7 @@ l:Watchdog
 l:Trezor_Suite
 l:Rainbow_Board
 l:Steem_Messenger
+l:J-micx
 l:PKHeX-Avalonia
 l:Circle-Z
 l:whistle-client
@@ -3777,6 +3800,7 @@ l:SeriousSamClassic-VK
 l:Freelens
 l:doom-ascii
 l:QuickTwitch
+l:Alpine_Client
 l:CoreHunt
 l:unified-communications
 l:grid-apps
@@ -3925,7 +3949,6 @@ l:Snakie
 l:Snap_Desk
 l:MiniZinc_IDE
 l:Sonic_Ripper
-l:Alpine_Client
 l:VZT_Flow
 l:Universal_Session_Viewer
 l:PaperDuet
@@ -4019,6 +4042,7 @@ l:RetireePlan
 l:er-save-manager
 l:Dendro
 l:lpm
+l:MuseLink
 l:perl-executing-browser
 l:Kitab
 l:Loaderly
@@ -4093,7 +4117,6 @@ l:Brewtarget
 l:PillsNative
 l:Restless
 l:Thunderbird_Nightly
-l:DuoDesk
 l:Zalux
 l:OmniPacker
 l:Qv2ray
@@ -4129,6 +4152,7 @@ l:ElectrumFair
 l:Next
 l:Dabri
 l:outl
+l:Xenosaga_Trilogy_Port
 l:LucidSSH
 l:SocketSweep
 l:qView
@@ -4151,5 +4175,6 @@ l:Hypnos
 l:LOKA
 l:PlanCraft
 l:IGdm
+l:DuoDesk
 l:DeepAI
 l:Crescat
