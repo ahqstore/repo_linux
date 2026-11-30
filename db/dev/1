@@ -3007,7 +3007,6 @@ l:Kanso
 l:Heronite
 l:Agent_Pulse
 l:City_Hub
-l:Beam_Research_Toolkit
 l:AppuBot
 l:Loukai
 l:Weavit_UI
@@ -3130,6 +3129,7 @@ l:tnt
 l:Aktar
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
+l:Beam_Research_Toolkit
 l:Android-debloater
 l:Knowte
 l:CP2130_Commander
@@ -3173,6 +3173,7 @@ l:PopDroidCam
 l:SquishPic
 l:ProtoFlow
 l:Self-hosted_Git_Client
+l:Cryptocam_Companion
 l:crow-desktop
 l:Mio_Music
 l:CasterSoundboard
@@ -3224,7 +3225,6 @@ l:jsBudbrainSoundEditor
 l:ProtasovVPN
 l:jsBudbrainsFxStudio
 l:Drawpile
-l:Cryptocam_Companion
 l:Surge
 l:RustDesk
 l:ComplianceGuard
@@ -3633,6 +3633,7 @@ l:Carbonyl
 l:XJAUS
 l:Weave_Fleet
 l:Zeno
+l:Tulip
 l:tio-gui
 l:SOIL_EDITOR
 l:Lexiglance
@@ -4149,7 +4150,6 @@ l:Materialize
 l:Buche
 l:Waypaper-Engine
 l:QOwnNotes
-l:DuoDesk
 l:Zonith
 l:MarioKartSuperCircuitRecomp
 l:AKASHA
@@ -4183,7 +4183,6 @@ l:kanbots
 l:AstroBurst
 l:NEFORUM
 l:Toph
-l:Alpine_Client
 l:Kuhlers_GELUMPE
 l:Vibe_Typer
 l:Fox_VPN
@@ -4218,5 +4217,7 @@ l:Hypnos
 l:LOKA
 l:PlanCraft
 l:IGdm
+l:Alpine_Client
+l:DuoDesk
 l:DeepAI
 l:Crescat
