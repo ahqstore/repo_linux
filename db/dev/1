@@ -247,6 +247,7 @@ l:Janus
 l:Parallelcoin
 l:guiscrcpy
 l:Nexis
+l:Rendu
 l:Zelda-TOTK-Port
 l:Rubick
 l:DotMorph
@@ -785,6 +786,7 @@ l:BeeBranch
 l:Soreno
 l:jsBudbrainEqualizer
 l:Wevir
+l:MakroPlus
 l:OpenRA
 l:dpanahub-rdm
 l:CVE_Intel
@@ -924,6 +926,7 @@ l:ultima5
 l:Parler
 l:sequence-arch-tool
 l:Herta
+l:SilexNib
 l:MediaElch
 l:DBV_Markdown_Reader
 l:FreeCAD-asm3
@@ -1132,6 +1135,7 @@ l:Fauxx_Desktop
 l:Katacomb_VPN
 l:FPV_DVR_Cleaner
 l:Transmission_Electron_GUI
+l:parallax-presentations
 l:Picocrypt
 l:bahnsparer-releases
 l:Plex
@@ -1355,6 +1359,7 @@ l:Airspaces
 l:Locator-Labs-App-Releases
 l:veditor
 l:Birdman64
+l:TubeHaus
 l:Timenaut
 l:AnyMeal
 l:kanivet-oss
@@ -1396,6 +1401,7 @@ l:Wispr_Flow
 l:UrBudget
 l:Chiaki
 l:CDPlayer
+l:StreamHub
 l:Blue_Baton
 l:GDevelop
 l:Video_Helper
@@ -1510,6 +1516,7 @@ l:Clipmer
 l:Alter_Ego_Desktop_Assistant
 l:Dialcraft
 l:xde
+l:UC2
 l:Besprited
 l:Gaphor
 l:scavengers
@@ -1975,6 +1982,7 @@ l:PDEfe
 l:i3X_Explorer
 l:beamscope
 l:PromptDe
+l:Aula-F75-software
 l:Escanor
 l:OpenKara
 l:OnAir
@@ -2115,6 +2123,7 @@ l:FreeCoreData
 l:Deadbolt
 l:Kerminal
 l:Open-Merchant
+l:Story_Loom
 l:Surface3D
 l:Sai
 l:DabbleCAD
@@ -2321,6 +2330,7 @@ l:vda5050-visualizer
 l:ZedSecure
 l:sideswapclient
 l:AvantGarde
+l:linxira-zeta
 l:wxMEdit
 l:Astroffers
 l:GlassTube
@@ -2920,6 +2930,7 @@ l:Twinverse
 l:MCP2210_Configurator
 l:Vegha
 l:TOoTR
+l:WorkStudio
 l:cabal-desktop
 l:mimi
 l:fastmemo-app
@@ -3225,7 +3236,6 @@ l:jsBudbrainSoundEditor
 l:ProtasovVPN
 l:jsBudbrainsFxStudio
 l:Drawpile
-l:Beam_Research_Toolkit
 l:Surge
 l:RustDesk
 l:ComplianceGuard
@@ -3233,6 +3243,7 @@ l:MarkView
 l:claude-devtools
 l:ArkaneDAW
 l:AnelfAgent
+l:Cryptocam_Companion
 l:CoreTime
 l:HikariSub
 l:Chiral-FTP
@@ -3353,11 +3364,13 @@ l:MemoSync
 l:Concrete
 l:TaskAI
 l:TranscriptionSuite
+l:AI_Music_Studio
 l:MEASUR
 l:Open-Typer
 l:DevCatz
 l:ImHex
 l:VibeHub
+l:Terndesk
 l:levior
 l:KanzonasPDF
 l:omp_GUI
@@ -3498,7 +3511,6 @@ l:LWE
 l:RPAN_Studio
 l:waydroid-helper
 l:WaveSpeed_Desktop
-l:Cryptocam_Companion
 l:FreeSCP
 l:XELFViewer
 l:Kensidian
@@ -3563,6 +3575,7 @@ l:Kement
 l:Creality_Print
 l:MuWire
 l:G9BrowserAgent
+l:JamLoom
 l:BrainWaves
 l:OpenMango
 l:EdgeLine
@@ -3593,6 +3606,7 @@ l:Paleto_Modkit
 l:FileTerm
 l:brainproxy
 l:Douchat
+l:Alpine_Client
 l:Pocket_AMP_Tools
 l:Elmer_Studio
 l:shell
@@ -3749,6 +3763,7 @@ l:Vyact
 l:VR-WakerHD
 l:SubSink
 l:Palot
+l:Hermes_Desktop_Pet
 l:Dualion
 l:Clipy
 l:r2modmanPlus
@@ -3975,6 +3990,7 @@ l:PureVox
 l:Sprocket
 l:chaton
 l:SSHFire
+l:Beam_Research_Toolkit
 l:vCardStudio
 l:OBS_Studio_Rust
 l:DFileManager
@@ -4221,5 +4237,4 @@ l:PlanCraft
 l:IGdm
 l:DuoDesk
 l:DeepAI
-l:Alpine_Client
 l:Crescat
