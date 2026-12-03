@@ -261,6 +261,7 @@ l:PrixumLauncher
 l:Trinity_Launcher
 l:QPlayer
 l:Hibiki
+l:Harnesst
 l:quran-desktop
 l:Seira
 l:Aptakube
@@ -327,6 +328,7 @@ l:Blanc
 l:mjml-app
 l:Rollfilm
 l:Speaky_MiniPlayer
+l:DucksDrive
 l:Fuselane
 l:Subtitle_Composer
 l:Krate
@@ -458,6 +460,7 @@ l:opensynapse
 l:MathCAS_v2
 l:synthv1
 l:Devsy
+l:OpenTick
 l:MapperoGeotagger
 l:Birds_Kitchen
 l:Biplanes_Revival
@@ -580,6 +583,7 @@ l:Believers_Sword
 l:grok-build-vscode
 l:KeePassXC
 l:VioLens
+l:LoriCAD
 l:AnkiMiner
 l:LPub3D
 l:MonTally
@@ -632,6 +636,7 @@ l:Fleet
 l:AnimaShooter
 l:nfctools
 l:leolink
+l:Discratcher
 l:qpdf
 l:unreel
 l:Carryover
@@ -709,6 +714,7 @@ l:Wsocks
 l:core
 l:GitQlient
 l:mockoon
+l:uvcs-desktop-client
 l:Ripcord
 l:flare-releases
 l:Upscayl
@@ -721,6 +727,7 @@ l:DeepVibe
 l:QLog
 l:bb-imager-gui
 l:PatternPaint
+l:Picondo
 l:langly
 l:Redoubt
 l:Defile
@@ -878,6 +885,7 @@ l:ResumeForge
 l:sourcegit
 l:Moontors
 l:SVGWall
+l:OpenBar
 l:Soothsayer
 l:Commonwealth-GA-Launcher
 l:qpp::cad
@@ -1104,6 +1112,7 @@ l:LaTeX_Editor
 l:rivet
 l:Chatpane
 l:Benben
+l:jsFluffel
 l:LastWave_Desktop
 l:FileShows
 l:VLEAPP
@@ -1144,6 +1153,7 @@ l:Arwing_2
 l:YooFree
 l:stereophotoview
 l:DeployerX
+l:DataBeam
 l:Ntilde
 l:DeadGame-2048
 l:K1tty_Tools
@@ -1507,6 +1517,7 @@ l:RoloViewer
 l:Colobot
 l:Koda
 l:Song_Maker
+l:MacroHard_Todo
 l:Dript
 l:blink
 l:GameHub
@@ -1733,6 +1744,7 @@ l:WorkFlowy
 l:Tanzo
 l:GVim
 l:LiveClaw
+l:Jiyue
 l:Mockman
 l:Open_Nectar
 l:fRAG
@@ -1876,6 +1888,7 @@ l:PushFPS
 l:OpenSGolf
 l:Gitust
 l:G-Toolbox
+l:pkg2
 l:Zenkit
 l:PageSpace
 l:Meguri
@@ -2248,6 +2261,7 @@ l:Bezique
 l:Bodhi
 l:ebloid_desktop
 l:TRuDI
+l:Cardloader
 l:Ropcode
 l:desktop-application
 l:Frink
@@ -2367,6 +2381,7 @@ l:GooboxFileShare
 l:ngPost
 l:Dataset-Editor
 l:PM3code
+l:MeetMind
 l:Tagstoo
 l:jsChess
 l:My_Jira
@@ -2438,6 +2453,7 @@ l:NimiTV
 l:Domestique
 l:Heins_True_Diyae_Pro
 l:VINYLflowplus
+l:Strength_Coach_for_Garmin
 l:Clearcote_Profile_Manager
 l:AndroidFileTransferForLinux
 l:Abject
@@ -2913,10 +2929,14 @@ l:kaeri
 l:Desktop_Browserbase
 l:mgzon-cli
 l:Superset
+l:drig-race-driver
+l:OpenTakeoff
 l:MrCode
 l:QymCAD
+l:AliceHub
 l:Celestia
 l:SDRLoggerPlus
+l:Ocarina_Journal
 l:RongYou
 l:notepadqq
 l:ISDT_Charge_Utility
@@ -3005,6 +3025,7 @@ l:Rigby2D
 l:paperflow
 l:Mesh_Mix-S2C
 l:Afterglow
+l:SAS_MAS_Scorer
 l:PortBridge
 l:Recon
 l:Argentum
@@ -3063,6 +3084,7 @@ l:Marina
 l:EpsonReset
 l:Software-Challenge-GUI
 l:nbrsync
+l:MosaicSaver
 l:Waves
 l:Stele
 l:One-Click_Coding_Agent
@@ -3173,6 +3195,7 @@ l:Whisperio
 l:TweakPHP
 l:kensaku
 l:SkillVault
+l:HookEcho
 l:DJ_USB_Tkit
 l:iss2000-recomp
 l:Annimate
@@ -3188,8 +3211,10 @@ l:PopDroidCam
 l:SquishPic
 l:ProtoFlow
 l:Self-hosted_Git_Client
+l:AutoPosterAI
 l:crow-desktop
 l:Mio_Music
+l:Wazzup
 l:CasterSoundboard
 l:Gemini-Desktop
 l:DockStation
@@ -3229,6 +3254,7 @@ l:diskfmt
 l:Omega_Star
 l:QQ
 l:LosslessCut
+l:Cryptocam_Companion
 l:Cura
 l:Astro_Editor
 l:ClownMapEd
@@ -3274,6 +3300,7 @@ l:Loom
 l:Muxics
 l:VLC
 l:Infinitex
+l:Termalin
 l:Mudlet
 l:pgNimbus
 l:TorReaderPDF
@@ -3322,6 +3349,7 @@ l:DonutStudio
 l:Onenote
 l:pomotroid
 l:ModelCraft
+l:Tuvora
 l:CrossCode_Map_Editor
 l:Open_Recruiter
 l:paint.software
@@ -3341,6 +3369,7 @@ l:Lx-music-desktop
 l:Portal
 l:DNS_Hop
 l:Nocsif_Firmware
+l:Immuch360
 l:Ton_of_Able
 l:Aztek
 l:SilentDragonLite
@@ -3498,6 +3527,7 @@ l:Giada
 l:EmeraldWallet
 l:Ferry
 l:LogSquirl
+l:Open_Game_Master
 l:Advanced_Rest_Client
 l:Focalizzare
 l:Edunex_Plus
@@ -3528,7 +3558,6 @@ l:MDEZ
 l:swradio
 l:dotagents-mono
 l:Supernova_Editor
-l:Cryptocam_Companion
 l:gogstash
 l:Lite
 l:HAOS-USB-Creator
@@ -3803,6 +3832,7 @@ l:ElectrumRhodium
 l:Switchboard
 l:ekstre-desktop
 l:NanoVault
+l:Kapture
 l:Tomrade
 l:sdrconnect-ft8-module
 l:Fate_UI
@@ -3838,6 +3868,7 @@ l:Dead_Rising_2_Case_West_Xenon_Recomp
 l:labokit-electron
 l:Astra
 l:ECOS_Studio
+l:DuoDesk
 l:lindbergh-loader
 l:TopoSaic
 l:Lab_Ledger
@@ -3983,7 +4014,6 @@ l:Stacer
 l:NepaliUnicode
 l:sdl_img
 l:FlyingCarpet
-l:DuoDesk
 l:VeloPopuli
 l:MesenOrion
 l:Hexagon_Call
@@ -4007,6 +4037,7 @@ l:SFPanel
 l:OpenSCAD
 l:Snakie
 l:Snap_Desk
+l:Alpine_Client
 l:MiniZinc_IDE
 l:Sonic_Ripper
 l:VZT_Flow
@@ -4064,6 +4095,7 @@ l:colmap-openmvs-app
 l:HATS
 l:Antares
 l:Starbase
+l:Digisensus_Recorder
 l:Wirely
 l:emulsion
 l:Pybient
@@ -4124,7 +4156,6 @@ l:InferencePort_AI
 l:Jacksum
 l:OpenOnyx
 l:alttp-zig
-l:Beam_Research_Toolkit
 l:Splitlane
 l:Podscape
 l:NeuroDB
@@ -4138,7 +4169,6 @@ l:CourseGrab
 l:MerakCode
 l:mapton
 l:Lion_SSH
-l:Alpine_Client
 l:parsec-linux-appimage
 l:Teahouse
 l:AxiBridge
@@ -4192,6 +4222,7 @@ l:fingerprint-chromium
 l:devdocs-desktop
 l:Shroudly
 l:mbscada-rs
+l:Beam_Research_Toolkit
 l:Mindwtr
 l:tldraw-offline
 l:plugdata
@@ -4233,6 +4264,7 @@ l:Pensieve
 l:heb12
 l:DFIR_Companion
 l:ArtMoon
+l:Qwarks_Awakening
 l:Requesto
 l:GitChef
 l:keqdroid
@@ -4240,5 +4272,6 @@ l:Hypnos
 l:LOKA
 l:PlanCraft
 l:IGdm
+l:Seqora
 l:DeepAI
 l:Crescat
