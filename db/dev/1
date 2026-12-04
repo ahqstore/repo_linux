@@ -114,6 +114,7 @@ l:Loginized
 l:Kubermeister
 l:tizen-sim
 l:Inboxer
+l:CHAMP
 l:HPC_Hub
 l:sqlitebrowser
 l:nanoMuse
@@ -301,6 +302,7 @@ l:Relink_Logs
 l:MetroidPrimeHuntersRecomp
 l:VRCFaceTracking.Avalonia
 l:ipodrocks-js
+l:ForgePilot
 l:Meshmill
 l:RestifEye
 l:Amberize
@@ -394,6 +396,7 @@ l:Producer_Player
 l:PartCraft
 l:PixivBiu_Desktop
 l:ArcadeManager
+l:YerazNotes
 l:MoergoLayerViz
 l:SwiftDL
 l:SQL_Joiner
@@ -579,9 +582,13 @@ l:Gen1Recomp
 l:Statusify
 l:Glossa
 l:dbeaver_ce
+l:Void_Writer
 l:Believers_Sword
 l:grok-build-vscode
 l:KeePassXC
+l:ReEmu
+l:nhl19-pc-online-overtime
+l:ExoShelf
 l:VioLens
 l:LoriCAD
 l:AnkiMiner
@@ -741,6 +748,7 @@ l:ReShade
 l:SwissKnife_for_MS_Graph
 l:FFUI
 l:Invoiso
+l:Marginalia
 l:Bernie
 l:dealers_choice
 l:pb-for-desktop
@@ -799,6 +807,7 @@ l:CVE_Intel
 l:Skales
 l:cr2xt
 l:Cortask
+l:RTX-FG-Manager
 l:LiteIDE
 l:Penna
 l:Fraktal
@@ -1095,6 +1104,7 @@ l:RetroShare
 l:Termlnk
 l:HexoManager
 l:Micser
+l:magGBA
 l:Atomicwallet
 l:zmNinjaNg
 l:Claude-Usage-Widget
@@ -1336,6 +1346,7 @@ l:FFTARecomp
 l:Nimbalyst
 l:CosmoU
 l:ProcSpin
+l:tilecast
 l:Mise_Browser
 l:JeTTY
 l:CrewCode
@@ -1392,6 +1403,7 @@ l:AppImageUpdate
 l:OpenStream_Music
 l:Log4YM
 l:signboard
+l:Superblock
 l:Sugarizer
 l:AppHerder
 l:Qortal_UI
@@ -1447,7 +1459,6 @@ l:excalidraw-desktop
 l:Skykeep
 l:Linger
 l:Shadow
-l:FileCat
 l:marktext
 l:StatusPilatus
 l:Blockbench
@@ -1461,6 +1472,7 @@ l:QDiskInfo
 l:Insight
 l:sharkfin
 l:JellyBoxPlayer
+l:VideoCull
 l:Tatap
 l:EiskaltDC++
 l:pixal-releases
@@ -2183,6 +2195,7 @@ l:nheko
 l:makoureactor
 l:Tag_Editor
 l:AbracaDABra
+l:bat
 l:Storytel-Player
 l:Bramble
 l:Navicat
@@ -2381,6 +2394,7 @@ l:GooboxFileShare
 l:ngPost
 l:Dataset-Editor
 l:PM3code
+l:ForgeHub
 l:MeetMind
 l:Tagstoo
 l:jsChess
@@ -2558,6 +2572,7 @@ l:bfx-report-electron
 l:IziProxy
 l:YAQMC
 l:westeroscraftlauncher
+l:BirdNET_Analyzer
 l:LOVR
 l:Datinium
 l:TMPlayer
@@ -2863,6 +2878,7 @@ l:Clawd-on-Desk
 l:MolvAI
 l:FnordLauncher
 l:WriteFlow
+l:VelaShell
 l:Motrix
 l:ledger-live-desktop
 l:YouTube-Music-Player
@@ -3058,6 +3074,7 @@ l:Mnemai
 l:Algorand_Studio
 l:Biying
 l:SpringBoard
+l:magPSX
 l:Keyboard_Lock
 l:AsOne
 l:Kye
@@ -3254,7 +3271,6 @@ l:diskfmt
 l:Omega_Star
 l:QQ
 l:LosslessCut
-l:Cryptocam_Companion
 l:Cura
 l:Astro_Editor
 l:ClownMapEd
@@ -3264,6 +3280,7 @@ l:OpenCalque
 l:jsBudbrainSoundEditor
 l:ProtasovVPN
 l:jsBudbrainsFxStudio
+l:Guitarist_Tools
 l:Drawpile
 l:Surge
 l:RustDesk
@@ -3409,6 +3426,7 @@ l:omp_GUI
 l:OpsDeck
 l:SAMBAUtil
 l:ADOSMissionControlGCS
+l:magN64
 l:Atomic_Bomberman
 l:OpenToonz
 l:FjordLauncher
@@ -3443,6 +3461,7 @@ l:Silo
 l:AnkiGammon
 l:siyuan-patch
 l:DVD_Forge
+l:Cryptocam_Companion
 l:olcvpn-client
 l:buildpipe
 l:Ultimatter
@@ -3544,6 +3563,7 @@ l:LWE
 l:RPAN_Studio
 l:waydroid-helper
 l:WaveSpeed_Desktop
+l:DuoDesk
 l:FreeSCP
 l:XELFViewer
 l:Kensidian
@@ -3868,7 +3888,6 @@ l:Dead_Rising_2_Case_West_Xenon_Recomp
 l:labokit-electron
 l:Astra
 l:ECOS_Studio
-l:DuoDesk
 l:lindbergh-loader
 l:TopoSaic
 l:Lab_Ledger
@@ -3889,6 +3908,7 @@ l:SeriousSamClassic-VK
 l:Freelens
 l:doom-ascii
 l:QuickTwitch
+l:Alpine_Client
 l:CoreHunt
 l:unified-communications
 l:grid-apps
@@ -3981,6 +4001,7 @@ l:netbeans-mmd-plugin
 l:Chess_Opening_Tool
 l:vbcdr-electron
 l:Vespera
+l:magSNES
 l:Kettu
 l:AlienResurrectionRecompilation
 l:school-sections
@@ -4037,7 +4058,6 @@ l:SFPanel
 l:OpenSCAD
 l:Snakie
 l:Snap_Desk
-l:Alpine_Client
 l:MiniZinc_IDE
 l:Sonic_Ripper
 l:VZT_Flow
@@ -4052,6 +4072,7 @@ l:Y_A_W_N
 l:Spectra_PDF
 l:celPix
 l:Standard_of_Iron
+l:Beam_Research_Toolkit
 l:tldraw_offline_nightly
 l:KCalc
 l:Doriterm
@@ -4098,6 +4119,7 @@ l:Starbase
 l:Digisensus_Recorder
 l:Wirely
 l:emulsion
+l:Lattes_Manager
 l:Pybient
 l:OpenCode_GitHub_Copilot_Switcher
 l:Mira
@@ -4222,7 +4244,6 @@ l:fingerprint-chromium
 l:devdocs-desktop
 l:Shroudly
 l:mbscada-rs
-l:Beam_Research_Toolkit
 l:Mindwtr
 l:tldraw-offline
 l:plugdata
@@ -4272,6 +4293,6 @@ l:Hypnos
 l:LOKA
 l:PlanCraft
 l:IGdm
-l:Seqora
 l:DeepAI
+l:Seqora
 l:Crescat
