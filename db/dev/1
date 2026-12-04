@@ -1172,6 +1172,7 @@ l:RemindMe
 l:SafeHouse
 l:Friction
 l:ai-bot-workspace
+l:ZeroNet
 l:RemoteDesktop
 l:Boladao
 l:Qt_DAB
@@ -1759,7 +1760,6 @@ l:LiveClaw
 l:Jiyue
 l:Mockman
 l:Open_Nectar
-l:fRAG
 l:VibeiDE
 l:AgentOp
 l:Charnik
@@ -3228,6 +3228,7 @@ l:PopDroidCam
 l:SquishPic
 l:ProtoFlow
 l:Self-hosted_Git_Client
+l:DuoDesk
 l:AutoPosterAI
 l:crow-desktop
 l:Mio_Music
@@ -3461,7 +3462,6 @@ l:Silo
 l:AnkiGammon
 l:siyuan-patch
 l:DVD_Forge
-l:Cryptocam_Companion
 l:olcvpn-client
 l:buildpipe
 l:Ultimatter
@@ -3563,7 +3563,6 @@ l:LWE
 l:RPAN_Studio
 l:waydroid-helper
 l:WaveSpeed_Desktop
-l:DuoDesk
 l:FreeSCP
 l:XELFViewer
 l:Kensidian
@@ -3734,6 +3733,7 @@ l:Wicaby
 l:Billme
 l:ServerPackCreator
 l:Luanti
+l:Cryptocam_Companion
 l:Ember
 l:NotebookLM_for_Windows
 l:claude-desktop-debian
@@ -3767,7 +3767,6 @@ l:NeurolingsCE-Qt
 l:celer
 l:Marea
 l:jsCPUMonitor
-l:Bypass_Cors
 l:jellytoast
 l:DoubleCommander
 l:Timeline
@@ -3908,7 +3907,6 @@ l:SeriousSamClassic-VK
 l:Freelens
 l:doom-ascii
 l:QuickTwitch
-l:Alpine_Client
 l:CoreHunt
 l:unified-communications
 l:grid-apps
@@ -3925,7 +3923,6 @@ l:LamaVibe
 l:Cafe_Code
 l:cycloidgen
 l:Apla
-l:Viper_Browser
 l:Portly
 l:OpenADE
 l:Skiller
@@ -4035,6 +4032,7 @@ l:Stacer
 l:NepaliUnicode
 l:sdl_img
 l:FlyingCarpet
+l:Alpine_Client
 l:VeloPopuli
 l:MesenOrion
 l:Hexagon_Call
