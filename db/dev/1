@@ -95,6 +95,7 @@ l:Firestudio
 l:Sigil
 l:Minecraft_Pi_Reborn_Server
 l:Pext
+l:Storybook
 l:Pocket_Browser
 l:Ved
 l:ScreenArc
@@ -249,6 +250,7 @@ l:Parallelcoin
 l:guiscrcpy
 l:Nexis
 l:Rendu
+l:Lekis_Music
 l:Zelda-TOTK-Port
 l:Rubick
 l:DotMorph
@@ -285,6 +287,7 @@ l:Magnolia
 l:Recordly
 l:Speek
 l:sonicator
+l:Sous_Chef
 l:OmniCAD
 l:Adawat
 l:Densify
@@ -397,6 +400,7 @@ l:PartCraft
 l:PixivBiu_Desktop
 l:ArcadeManager
 l:YerazNotes
+l:opensuite
 l:MoergoLayerViz
 l:SwiftDL
 l:SQL_Joiner
@@ -763,6 +767,7 @@ l:nudelta
 l:CoreOps
 l:xune-releases
 l:MIX-agent
+l:DriveCraft
 l:ridereceipts
 l:Magnolie-Organizer
 l:Lemon
@@ -866,6 +871,7 @@ l:vrchat-scanner
 l:VKN
 l:Syncthing_Tray
 l:KronEditor
+l:flymd
 l:OWallet
 l:Metabuli.App
 l:CopyPaste
@@ -896,6 +902,7 @@ l:Moontors
 l:SVGWall
 l:OpenBar
 l:Soothsayer
+l:Dupster
 l:Commonwealth-GA-Launcher
 l:qpp::cad
 l:OpenBone
@@ -969,6 +976,7 @@ l:Dig_Dug_native
 l:Morrow
 l:Quadit
 l:Raml_KQL
+l:Oxbow
 l:CodeMux
 l:Astonischika
 l:Kizuna_Voice_Studio
@@ -1004,6 +1012,7 @@ l:elcalc
 l:Lazer
 l:NoHAL
 l:Lore
+l:calibration-rs
 l:AstralOps
 l:sales-claw-ts
 l:FreeTexturePacker
@@ -1027,6 +1036,7 @@ l:Kdevelop
 l:Treeix
 l:MaximumTrainer_Redux
 l:SimDSP
+l:GitGui
 l:OdyTTY
 l:StickyNotesCanvas
 l:caesar2-port
@@ -1264,7 +1274,6 @@ l:Cloister
 l:claudget
 l:Vegord
 l:Corv-GCS
-l:Duckstation-GPL
 l:OrbitPS2Manager
 l:Thunderbird
 l:FLACidal
@@ -1357,6 +1366,7 @@ l:openEHR_Explorer
 l:cgtimer
 l:Google-Map-Scraper
 l:SMZ3Randomizer
+l:Americas_Launcher
 l:MySort
 l:deepiri-emotion
 l:APK_Info_Plus
@@ -1549,6 +1559,7 @@ l:Todoist
 l:Media_Sort
 l:EternalModManager
 l:FlacCompagnon
+l:arqGBA
 l:Varve
 l:Sabaki
 l:CubicSDR
@@ -1571,6 +1582,7 @@ l:OpenUaExplorer
 l:MongoBench
 l:AntiBrow
 l:UVtools
+l:Ugurugu
 l:dosbox-automation
 l:ebalistyka
 l:CP_Editor
@@ -2002,6 +2014,7 @@ l:nocx
 l:Water
 l:Ely_Office
 l:pi-web
+l:Genesis_Grid
 l:Bottles
 l:Strikers
 l:PDEfe
@@ -2087,6 +2100,7 @@ l:Freestyle
 l:World_Across
 l:Whodis
 l:Kryoto_Desktop
+l:learnX
 l:SyncCrate
 l:LTools
 l:KuroCat
@@ -2211,6 +2225,7 @@ l:scip-io
 l:GenZenMuxAIOffice
 l:DbGate
 l:FastTrack
+l:arqPSX
 l:Book_Manager
 l:light-git-client
 l:XMedCon
@@ -2249,6 +2264,7 @@ l:Limo_CAD
 l:Fjord
 l:Pardus_Boot_Analyzer
 l:Arduino_IDE
+l:CipherMoth
 l:Electron_App_Store
 l:ag-repatch
 l:NeoST
@@ -2476,6 +2492,7 @@ l:Dpro-Agent
 l:YetAnotherOpenFileConverter
 l:GoldenDict
 l:ExtremeCooling4Linux
+l:OpenWick
 l:Detect_It_Easy
 l:SkeletonGame
 l:VoiceCut
@@ -2721,6 +2738,7 @@ l:OpenMap_Studio
 l:Omapdf
 l:Adiman
 l:alttp-dx
+l:Kitty
 l:NiLLM
 l:rebase-git
 l:SAManager
@@ -2739,6 +2757,7 @@ l:LibreSprite
 l:OpenEmux
 l:VPaint
 l:Elysian_Code
+l:NSD3Recomp
 l:PDF4QT
 l:ASAPS_New
 l:ommpfritt
@@ -2769,6 +2788,7 @@ l:Audiobooklet
 l:JoalDesktop
 l:MediathekView
 l:LeatherCAD
+l:Agaric
 l:Clipboard
 l:Papilot
 l:NXStream
@@ -2778,6 +2798,7 @@ l:Netcatty
 l:cumora-releases
 l:EUMETCastView
 l:ETS2-Live-Radio-Editor
+l:arqSNES
 l:Protracker
 l:Quartz
 l:Astera
@@ -2799,6 +2820,7 @@ l:Wii_Party_Recomp
 l:CalmMD
 l:Focra
 l:HyperShell
+l:Elevenpoint
 l:Beluga
 l:Filen
 l:QuickViewer
@@ -2938,6 +2960,7 @@ l:MQTTCute
 l:Tyslin_Studio
 l:ClawControl
 l:Phi2ray
+l:TalkToAi_Code
 l:mp4-recomp
 l:Git-AI-Studio
 l:ArcDLP
@@ -3060,6 +3083,7 @@ l:Heronite
 l:Agent_Pulse
 l:City_Hub
 l:AppuBot
+l:FTPeach
 l:Loukai
 l:Weavit_UI
 l:Bitcoin_Safe
@@ -3182,6 +3206,7 @@ l:PlateShift
 l:TraceScope
 l:tnt
 l:Aktar
+l:Mux
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
 l:Android-debloater
@@ -3228,7 +3253,6 @@ l:PopDroidCam
 l:SquishPic
 l:ProtoFlow
 l:Self-hosted_Git_Client
-l:DuoDesk
 l:AutoPosterAI
 l:crow-desktop
 l:Mio_Music
@@ -3272,6 +3296,7 @@ l:diskfmt
 l:Omega_Star
 l:QQ
 l:LosslessCut
+l:Cryptocam_Companion
 l:Cura
 l:Astro_Editor
 l:ClownMapEd
@@ -3410,6 +3435,7 @@ l:Metroid_Dread_Recomp
 l:Ruston_Mail
 l:Multi_Codex
 l:Scrite
+l:canto-widget
 l:MemoSync
 l:Concrete
 l:TaskAI
@@ -3468,6 +3494,7 @@ l:Ultimatter
 l:PlainRepo
 l:CC_Logins
 l:Pulsar
+l:DuoDesk
 l:getswell
 l:Get_It
 l:OpenResearch
@@ -3707,6 +3734,7 @@ l:Lexiglance
 l:Scribus
 l:text-diff-view
 l:perms-desktop
+l:arqN64
 l:FinceptTerminal
 l:Running-Dinner-Tool
 l:RefConnect
@@ -3733,7 +3761,6 @@ l:Wicaby
 l:Billme
 l:ServerPackCreator
 l:Luanti
-l:Cryptocam_Companion
 l:Ember
 l:NotebookLM_for_Windows
 l:claude-desktop-debian
@@ -3907,6 +3934,7 @@ l:SeriousSamClassic-VK
 l:Freelens
 l:doom-ascii
 l:QuickTwitch
+l:Alpine_Client
 l:CoreHunt
 l:unified-communications
 l:grid-apps
@@ -3923,6 +3951,7 @@ l:LamaVibe
 l:Cafe_Code
 l:cycloidgen
 l:Apla
+l:Viper_Browser
 l:Portly
 l:OpenADE
 l:Skiller
@@ -3932,6 +3961,7 @@ l:RocketX
 l:Paint
 l:OdinSphereLeifthrasirPC
 l:PromptOptimizer
+l:Beam_Research_Toolkit
 l:Aula
 l:EdgeStation
 l:ai-opensubtitles-desktop-client
@@ -4032,7 +4062,6 @@ l:Stacer
 l:NepaliUnicode
 l:sdl_img
 l:FlyingCarpet
-l:Alpine_Client
 l:VeloPopuli
 l:MesenOrion
 l:Hexagon_Call
@@ -4070,7 +4099,6 @@ l:Y_A_W_N
 l:Spectra_PDF
 l:celPix
 l:Standard_of_Iron
-l:Beam_Research_Toolkit
 l:tldraw_offline_nightly
 l:KCalc
 l:Doriterm
@@ -4289,6 +4317,7 @@ l:GitChef
 l:keqdroid
 l:Hypnos
 l:LOKA
+l:Prism_Desktop
 l:PlanCraft
 l:IGdm
 l:DeepAI
