@@ -1957,7 +1957,6 @@ l:Hive
 l:Hyperion_Browser
 l:SSPlot
 l:Barcode-to-PC-server
-l:local-media-server
 l:Stremio_Offline
 l:Hiraku_Setup_Manager
 l:Unified.Auctions.UI
@@ -2181,7 +2180,6 @@ l:Deadbolt
 l:Kerminal
 l:Open-Merchant
 l:Surface3D
-l:Sai
 l:DabbleCAD
 l:OpenScreenPLUS
 l:Sharp-Tune
@@ -2567,6 +2565,7 @@ l:Pneuma_Skills
 l:Vitomu
 l:Bible_Song_Pro_Studio
 l:Better_Agent_Terminal
+l:Raven_Reader
 l:orca-imboss
 l:Frappe_Accounting
 l:runelay
@@ -3105,7 +3104,6 @@ l:Kanso
 l:Heronite
 l:Agent_Pulse
 l:City_Hub
-l:Beam_Research_Toolkit
 l:AppuBot
 l:FTPeach
 l:Loukai
@@ -3234,6 +3232,7 @@ l:Mux
 l:Daphne
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
+l:Beam_Research_Toolkit
 l:Android-debloater
 l:Knowte
 l:CP2130_Commander
@@ -3321,6 +3320,7 @@ l:diskfmt
 l:Omega_Star
 l:QQ
 l:LosslessCut
+l:Cryptocam_Companion
 l:Cura
 l:Astro_Editor
 l:ClownMapEd
@@ -3500,6 +3500,7 @@ l:Hard_Corps_Uprising_Recompiled
 l:Conxol
 l:Alienation_-_PC
 l:Kodeida
+l:jsFestiveDesk
 l:HyperLinq
 l:XTermium
 l:RemoteKu
@@ -3578,7 +3579,6 @@ l:Kitupiikki
 l:YPtun
 l:Prism
 l:HarnessForge-Public
-l:Cryptocam_Companion
 l:YARC
 l:Copilot-API
 l:Kai
@@ -3959,7 +3959,6 @@ l:SeriousSamClassic-VK
 l:Freelens
 l:doom-ascii
 l:QuickTwitch
-l:Alpine_Client
 l:CoreHunt
 l:unified-communications
 l:Git_City
@@ -4192,6 +4191,7 @@ l:Filegram
 l:InterSpec
 l:RBDL-Toolkit
 l:Vease
+l:DuoDesk
 l:Vocal_Teleprompter
 l:ECT_EVE_Assets
 l:Dinatos
@@ -4310,7 +4310,6 @@ l:kanbots
 l:AstroBurst
 l:NEFORUM
 l:Toph
-l:DuoDesk
 l:Kuhlers_GELUMPE
 l:Vibe_Typer
 l:Fox_VPN
@@ -4332,7 +4331,6 @@ l:Revisionary
 l:ZapDesktop
 l:SnipForge
 l:Mini_Diary
-l:DeepAI
 l:artifactize
 l:BigText
 l:Markion
@@ -4350,5 +4348,7 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
+l:DeepAI
+l:Alpine_Client
 l:Seqora
 l:Crescat
