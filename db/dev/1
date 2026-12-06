@@ -551,6 +551,7 @@ l:ungoogled-chromium-portable
 l:OCVvid2fulldome
 l:Standard_Notes
 l:EShot
+l:nhlhitzpro-recomp
 l:Scraper
 l:ChartCaddy
 l:sage_appimage
@@ -631,6 +632,7 @@ l:jsDevCleaner
 l:TriCoreDownloader
 l:PageEdit
 l:Trina_AX
+l:YumeShelf
 l:Quixel_Bridge
 l:Clippy_Vision
 l:snapshot-slider
@@ -648,6 +650,7 @@ l:AnimaShooter
 l:nfctools
 l:leolink
 l:Discratcher
+l:Leaf_Flasher_PC
 l:qpdf
 l:unreel
 l:Carryover
@@ -843,6 +846,7 @@ l:Twitch_Drops_Miner
 l:laravel-kit
 l:EVE_Buddy
 l:POM1
+l:FileApex
 l:ZenNotes
 l:QuickDoc
 l:Vulkan_Hardware_Capability_Viewer
@@ -1221,6 +1225,7 @@ l:GDownloader
 l:Aobana
 l:FreeTunnel
 l:RapidRAW
+l:trilium
 l:ffmpegnodes
 l:onekey
 l:Sliver_GUI
@@ -1480,6 +1485,7 @@ l:FreeShape
 l:CodePilot.ai
 l:kubeNimbus
 l:QDiskInfo
+l:mudengine
 l:Insight
 l:sharkfin
 l:JellyBoxPlayer
@@ -1978,6 +1984,7 @@ l:AnyModelBot
 l:LocalLeaf
 l:Tauridium
 l:ACP_Inspector
+l:BitChord-X
 l:Geometrize
 l:Ultimate_Video_Tool
 l:PTX
@@ -2395,8 +2402,10 @@ l:SecureVault
 l:Stello
 l:OpenDaw
 l:Invisic_Client
+l:FreeDPI
 l:AdventShow
 l:FromScratch
+l:Bahnsparer
 l:NodebookMD
 l:GitWand
 l:r-shell
@@ -2937,6 +2946,7 @@ l:PoE2_Upgrade_Checker
 l:Latent_Library
 l:Marrow
 l:WeRead_Desktop
+l:TagRex
 l:cric
 l:PowerShell
 l:Kiibohd_Configurator
@@ -3202,6 +3212,7 @@ l:SerialPort_Assistant
 l:Open_Burning_Suite
 l:Tikkocampus
 l:LampixJS
+l:Beam_Research_Toolkit
 l:Soil
 l:Agents
 l:Halvora
@@ -3210,6 +3221,7 @@ l:TraceScope
 l:tnt
 l:Aktar
 l:Mux
+l:Daphne
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
 l:Android-debloater
@@ -3244,6 +3256,7 @@ l:HookEcho
 l:DJ_USB_Tkit
 l:iss2000-recomp
 l:Annimate
+l:Cryptocam_Companion
 l:Vessel_Browser
 l:KOBridge
 l:TikTools
@@ -3299,7 +3312,6 @@ l:diskfmt
 l:Omega_Star
 l:QQ
 l:LosslessCut
-l:Cryptocam_Companion
 l:Cura
 l:Astro_Editor
 l:ClownMapEd
@@ -3321,7 +3333,7 @@ l:AnelfAgent
 l:CoreTime
 l:HikariSub
 l:Chiral-FTP
-l:Beam_Research_Toolkit
+l:Alpine_Client
 l:GT-MuslimApp
 l:Hexinator
 l:ttth
@@ -3822,6 +3834,7 @@ l:ClearPlay
 l:pal
 l:CroccoSpectrum
 l:Electron_Cash
+l:FLAC_Verifier
 l:YouTubeGO
 l:PicGo
 l:Tonuino_Toolbox
@@ -3939,6 +3952,7 @@ l:doom-ascii
 l:QuickTwitch
 l:CoreHunt
 l:unified-communications
+l:Git_City
 l:grid-apps
 l:BenchLocal
 l:Shuttle
@@ -3982,6 +3996,7 @@ l:AwayTeamEF
 l:CardMirror
 l:jag
 l:Minions
+l:Silux
 l:Cafe_Launcher_Avalonia_Release
 l:Kwesi
 l:Whalebird
@@ -4100,6 +4115,7 @@ l:Y_A_W_N
 l:Spectra_PDF
 l:celPix
 l:Standard_of_Iron
+l:DuoDesk
 l:tldraw_offline_nightly
 l:KCalc
 l:Doriterm
@@ -4205,7 +4221,6 @@ l:InferencePort_AI
 l:Jacksum
 l:OpenOnyx
 l:alttp-zig
-l:DuoDesk
 l:Splitlane
 l:Podscape
 l:NeuroDB
@@ -4289,6 +4304,7 @@ l:Toph
 l:Kuhlers_GELUMPE
 l:Vibe_Typer
 l:Fox_VPN
+l:CVEDeck
 l:EasyShell
 l:ipe
 l:Onshape
@@ -4317,12 +4333,12 @@ l:Qwarks_Awakening
 l:Requesto
 l:GitChef
 l:keqdroid
+l:Zalos
 l:Hypnos
 l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
-l:Alpine_Client
 l:DeepAI
 l:Seqora
 l:Crescat
