@@ -3,6 +3,7 @@ l:sunshine
 l:KVision
 l:Buckets
 l:Aphelion_Wallet
+l:Curcuma
 l:Glass_Music
 l:PDF-Equilibrist
 l:LibAssist
@@ -47,6 +48,7 @@ l:chatvas
 l:PulseRN
 l:Flowie
 l:AI_Access_Auditor
+l:SwarmLLM
 l:VitaThemeCreator
 l:Anchor
 l:Deskmate
@@ -272,6 +274,7 @@ l:Seira
 l:Aptakube
 l:simple-s3-uploader
 l:runanode
+l:Ounce2NX
 l:NicotinD
 l:IngeCAD
 l:SSH-MITM
@@ -435,6 +438,7 @@ l:warlock3
 l:Kodare
 l:Packwright
 l:Kurumi
+l:Taskdesk
 l:TableCraft
 l:LayerZero
 l:Moonlight_Tizen_Installer
@@ -455,6 +459,7 @@ l:Volyx_Lens
 l:Night_Drop
 l:RetroGBFull_Toolkit
 l:Xyra
+l:SHELF
 l:Roxy
 l:KbWrite
 l:Vitaeum_AC
@@ -608,6 +613,7 @@ l:Caprock
 l:NowCaption
 l:converse_desktop
 l:nxshell
+l:Cheyenne
 l:qrcode-barcode-scanner
 l:LISTEN.moe
 l:Composa
@@ -1292,6 +1298,7 @@ l:Ghostex
 l:PutiaCNC
 l:13SentinelsAegisRimPC
 l:hd_fpv_video_tool
+l:CuteCut-Pro
 l:PaperOtter
 l:ps5-y2jb-installer
 l:Qawl
@@ -1514,6 +1521,7 @@ l:AI_Command_Center
 l:Scope_Launcher
 l:Aladdin_Collection
 l:JayJay
+l:LayoutCraft
 l:NoteMaster
 l:Parson
 l:Elio
@@ -1621,6 +1629,7 @@ l:BTS-CE-Lite
 l:TennoWorth
 l:Safe_Multisig
 l:SquirrelDisk
+l:Riflay
 l:Tutanota
 l:foxfolio
 l:MMModern
@@ -1679,6 +1688,7 @@ l:coomer
 l:YANGPA
 l:Harnss
 l:FrightWorks-no100f
+l:Stedding_Browser
 l:QQ_Music
 l:Open_Office_Studio
 l:BetterCast
@@ -1788,6 +1798,7 @@ l:Mockman
 l:Open_Nectar
 l:VibeiDE
 l:AgentOp
+l:biblioteca-traducciones
 l:Charnik
 l:revya-desktop
 l:Voca
@@ -1838,6 +1849,7 @@ l:ZPLab
 l:Hash-GUI
 l:CogineBot
 l:Proview
+l:purr
 l:ultra-tracker
 l:Peruse
 l:paradox-translation-toolkit
@@ -1860,6 +1872,7 @@ l:TennoScope
 l:LibrePDF
 l:POCOX
 l:Yoke_Calendar
+l:Outlo
 l:Streamlink
 l:tabularis
 l:Artisan
@@ -2069,6 +2082,7 @@ l:Snag
 l:Quick_Clone
 l:TweakSophia
 l:Happy
+l:Clocki
 l:PrintView3D
 l:mpc-qt
 l:PhotoTeleport
@@ -2199,6 +2213,7 @@ l:Console
 l:caprine
 l:Installer
 l:qcut
+l:Relief_Forge
 l:Citropy
 l:Aspect
 l:StormDesk
@@ -2271,6 +2286,7 @@ l:Proxmark_Studio
 l:Karpa
 l:limpet
 l:swyh-rs
+l:FocusPath
 l:Rusty_Riffs
 l:dh-to-do
 l:FloatLyrics
@@ -2327,7 +2343,6 @@ l:Tributary
 l:tallybook.yml
 l:ai-code-fusion
 l:Fluent_Reader
-l:VoiceStudio
 l:fheroes2_Save_Editor
 l:uArmStudio
 l:LibrePCB
@@ -2371,6 +2386,7 @@ l:Retro_Launcher
 l:Kubeterm
 l:dotsafe
 l:md-editor
+l:Remio_Host
 l:Messenger-Desktop-Client-Unofficial
 l:Seshboard
 l:Notion_Electron
@@ -2514,6 +2530,7 @@ l:SkeletonGame
 l:VoiceCut
 l:VizGraph
 l:LED.Custom.Palette
+l:AIChat-UI
 l:sqt
 l:SUbillManager
 l:qrl-wallet
@@ -2606,6 +2623,7 @@ l:bfx-report-electron
 l:IziProxy
 l:YAQMC
 l:westeroscraftlauncher
+l:LivingDeck
 l:BirdNET_Analyzer
 l:LOVR
 l:Datinium
@@ -2620,6 +2638,7 @@ l:penteos
 l:MangaBox
 l:JsonForge
 l:C-evo
+l:LilyTub
 l:Markman
 l:OCVvid2fulldome.txt
 l:JiV-881-synth
@@ -3057,6 +3076,7 @@ l:Kit
 l:pdfoxjs
 l:photoboggan
 l:Weeping_of_the_Empire
+l:KMRP-KOTOR-Modern-Restoration-Patch
 l:SteelSeries_GG
 l:Files.fm_Sync
 l:MCP_Dock
@@ -3304,7 +3324,9 @@ l:SpeakSlow
 l:Join_Desktop
 l:toyxyz_RGBMocap
 l:Doc77
+l:Waypoint
 l:pdf-sync
+l:BrisaSync
 l:MediaConchGUI
 l:Lucerne
 l:Angor
@@ -3315,12 +3337,12 @@ l:totk-pc-recomp
 l:AssayPlot
 l:Agent_Farm
 l:TokenClock
+l:Cryptocam_Companion
 l:contributor-toolkit
 l:diskfmt
 l:Omega_Star
 l:QQ
 l:LosslessCut
-l:Cryptocam_Companion
 l:Cura
 l:Astro_Editor
 l:ClownMapEd
@@ -3561,6 +3583,7 @@ l:sync-gui-public
 l:sticker-convert
 l:Hanami
 l:Rombo
+l:nsmbu-recomp
 l:installer
 l:SpeedyLoader
 l:OneDeck
@@ -3983,6 +4006,7 @@ l:Skiller
 l:MiniDSH
 l:Spectrum
 l:RocketX
+l:Octo
 l:Paint
 l:OdinSphereLeifthrasirPC
 l:PromptOptimizer
@@ -4112,6 +4136,7 @@ l:Snakie
 l:Snap_Desk
 l:MiniZinc_IDE
 l:Sonic_Ripper
+l:Alpine_Client
 l:VZT_Flow
 l:Universal_Session_Viewer
 l:PaperDuet
@@ -4124,6 +4149,7 @@ l:Y_A_W_N
 l:Spectra_PDF
 l:celPix
 l:Standard_of_Iron
+l:DuoDesk
 l:tldraw_offline_nightly
 l:KCalc
 l:Doriterm
@@ -4191,7 +4217,6 @@ l:Filegram
 l:InterSpec
 l:RBDL-Toolkit
 l:Vease
-l:DuoDesk
 l:Vocal_Teleprompter
 l:ECT_EVE_Assets
 l:Dinatos
@@ -4248,6 +4273,7 @@ l:Teahouse
 l:AxiBridge
 l:YangDownloader
 l:MediaLyze
+l:Havne
 l:Seeksy
 l:USBSID-Configtool
 l:Amplitude_Soundboard
@@ -4349,6 +4375,5 @@ l:Prism_Desktop
 l:PlanCraft
 l:IGdm
 l:DeepAI
-l:Alpine_Client
 l:Seqora
 l:Crescat
