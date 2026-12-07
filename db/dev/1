@@ -1298,7 +1298,6 @@ l:Ghostex
 l:PutiaCNC
 l:13SentinelsAegisRimPC
 l:hd_fpv_video_tool
-l:CuteCut-Pro
 l:PaperOtter
 l:ps5-y2jb-installer
 l:Qawl
@@ -3252,7 +3251,6 @@ l:Mux
 l:Daphne
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
-l:Beam_Research_Toolkit
 l:Android-debloater
 l:Knowte
 l:CP2130_Commander
@@ -3337,7 +3335,6 @@ l:totk-pc-recomp
 l:AssayPlot
 l:Agent_Farm
 l:TokenClock
-l:Cryptocam_Companion
 l:contributor-toolkit
 l:diskfmt
 l:Omega_Star
@@ -3354,6 +3351,7 @@ l:ProtasovVPN
 l:jsBudbrainsFxStudio
 l:Guitarist_Tools
 l:Drawpile
+l:Beam_Research_Toolkit
 l:Surge
 l:RustDesk
 l:ComplianceGuard
@@ -3510,6 +3508,7 @@ l:Octet_Draw
 l:Parameter_Manager
 l:Periskopos
 l:qikQR
+l:Cryptocam_Companion
 l:Gitbumr
 l:NGOmate
 l:ZCodium
@@ -3700,6 +3699,7 @@ l:Dead_Rising_2_Case_Zero_Xenon_Recomp
 l:Kement
 l:Creality_Print
 l:MuWire
+l:Alpine_Client
 l:G9BrowserAgent
 l:BrainWaves
 l:OpenMango
@@ -4136,7 +4136,6 @@ l:Snakie
 l:Snap_Desk
 l:MiniZinc_IDE
 l:Sonic_Ripper
-l:Alpine_Client
 l:VZT_Flow
 l:Universal_Session_Viewer
 l:PaperDuet
@@ -4149,7 +4148,6 @@ l:Y_A_W_N
 l:Spectra_PDF
 l:celPix
 l:Standard_of_Iron
-l:DuoDesk
 l:tldraw_offline_nightly
 l:KCalc
 l:Doriterm
@@ -4368,12 +4366,14 @@ l:Qwarks_Awakening
 l:Requesto
 l:GitChef
 l:keqdroid
+l:Kite
 l:Zalos
 l:Hypnos
 l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
+l:DuoDesk
 l:DeepAI
 l:Seqora
 l:Crescat
