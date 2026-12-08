@@ -1298,6 +1298,7 @@ l:Ghostex
 l:PutiaCNC
 l:13SentinelsAegisRimPC
 l:hd_fpv_video_tool
+l:CuteCut-Pro
 l:PaperOtter
 l:ps5-y2jb-installer
 l:Qawl
@@ -2213,7 +2214,6 @@ l:caprine
 l:Installer
 l:qcut
 l:Relief_Forge
-l:Citropy
 l:Aspect
 l:StormDesk
 l:fSpy
@@ -3351,7 +3351,6 @@ l:ProtasovVPN
 l:jsBudbrainsFxStudio
 l:Guitarist_Tools
 l:Drawpile
-l:Beam_Research_Toolkit
 l:Surge
 l:RustDesk
 l:ComplianceGuard
@@ -3508,7 +3507,6 @@ l:Octet_Draw
 l:Parameter_Manager
 l:Periskopos
 l:qikQR
-l:Cryptocam_Companion
 l:Gitbumr
 l:NGOmate
 l:ZCodium
@@ -3540,6 +3538,7 @@ l:Ultimatter
 l:PlainRepo
 l:CC_Logins
 l:Pulsar
+l:Cryptocam_Companion
 l:getswell
 l:Get_It
 l:OpenResearch
@@ -3699,7 +3698,6 @@ l:Dead_Rising_2_Case_Zero_Xenon_Recomp
 l:Kement
 l:Creality_Print
 l:MuWire
-l:Alpine_Client
 l:G9BrowserAgent
 l:BrainWaves
 l:OpenMango
@@ -4107,6 +4105,7 @@ l:Framewright
 l:TeXworks
 l:Qt5Demo
 l:Vessel
+l:DuoDesk
 l:Stacer
 l:NepaliUnicode
 l:sdl_img
@@ -4373,7 +4372,8 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
-l:DuoDesk
-l:DeepAI
+l:Alpine_Client
+l:Beam_Research_Toolkit
 l:Seqora
+l:DeepAI
 l:Crescat
