@@ -779,6 +779,7 @@ l:xpeccy-plus
 l:Termindo
 l:Helecho
 l:nudelta
+l:FitGirl-Repacks-Downloader
 l:CoreOps
 l:xune-releases
 l:MIX-agent
@@ -1298,7 +1299,6 @@ l:Ghostex
 l:PutiaCNC
 l:13SentinelsAegisRimPC
 l:hd_fpv_video_tool
-l:CuteCut-Pro
 l:PaperOtter
 l:ps5-y2jb-installer
 l:Qawl
@@ -1841,6 +1841,7 @@ l:CompareCraft
 l:Espanso.GUI
 l:twinmap_forever
 l:ubpm
+l:OnAir_SDR
 l:FrameExtractor
 l:Duplex
 l:RedGem
@@ -2286,6 +2287,7 @@ l:Karpa
 l:limpet
 l:swyh-rs
 l:FocusPath
+l:SideSpeed
 l:Rusty_Riffs
 l:dh-to-do
 l:FloatLyrics
@@ -2342,6 +2344,8 @@ l:Tributary
 l:tallybook.yml
 l:ai-code-fusion
 l:Fluent_Reader
+l:VoiceStudio
+l:SWHub
 l:fheroes2_Save_Editor
 l:uArmStudio
 l:LibrePCB
@@ -2542,6 +2546,7 @@ l:Ark.Desktop.Wallet
 l:kde-sticky-notes
 l:TotoroNext-Avalonia
 l:DS1_Studio
+l:agent_remote_control
 l:AQW_Lodestar
 l:Haarness
 l:whu-library-seat
@@ -2629,6 +2634,7 @@ l:Datinium
 l:TMPlayer
 l:RESO_Tools
 l:Microbot_Launcher
+l:DeepWrite
 l:Webamp
 l:CoreStuff
 l:deb2appimage
@@ -3016,6 +3022,7 @@ l:Ocarina_Journal
 l:RongYou
 l:notepadqq
 l:ISDT_Charge_Utility
+l:iKoch
 l:RigMatch
 l:edge
 l:BetterYandexMusic
@@ -3335,6 +3342,7 @@ l:totk-pc-recomp
 l:AssayPlot
 l:Agent_Farm
 l:TokenClock
+l:Beam_Research_Toolkit
 l:contributor-toolkit
 l:diskfmt
 l:Omega_Star
@@ -3413,6 +3421,7 @@ l:arokiyam-app
 l:LazPaint
 l:Scilab
 l:Codync
+l:Cryptocam_Companion
 l:Poltergeist
 l:Quotum
 l:DefJamFFNY-recomp
@@ -3477,6 +3486,7 @@ l:James
 l:Metroid_Dread_Recomp
 l:Ruston_Mail
 l:Multi_Codex
+l:Hotspot-Bypass-VPN-Unlimited-Hotspot
 l:Scrite
 l:canto-widget
 l:MemoSync
@@ -3538,7 +3548,6 @@ l:Ultimatter
 l:PlainRepo
 l:CC_Logins
 l:Pulsar
-l:Cryptocam_Companion
 l:getswell
 l:Get_It
 l:OpenResearch
@@ -3595,6 +3604,7 @@ l:ScrapeLens
 l:BitShares
 l:Backtickle
 l:Orivon_Browser
+l:GOLEM
 l:WispTerm
 l:Kitupiikki
 l:YPtun
@@ -3997,6 +4007,7 @@ l:LamaVibe
 l:Cafe_Code
 l:cycloidgen
 l:Apla
+l:Cachemire
 l:Viper_Browser
 l:Portly
 l:OpenADE
@@ -4105,7 +4116,6 @@ l:Framewright
 l:TeXworks
 l:Qt5Demo
 l:Vessel
-l:DuoDesk
 l:Stacer
 l:NepaliUnicode
 l:sdl_img
@@ -4135,6 +4145,7 @@ l:Snakie
 l:Snap_Desk
 l:MiniZinc_IDE
 l:Sonic_Ripper
+l:Alpine_Client
 l:VZT_Flow
 l:Universal_Session_Viewer
 l:PaperDuet
@@ -4185,6 +4196,7 @@ l:RoboRock_Control_Center
 l:ircuitry
 l:PC_Recap
 l:Latent_Model_Organizer
+l:stow
 l:SmeggTuner
 l:colmap-openmvs-app
 l:HATS
@@ -4372,8 +4384,7 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
-l:Alpine_Client
-l:Beam_Research_Toolkit
-l:Seqora
+l:DuoDesk
 l:DeepAI
+l:Seqora
 l:Crescat
