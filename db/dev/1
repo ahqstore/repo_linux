@@ -1394,7 +1394,6 @@ l:unsloth
 l:XKNX_Editor
 l:BioManager
 l:Jotter
-l:Dodaios
 l:redcolumn
 l:Minetest
 l:S-1_Utility
@@ -1455,6 +1454,7 @@ l:StreamHub
 l:Blue_Baton
 l:GDevelop
 l:Video_Helper
+l:Firelink
 l:deltachat-desktop
 l:PandoraBox
 l:mochi-recorder
@@ -1896,7 +1896,6 @@ l:FrameFlow
 l:falcon-sql-client
 l:Superharness
 l:Exponential
-l:Personal_Jarvis
 l:Waterfox_Classic
 l:Manul
 l:VeneraNext
@@ -3247,6 +3246,7 @@ l:SerialPort_Assistant
 l:Open_Burning_Suite
 l:Tikkocampus
 l:LampixJS
+l:Cryptocam_Companion
 l:Soil
 l:Agents
 l:Halvora
@@ -3290,6 +3290,7 @@ l:HookEcho
 l:DJ_USB_Tkit
 l:iss2000-recomp
 l:Annimate
+l:Beam_Research_Toolkit
 l:Vessel_Browser
 l:KOBridge
 l:TikTools
@@ -3342,7 +3343,6 @@ l:totk-pc-recomp
 l:AssayPlot
 l:Agent_Farm
 l:TokenClock
-l:Beam_Research_Toolkit
 l:contributor-toolkit
 l:diskfmt
 l:Omega_Star
@@ -3421,7 +3421,6 @@ l:arokiyam-app
 l:LazPaint
 l:Scilab
 l:Codync
-l:Cryptocam_Companion
 l:Poltergeist
 l:Quotum
 l:DefJamFFNY-recomp
@@ -3542,6 +3541,7 @@ l:Silo
 l:AnkiGammon
 l:siyuan-patch
 l:DVD_Forge
+l:DuoDesk
 l:olcvpn-client
 l:buildpipe
 l:Ultimatter
@@ -4264,6 +4264,7 @@ l:InferencePort_AI
 l:Jacksum
 l:OpenOnyx
 l:alttp-zig
+l:DeepAI
 l:Splitlane
 l:Podscape
 l:NeuroDB
@@ -4384,7 +4385,5 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
-l:DuoDesk
-l:DeepAI
 l:Seqora
 l:Crescat
