@@ -560,6 +560,7 @@ l:ungoogled-chromium-portable
 l:OCVvid2fulldome
 l:Standard_Notes
 l:EShot
+l:OxideMerge
 l:nhlhitzpro-recomp
 l:Scraper
 l:ChartCaddy
@@ -678,6 +679,7 @@ l:Source2Viewer_-_d2pfx
 l:CallMeClaude
 l:CNC_Craft
 l:Streamon
+l:dectalk-rs
 l:Agent_Durbar
 l:Procyon
 l:OpenSharkX11
@@ -980,6 +982,7 @@ l:Skycoin
 l:PowerliminalsPlayer-3.0
 l:subtitles-composer-app
 l:Nanna_Baby_Monitor
+l:JobFoundry
 l:Lightning
 l:Sparrowhawk
 l:Endless_Sky
@@ -1195,6 +1198,7 @@ l:DeadGame-2048
 l:K1tty_Tools
 l:Open_Planner_Studio
 l:RemindMe
+l:lifeGLANCE
 l:EPL-Viz
 l:SafeHouse
 l:Friction
@@ -1487,6 +1491,7 @@ l:DeepSync
 l:excalidraw-desktop
 l:Skykeep
 l:Linger
+l:stemify-audio-splitter
 l:Shadow
 l:marktext
 l:StatusPilatus
@@ -1503,7 +1508,6 @@ l:Insight
 l:sharkfin
 l:JellyBoxPlayer
 l:VideoCull
-l:Tatap
 l:EiskaltDC++
 l:pixal-releases
 l:The_Fretboard_Game
@@ -1681,6 +1685,7 @@ l:Offline_Search_Engine
 l:qr-code-generator-desktop
 l:beurerscalemanager
 l:Reframe
+l:nurb
 l:Firefox
 l:Radioss
 l:CoreUniverse
@@ -1792,6 +1797,7 @@ l:LunoDB
 l:WorkFlowy
 l:Tanzo
 l:GVim
+l:Cota_PDF
 l:LiveClaw
 l:Jiyue
 l:Mockman
@@ -2069,6 +2075,7 @@ l:CrossMacro
 l:waftty
 l:Sirr
 l:Subtitld
+l:Halo_3_Reloaded
 l:Heroic
 l:Robota
 l:SpamBuster
@@ -2628,6 +2635,7 @@ l:YAQMC
 l:westeroscraftlauncher
 l:LivingDeck
 l:BirdNET_Analyzer
+l:FlashGBX
 l:LOVR
 l:Datinium
 l:TMPlayer
@@ -2895,6 +2903,7 @@ l:MyMusik
 l:MultiworldGG
 l:PCM_Transport
 l:Rewamp
+l:netease-mini-player
 l:jsBudbrainLimiter
 l:todo-bash
 l:FerrumPix
@@ -3081,6 +3090,7 @@ l:Kit
 l:pdfoxjs
 l:photoboggan
 l:Weeping_of_the_Empire
+l:ReSettlered4
 l:KMRP-KOTOR-Modern-Restoration-Patch
 l:SteelSeries_GG
 l:Files.fm_Sync
@@ -3246,7 +3256,6 @@ l:SerialPort_Assistant
 l:Open_Burning_Suite
 l:Tikkocampus
 l:LampixJS
-l:Cryptocam_Companion
 l:Soil
 l:Agents
 l:Halvora
@@ -3258,6 +3267,7 @@ l:Mux
 l:Daphne
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
+l:Cryptocam_Companion
 l:Android-debloater
 l:Knowte
 l:CP2130_Commander
@@ -3541,13 +3551,13 @@ l:Silo
 l:AnkiGammon
 l:siyuan-patch
 l:DVD_Forge
-l:DuoDesk
 l:olcvpn-client
 l:buildpipe
 l:Ultimatter
 l:PlainRepo
 l:CC_Logins
 l:Pulsar
+l:YouputDesk
 l:getswell
 l:Get_It
 l:OpenResearch
@@ -3654,6 +3664,7 @@ l:sleek
 l:Materialious
 l:OpenTerm5
 l:TurboWarp
+l:SlideCraft
 l:C64KERNALGenesis
 l:MDEZ
 l:swradio
@@ -3767,6 +3778,7 @@ l:J-micx
 l:PKHeX-Avalonia
 l:Circle-Z
 l:whistle-client
+l:hyprland-camera
 l:hotspot
 l:Cascade_Image_Editor
 l:Doggy_Player
@@ -3928,6 +3940,7 @@ l:Hashcat.Reactor
 l:Styx
 l:Pingnoo
 l:QElectroTech
+l:Reze
 l:Yoink
 l:Tree_Todo
 l:ElectrumRhodium
@@ -4145,7 +4158,6 @@ l:Snakie
 l:Snap_Desk
 l:MiniZinc_IDE
 l:Sonic_Ripper
-l:Alpine_Client
 l:VZT_Flow
 l:Universal_Session_Viewer
 l:PaperDuet
@@ -4158,6 +4170,7 @@ l:Y_A_W_N
 l:Spectra_PDF
 l:celPix
 l:Standard_of_Iron
+l:DeepAI
 l:tldraw_offline_nightly
 l:KCalc
 l:Doriterm
@@ -4251,6 +4264,7 @@ l:SonaWave-Release
 l:Apparition
 l:ultraView
 l:ima2-gen
+l:StellarHub
 l:MuPDF
 l:PacketSender
 l:ClamUI
@@ -4260,11 +4274,11 @@ l:Responsively
 l:LibreMerge
 l:Ripes
 l:BibaVPN
+l:DuoDesk
 l:InferencePort_AI
 l:Jacksum
 l:OpenOnyx
 l:alttp-zig
-l:DeepAI
 l:Splitlane
 l:Podscape
 l:NeuroDB
@@ -4313,6 +4327,7 @@ l:lumi
 l:Materialize
 l:Buche
 l:Waypaper-Engine
+l:Kertomus
 l:QOwnNotes
 l:Zonith
 l:MarioKartSuperCircuitRecomp
@@ -4385,5 +4400,6 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
+l:Alpine_Client
 l:Seqora
 l:Crescat
