@@ -1303,6 +1303,7 @@ l:Ghostex
 l:PutiaCNC
 l:13SentinelsAegisRimPC
 l:hd_fpv_video_tool
+l:CuteCut-Pro
 l:PaperOtter
 l:ps5-y2jb-installer
 l:Qawl
@@ -3267,7 +3268,6 @@ l:Mux
 l:Daphne
 l:Freedom.Loader
 l:ShadowOfTheBeastPC
-l:Cryptocam_Companion
 l:Android-debloater
 l:Knowte
 l:CP2130_Commander
@@ -3300,7 +3300,6 @@ l:HookEcho
 l:DJ_USB_Tkit
 l:iss2000-recomp
 l:Annimate
-l:Beam_Research_Toolkit
 l:Vessel_Browser
 l:KOBridge
 l:TikTools
@@ -3431,6 +3430,7 @@ l:arokiyam-app
 l:LazPaint
 l:Scilab
 l:Codync
+l:Cryptocam_Companion
 l:Poltergeist
 l:Quotum
 l:DefJamFFNY-recomp
@@ -3581,6 +3581,7 @@ l:SuperOne
 l:GameFlex
 l:NiceDB
 l:vidcord
+l:Alpine_Client
 l:Flux
 l:index0-releases
 l:Shiv
@@ -4170,7 +4171,6 @@ l:Y_A_W_N
 l:Spectra_PDF
 l:celPix
 l:Standard_of_Iron
-l:DeepAI
 l:tldraw_offline_nightly
 l:KCalc
 l:Doriterm
@@ -4274,7 +4274,6 @@ l:Responsively
 l:LibreMerge
 l:Ripes
 l:BibaVPN
-l:DuoDesk
 l:InferencePort_AI
 l:Jacksum
 l:OpenOnyx
@@ -4400,6 +4399,8 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
-l:Alpine_Client
+l:DuoDesk
+l:Beam_Research_Toolkit
+l:DeepAI
 l:Seqora
 l:Crescat
