@@ -1131,6 +1131,7 @@ l:Aqloss
 l:fmradio
 l:Swamp_Swap
 l:Iridium_Wallet
+l:NetHack_Tiles_Client
 l:Mimick
 l:DSH_Java_Desktop
 l:MoneyUnderBed-DeskPet
@@ -1882,7 +1883,6 @@ l:map-matching-2
 l:Rezeptor
 l:BK_Study_Desk
 l:Imagine
-l:MoonlightWeb
 l:BimCraft
 l:PICO_Store_Lab
 l:Meiro
@@ -2066,6 +2066,7 @@ l:Selfbot
 l:go2tv
 l:YT-Forge
 l:Tesserin-pro
+l:Emberr
 l:MepMail
 l:Open-SSTV
 l:revpdf-release
@@ -3485,6 +3486,7 @@ l:diskfmt
 l:Omega_Star
 l:QQ
 l:LosslessCut
+l:Beam_Research_Toolkit
 l:Cura
 l:Astro_Editor
 l:ClownMapEd
@@ -3506,6 +3508,7 @@ l:AnelfAgent
 l:CoreTime
 l:HikariSub
 l:Chiral-FTP
+l:Cryptocam_Companion
 l:GT-MuslimApp
 l:Hexinator
 l:ttth
@@ -3811,9 +3814,7 @@ l:WhatsApp-Desktop
 l:GreenTunnel
 l:NekoTrail
 l:clorio-desktop
-l:Cryptocam_Companion
 l:APS-Generator
-l:Styr
 l:StillSound_Studio
 l:RetroArch
 l:Slacktronic
@@ -4159,6 +4160,7 @@ l:Medusa_Clip
 l:IrScrutinizer
 l:FranceTV
 l:DigUp
+l:bdinfo-rs
 l:Skyward
 l:TokenSmith
 l:LamaVibe
@@ -4260,6 +4262,7 @@ l:Listen1
 l:Winboat
 l:Vipster
 l:Prompt_Evaluator
+l:DeepAI
 l:Milagre
 l:termimus-ssh
 l:sample-client-for-amazon-bedrock
@@ -4428,7 +4431,6 @@ l:HeroicGamesLauncher
 l:LibreMerge
 l:Ripes
 l:BibaVPN
-l:DuoDesk
 l:InferencePort_AI
 l:Jacksum
 l:OpenOnyx
@@ -4518,7 +4520,6 @@ l:kanbots
 l:AstroBurst
 l:NEFORUM
 l:Toph
-l:Alpine_Client
 l:Kuhlers_GELUMPE
 l:Vibe_Typer
 l:Fox_VPN
@@ -4559,7 +4560,7 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
-l:Beam_Research_Toolkit
-l:DeepAI
-l:Crescat
 l:Seqora
+l:Crescat
+l:Alpine_Client
+l:DuoDesk
