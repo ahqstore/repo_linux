@@ -3348,6 +3348,7 @@ l:Kanso
 l:Heronite
 l:Agent_Pulse
 l:City_Hub
+l:Beam_Research_Toolkit
 l:AppuBot
 l:FTPeach
 l:Loukai
@@ -3513,7 +3514,6 @@ l:Novelist
 l:Strata
 l:Crypter
 l:Whisperio
-l:Cryptocam_Companion
 l:TweakPHP
 l:kensaku
 l:SkillVault
@@ -3591,7 +3591,6 @@ l:ProtasovVPN
 l:jsBudbrainsFxStudio
 l:Guitarist_Tools
 l:Drawpile
-l:Beam_Research_Toolkit
 l:Surge
 l:RustDesk
 l:ComplianceGuard
@@ -3602,6 +3601,7 @@ l:AnelfAgent
 l:CoreTime
 l:HikariSub
 l:Chiral-FTP
+l:Cryptocam_Companion
 l:GT-MuslimApp
 l:Hexinator
 l:ttth
@@ -3855,6 +3855,7 @@ l:MCP2210_Commander
 l:MeshInspector
 l:ViveStream.Revived
 l:Pulse
+l:DuoDesk
 l:lanes
 l:Applyer
 l:Mumble
@@ -4548,7 +4549,6 @@ l:HeroicGamesLauncher
 l:LibreMerge
 l:Ripes
 l:BibaVPN
-l:DuoDesk
 l:InferencePort_AI
 l:Jacksum
 l:OpenOnyx
@@ -4631,6 +4631,7 @@ l:DBI_Backend
 l:Stellio
 l:Country-Box
 l:WRC_Rally_Evolved
+l:DeepAI
 l:Rufux
 l:BLDesk
 l:Zomello
@@ -4680,6 +4681,5 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
-l:DeepAI
 l:Seqora
 l:Crescat
