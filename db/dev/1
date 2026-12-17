@@ -3754,7 +3754,6 @@ l:AnkiGammon
 l:siyuan-patch
 l:Orbital_X
 l:DVD_Forge
-l:Cryptocam_Companion
 l:olcvpn-client
 l:buildpipe
 l:Ultimatter
@@ -3824,7 +3823,6 @@ l:Kitupiikki
 l:YPtun
 l:Prism
 l:HarnessForge-Public
-l:Alpine_Client
 l:YARC
 l:Copilot-API
 l:Kai
@@ -3998,7 +3996,6 @@ l:hyprland-camera
 l:hotspot
 l:Cascade_Image_Editor
 l:Doggy_Player
-l:Beam_Research_Toolkit
 l:TermTube
 l:CivilCraft
 l:CubicleCrew
@@ -4112,6 +4109,7 @@ l:LiveFaceSwap
 l:ClearPlay
 l:pal
 l:CroccoSpectrum
+l:Cryptocam_Companion
 l:Electron_Cash
 l:FLAC_Verifier
 l:YouTubeGO
@@ -4201,6 +4199,7 @@ l:mrmd-electron
 l:CorePaint
 l:DeepSeek_Bot
 l:NoteConnection
+l:Alpine_Client
 l:PolkaKey
 l:Jam
 l:xmmusic
@@ -4216,6 +4215,7 @@ l:Dead_Rising_2_Case_West_Xenon_Recomp
 l:labokit-electron
 l:Astra
 l:ECOS_Studio
+l:Beam_Research_Toolkit
 l:lindbergh-loader
 l:TopoSaic
 l:Lab_Ledger
@@ -4379,6 +4379,7 @@ l:Stacer
 l:NepaliUnicode
 l:sdl_img
 l:FlyingCarpet
+l:DuoDesk
 l:VeloPopuli
 l:MesenOrion
 l:Hexagon_Call
@@ -4659,6 +4660,5 @@ l:Prism_Desktop
 l:PlanCraft
 l:IGdm
 l:DeepAI
-l:DuoDesk
 l:Seqora
 l:Crescat
