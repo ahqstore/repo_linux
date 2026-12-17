@@ -1,3 +1,4 @@
+l:Diri
 l:BladeVault
 l:PPUX
 l:sunshine
@@ -108,6 +109,7 @@ l:Sigil
 l:Minecraft_Pi_Reborn_Server
 l:Pext
 l:rpm
+l:git-updater
 l:Rustroom
 l:Storybook
 l:Pocket_Browser
@@ -248,6 +250,7 @@ l:Singlebox
 l:WatchIt
 l:Myanmar.Glyph.Studio
 l:Gridline
+l:Field_Notes
 l:PCPanel
 l:Aegis
 l:RegionBool
@@ -434,6 +437,7 @@ l:mahjong-utils
 l:VisualLVMRemote.yml
 l:Producer_Player
 l:PartCraft
+l:biblia-sagrada
 l:PixivBiu_Desktop
 l:ArcadeManager
 l:OpenMathpix
@@ -472,6 +476,7 @@ l:warlock3
 l:Kodare
 l:Packwright
 l:Kurumi
+l:Ressac
 l:Taskdesk
 l:TableCraft
 l:LayerZero
@@ -684,6 +689,7 @@ l:TriCoreDownloader
 l:PageEdit
 l:Trina_AX
 l:YumeShelf
+l:MahoDown
 l:Quixel_Bridge
 l:Clippy_Vision
 l:snapshot-slider
@@ -742,6 +748,7 @@ l:T-Money
 l:StreetsOfRageProject
 l:Rebaslight
 l:MeshMC
+l:lolPing
 l:todofy
 l:linuxdeployqt
 l:openXJV
@@ -813,6 +820,7 @@ l:StellarVisor
 l:ReShade
 l:SwissKnife_for_MS_Graph
 l:FFUI
+l:GPUTube
 l:Invoiso
 l:Marginalia
 l:Bernie
@@ -866,6 +874,7 @@ l:bodegaone-releases
 l:Ruach_Studio
 l:Rusty_Inbox
 l:Basesmall
+l:ProcessFlow_Architect
 l:absotui
 l:BeeBranch
 l:Soreno
@@ -1111,6 +1120,7 @@ l:TreeSheets
 l:FireForm
 l:RemNote
 l:Kdevelop
+l:Pullwave
 l:Treeix
 l:MaximumTrainer_Redux
 l:SimDSP
@@ -1557,6 +1567,7 @@ l:Play_2048
 l:FM-1_Emulator
 l:shiddat-releases
 l:Moonlight-Qt-Mic
+l:playhound
 l:voyageai-cli
 l:SnippetStore
 l:NereusSDR
@@ -1679,6 +1690,7 @@ l:Todoist
 l:Media_Sort
 l:EternalModManager
 l:FlacCompagnon
+l:LF2-Port
 l:arqGBA
 l:Varve
 l:Sabaki
@@ -1799,6 +1811,7 @@ l:BetterCast
 l:SigmaStudio
 l:AFSplug
 l:Planes
+l:clove
 l:CxShell
 l:Hubbub
 l:MQTTX
@@ -2309,6 +2322,7 @@ l:PearGuard
 l:VRRTest
 l:Cate-Desktop
 l:jsBudbrainWorld
+l:shortcuts
 l:X-Plane_737NG_Maintenance_Toolkit
 l:Farrey
 l:CapacityTester
@@ -2322,6 +2336,7 @@ l:Agentrix
 l:Steam_Manifest_Downloader
 l:EVE_Console
 l:Rakazo
+l:deckd
 l:kora-framework
 l:NullChat
 l:Genaicode
@@ -2397,6 +2412,7 @@ l:FastTrack
 l:arqPSX
 l:Book_Manager
 l:light-git-client
+l:achu
 l:XMedCon
 l:QaterialHotReload
 l:NanoDesk-releases
@@ -2511,6 +2527,7 @@ l:OCPQ
 l:Janice
 l:Streaming
 l:landfern
+l:Ninebrains
 l:sbe
 l:BrewMate
 l:android-messages-desktop
@@ -2533,6 +2550,7 @@ l:PhotoQt
 l:Scanthesis
 l:Retro_Launcher
 l:Kubeterm
+l:AgISOVirtualTerminal
 l:dotsafe
 l:md-editor
 l:Remio_Host
@@ -2964,6 +2982,7 @@ l:Dawsha
 l:steam-rom-manager
 l:SpelaionDB
 l:Extreme.InfiniTV
+l:Mako_Client
 l:marlin-conf
 l:Signal
 l:DBFlux
@@ -3085,10 +3104,12 @@ l:Anything
 l:todo-bash
 l:FerrumPix
 l:dcat
+l:LZ_Multicam_Planner
 l:MarkupCraft
 l:Genesis
 l:Gai
 l:OpenSCP
+l:StartPack
 l:OpenMausBot
 l:Friday
 l:pearcal-native
@@ -3366,6 +3387,7 @@ l:Karasu
 l:Kate
 l:Chatbox
 l:Dhewm3
+l:NAM-Mixer
 l:qtrfpowermeter
 l:Fidias_Database_Migration_App
 l:Marina
@@ -3580,6 +3602,7 @@ l:AnelfAgent
 l:CoreTime
 l:HikariSub
 l:Chiral-FTP
+l:Beam_Research_Toolkit
 l:GT-MuslimApp
 l:Hexinator
 l:ttth
@@ -3657,6 +3680,7 @@ l:ModelCraft
 l:Tuvora
 l:CrossCode_Map_Editor
 l:Open_Recruiter
+l:Cryptocam_Companion
 l:paint.software
 l:Skills_Hub
 l:Linux_Guard
@@ -3752,6 +3776,7 @@ l:Token_Dashboard
 l:Silo
 l:AnkiGammon
 l:siyuan-patch
+l:Tokai
 l:Orbital_X
 l:DVD_Forge
 l:olcvpn-client
@@ -3974,7 +3999,6 @@ l:GmodContentInstaller
 l:Notes
 l:middle-earth-player
 l:postman-gpui
-l:Cinekive
 l:EnsoCode
 l:Claude_Desktop_Pet
 l:Wild9Recomp
@@ -4083,6 +4107,7 @@ l:celer
 l:ExeForge
 l:RUNE
 l:Marea
+l:OpenHUD
 l:jsCPUMonitor
 l:jellytoast
 l:DoubleCommander
@@ -4109,7 +4134,6 @@ l:LiveFaceSwap
 l:ClearPlay
 l:pal
 l:CroccoSpectrum
-l:Cryptocam_Companion
 l:Electron_Cash
 l:FLAC_Verifier
 l:YouTubeGO
@@ -4121,6 +4145,7 @@ l:SynfigStudio
 l:Open_Cowork
 l:Elements
 l:Network_Monitor
+l:Alpine_Client
 l:elzabrowser
 l:vlcmediaplayerv2
 l:Smoothy
@@ -4199,7 +4224,6 @@ l:mrmd-electron
 l:CorePaint
 l:DeepSeek_Bot
 l:NoteConnection
-l:Alpine_Client
 l:PolkaKey
 l:Jam
 l:xmmusic
@@ -4215,7 +4239,6 @@ l:Dead_Rising_2_Case_West_Xenon_Recomp
 l:labokit-electron
 l:Astra
 l:ECOS_Studio
-l:Beam_Research_Toolkit
 l:lindbergh-loader
 l:TopoSaic
 l:Lab_Ledger
@@ -4348,6 +4371,7 @@ l:Kettu
 l:AlienResurrectionRecompilation
 l:school-sections
 l:PodLocal
+l:DuoDesk
 l:Wiim_Control
 l:Pergament
 l:postured
@@ -4379,7 +4403,6 @@ l:Stacer
 l:NepaliUnicode
 l:sdl_img
 l:FlyingCarpet
-l:DuoDesk
 l:VeloPopuli
 l:MesenOrion
 l:Hexagon_Call
@@ -4659,6 +4682,6 @@ l:LOKA
 l:Prism_Desktop
 l:PlanCraft
 l:IGdm
-l:DeepAI
 l:Seqora
+l:DeepAI
 l:Crescat
