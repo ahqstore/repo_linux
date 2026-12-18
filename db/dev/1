@@ -1944,6 +1944,7 @@ l:Git_City
 l:SynfigStudio
 l:TYSA
 l:Scatter
+l:Beam_Research_Toolkit
 l:MacroHard_Todo
 l:CDPlayer
 l:ARAnyM
@@ -2354,6 +2355,7 @@ l:TransKit_Desktop
 l:todometer
 l:Caesar
 l:Steem_Messenger
+l:Seqora
 l:Wireboi
 l:NS2Bench
 l:OSRS_Tools
@@ -2572,7 +2574,6 @@ l:Onenote
 l:base
 l:NicotinD
 l:qpp::cad
-l:Beam_Research_Toolkit
 l:BimCraft
 l:Locator-Labs-App-Releases
 l:TermLoop
@@ -2653,6 +2654,7 @@ l:GT-DAYN
 l:PaperDuet
 l:Shannon_Calculator
 l:ReEmu
+l:DeepAI
 l:mutool
 l:Althar
 l:Ebook_Reader
@@ -2799,7 +2801,6 @@ l:Dota2_CFG_Changer
 l:CaretFlow
 l:Orfeo
 l:Pulsar
-l:DeepAI
 l:PlayMe
 l:TakeoffCraft
 l:Flashback
@@ -3253,7 +3254,6 @@ l:Launchpad
 l:Flippy_Qualitative_Testbench
 l:bootstrap-love2d-project
 l:Servez
-l:Seqora
 l:ImagePlay
 l:attu
 l:Electrum
@@ -3330,7 +3330,6 @@ l:Pelusica
 l:meshtastic-plus
 l:Yoke_Calendar
 l:RapidCMI5
-l:Cryptocam_Companion
 l:MuWire
 l:Clawd-on-Desk
 l:qr-code-generator-desktop
@@ -3852,6 +3851,7 @@ l:JsonForge
 l:Lee_Label
 l:EternalModManager
 l:PS2-Servers
+l:Alpine_Client
 l:LastWave_Desktop
 l:Codex_App
 l:Slopera
@@ -4162,6 +4162,7 @@ l:piwi
 l:SimpleNotes
 l:PPUX
 l:WorkFlowy
+l:DuoDesk
 l:ImExample
 l:BaijiMangaViewer
 l:youtube-music-desktop
@@ -4370,7 +4371,6 @@ l:Ferry
 l:RigRoom
 l:QaterialHotReload
 l:PIA
-l:DuoDesk
 l:Mages
 l:Tonnet_Browser
 l:ACE-Step_Studio
@@ -4419,7 +4419,6 @@ l:D2RLoader
 l:pomotroid
 l:FormDAM
 l:Steam_Achievement_Notifier
-l:Alpine_Client
 l:Wonderwall
 l:FireVoice
 l:Tiled
@@ -4722,4 +4721,5 @@ l:EdgeStation
 l:Open_Game_Master
 l:Trinity_Desktop
 l:celer
+l:Cryptocam_Companion
 l:Crescat
