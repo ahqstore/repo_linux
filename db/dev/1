@@ -183,6 +183,7 @@ l:app
 l:AxiBridge
 l:MAngbandClient
 l:The_Office
+l:Serika_Code
 l:LibreOfficeStill
 l:xdesign
 l:Maestro
@@ -242,6 +243,7 @@ l:CoreStats
 l:DbGate
 l:GrammarLLM
 l:autoEdit2
+l:Open_Bot_Police
 l:Konsole
 l:stretchly
 l:Singlebox
@@ -273,6 +275,7 @@ l:Lucid
 l:ZumiBot
 l:QQ_Music
 l:free-rembg-desktop
+l:LiveSub
 l:twetter
 l:mcp-ssh-manager
 l:Pantheon
@@ -331,6 +334,7 @@ l:OpenKara
 l:RestifEye
 l:niceNESs
 l:ChainX_Signer
+l:Noyau
 l:VisiCut
 l:YLR-Auto
 l:sessionpipe_gui
@@ -382,6 +386,7 @@ l:levior
 l:GeekEZ.Browser
 l:BunqDesktop
 l:eva-agent
+l:Termigator
 l:commandoo
 l:jsBudbrainsMarbles
 l:Rabix_Composer
@@ -430,6 +435,7 @@ l:Redact_GUI
 l:Tropy
 l:Pixsrt
 l:Retro-Burner
+l:InventCraft
 l:netease-mini-player
 l:BattleShip
 l:Hubbub
@@ -552,6 +558,7 @@ l:RomMClient
 l:youtube-music
 l:agt
 l:CosmoU
+l:pStash
 l:MuPDF
 l:SpringBoard
 l:Kanban
@@ -910,6 +917,7 @@ l:Markdown_Cornell_Notes
 l:WebDesktop
 l:Peanuts_Native_Builder
 l:InfloWave
+l:SaveVault
 l:VPaint
 l:r2modmanPlus
 l:go2tv
@@ -971,6 +979,7 @@ l:StopLight
 l:Listen1
 l:4KWALL
 l:Sheikah
+l:Pecule
 l:Downhill_Revived
 l:LibreWolf
 l:CrossMacro
@@ -1032,6 +1041,7 @@ l:RESO_Tools
 l:Cascade_Image_Editor
 l:Argentum
 l:LWE
+l:Glint
 l:DJ_USB_Tkit
 l:LivingDeck
 l:NiceDB
@@ -1063,6 +1073,7 @@ l:FFUI
 l:MazeSolver
 l:pomodorolm
 l:KeeWeb
+l:namarr
 l:buddylist
 l:Shantae_Recomp
 l:Lyra
@@ -1150,6 +1161,7 @@ l:nocx
 l:tlum
 l:MangaBox
 l:Android_Rapid_Transfer
+l:Mosen
 l:PandoraBox
 l:RustDLNA
 l:Scope_Launcher
@@ -1259,6 +1271,7 @@ l:Better_Stickies
 l:Ugurugu
 l:OSC-DreamChatbox
 l:Master_PDF_Editor_5.9.90-x86_64.AppImage
+l:lynn-desktop
 l:Qfsm
 l:Eksplode.re
 l:OrionLauncher
@@ -1403,6 +1416,7 @@ l:Sightings
 l:Mnemo
 l:SyntaxTutor
 l:Imagine
+l:datacraft
 l:Open2C23T-Oscilloscope
 l:SUMOCO
 l:Lumiverse
@@ -1421,6 +1435,7 @@ l:ColorMC
 l:DrexiusTerminal
 l:db-designer
 l:Waterfox_Classic
+l:wsdr-studio
 l:Rustle3D
 l:Mark_Mind
 l:draw.io
@@ -1593,6 +1608,7 @@ l:EyeStalker
 l:Assembly-Notes
 l:vk_music_fs
 l:Starbase
+l:Sailyn
 l:Kate
 l:BrowserOS
 l:LiteIDE
@@ -1658,6 +1674,7 @@ l:Torosu
 l:HastyHeroes
 l:WhisperNow
 l:CineVault
+l:Lablee
 l:XnViewMP
 l:Mapeo
 l:Extreme.InfiniTV
@@ -1720,6 +1737,7 @@ l:EncryptPad
 l:App_Outlet
 l:Vieb
 l:Quartz
+l:GT4_SpecII_Revisited
 l:waftty
 l:gsubs
 l:OpenTerm5
@@ -1779,6 +1797,7 @@ l:FreeCAD2
 l:beurerscalemanager
 l:Triforce
 l:MailCraft
+l:Mosaik
 l:Portly
 l:Story_Loom
 l:FlyBudget
@@ -1810,6 +1829,7 @@ l:tpdf
 l:kftray
 l:BellePoule_Modern
 l:kanbots
+l:Dreamshift
 l:Switch_Frame_Tap
 l:KaaL_File_Explorer
 l:Eqonomize
@@ -1944,6 +1964,7 @@ l:Git_City
 l:SynfigStudio
 l:TYSA
 l:Scatter
+l:Beam_Research_Toolkit
 l:MacroHard_Todo
 l:CDPlayer
 l:ARAnyM
@@ -1962,6 +1983,8 @@ l:tallybook.yml
 l:buildpipe
 l:Friction
 l:Wazzup
+l:KiVi
+l:Immich-Go_GUI
 l:marvel_ultimate_alliance_bundle_recompiled
 l:aggregate-mail
 l:iCode_Workbench
@@ -2183,6 +2206,7 @@ l:sdl_img
 l:Paletti
 l:ScreenCloud
 l:AmberChest
+l:HarnessKit
 l:outl
 l:clipr
 l:PanePilot
@@ -2354,6 +2378,7 @@ l:TransKit_Desktop
 l:todometer
 l:Caesar
 l:Steem_Messenger
+l:DeepAI
 l:Wireboi
 l:NS2Bench
 l:OSRS_Tools
@@ -2398,6 +2423,7 @@ l:acreom
 l:POE_Ladder
 l:vrchat-scanner
 l:CustomRPC
+l:FSW_Launcher
 l:IngeCAD
 l:Rebost
 l:TermTube
@@ -2411,6 +2437,7 @@ l:Onicord
 l:sleek
 l:Dhewm3
 l:pairux.com
+l:ShellLeap
 l:ACE_Music_V1_Flash
 l:Pocket_AMP_Tools
 l:FlipperUI
@@ -2470,6 +2497,7 @@ l:Synthein
 l:Transgentic
 l:SerialPlot
 l:gamepad-io
+l:OKF_Studio
 l:CorePaint
 l:PubMan
 l:StillSound_Studio
@@ -2618,6 +2646,7 @@ l:Player432Hz-3.0
 l:Aurora_Music
 l:Deviload
 l:Inkscape
+l:Seqora
 l:stl-sherpa
 l:Patchwork
 l:HATS
@@ -2662,7 +2691,6 @@ l:AutoSlides_Extractor
 l:grid-apps
 l:Kiln
 l:dotsafe
-l:Beam_Research_Toolkit
 l:Zipply
 l:NuvioDesktop
 l:GDownloader
@@ -2723,6 +2751,7 @@ l:Zonith
 l:chimaera
 l:TOCA_Race_Driver_3
 l:ChipDX
+l:Ryntra
 l:PHPBlitz
 l:OwnBase
 l:SubCast
@@ -2832,6 +2861,7 @@ l:PenguinHarness
 l:Frame_Control
 l:Hard_Corps_Uprising_Recompiled
 l:windows2usb
+l:ZeenkoVNA
 l:mahjong-utils
 l:YuE2_Studio
 l:ResumeForge
@@ -3288,12 +3318,13 @@ l:GameHub
 l:Tang_FPGA_Studio
 l:SiliconSneaker
 l:SWHub
+l:py-tuner
 l:Tera_Recomp
+l:ODST_Reloaded
 l:Mirage
 l:SpectralFilmLUT
 l:etichetta
 l:Scribus
-l:Seqora
 l:biowatch
 l:Boofer
 l:CrossMobile
@@ -3308,6 +3339,7 @@ l:RMG
 l:NODAYSIDLE_Cascade
 l:schneidi
 l:cric
+l:FSAE-Recomp
 l:fingerprint-chromium
 l:SealedLore
 l:boardown
@@ -3475,6 +3507,7 @@ l:pyappimage
 l:Happy
 l:euromilhoes
 l:FlowScale_AIOS
+l:AccioLauncher
 l:Cheyenne
 l:LOVE
 l:POM2
@@ -3486,6 +3519,7 @@ l:Tauridium
 l:ZY_Player
 l:ByTune
 l:cabal-desktop
+l:fireform-backend
 l:Frame
 l:Zoom
 l:DesktopBubbleChat
@@ -3699,6 +3733,7 @@ l:NEST_Desktop
 l:Gulden
 l:Song_Maker
 l:Surface3D
+l:Cryptocam_Companion
 l:DBPTK_Desktop
 l:Mojo_Voice
 l:sipgate_Softphone
@@ -3707,6 +3742,8 @@ l:WP_Sites_HQ
 l:vibeconf
 l:PhotosBackup_desktop
 l:Notion_Electron
+l:DuoDesk
+l:XCX_Recomp
 l:myCeloJs
 l:neovim
 l:Parallel-Code
@@ -3721,6 +3758,7 @@ l:Ruston_Mail
 l:zmd-charge-plus
 l:Juggernaut
 l:Audacity
+l:Conker_Live_Recompiled
 l:MarkView
 l:revya-desktop
 l:TuxEnc
@@ -3751,6 +3789,7 @@ l:py-slowdown
 l:nui-sftp
 l:Vivify_Live
 l:Hotspot-Bypass-VPN-Unlimited-Hotspot
+l:Keybund
 l:PowerfulMoon
 l:anymodel_bot
 l:Nanna_Baby_Monitor
@@ -3974,7 +4013,6 @@ l:Upscayl
 l:Scarborough
 l:QQ
 l:Lucy
-l:DuoDesk
 l:HushMic
 l:QuickTwitch
 l:Crocell
@@ -4043,7 +4081,6 @@ l:FreeSCP
 l:Deckle
 l:stash-electron
 l:Radmin_VPN
-l:Alpine_Client
 l:VR-WakerHD
 l:Chronicle_Keeper
 l:Typewriter_Nocturne
@@ -4167,6 +4204,7 @@ l:ImExample
 l:BaijiMangaViewer
 l:youtube-music-desktop
 l:gmpublished
+l:File-Lens-Open-Anything
 l:Kruftle
 l:routegen
 l:Jam
@@ -4174,7 +4212,6 @@ l:SlackBackup
 l:redcolumn
 l:mrmd-electron
 l:santacita
-l:DeepAI
 l:Vorynth
 l:fre:ac
 l:gleditor
@@ -4281,6 +4318,7 @@ l:Sabaki
 l:G-Toolbox
 l:Qurioso
 l:Music_Blocks
+l:AGENTCode-IDE
 l:RO-Latam
 l:gogstash
 l:Papergen
@@ -4379,6 +4417,7 @@ l:Megacubo
 l:Tuck
 l:warlock3
 l:Hypnos
+l:Schreibzeug
 l:AiDoGUI_Designer
 l:bottlenose
 l:LTools
@@ -4639,6 +4678,7 @@ l:Ardia
 l:runanode
 l:Strikers
 l:Impulse
+l:Laufzeit
 l:Deemix_Remastered
 l:cycloidgen
 l:Sayonara
@@ -4722,5 +4762,5 @@ l:EdgeStation
 l:Open_Game_Master
 l:Trinity_Desktop
 l:celer
-l:Cryptocam_Companion
+l:Alpine_Client
 l:Crescat
