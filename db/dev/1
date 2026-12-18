@@ -1944,7 +1944,6 @@ l:Git_City
 l:SynfigStudio
 l:TYSA
 l:Scatter
-l:Beam_Research_Toolkit
 l:MacroHard_Todo
 l:CDPlayer
 l:ARAnyM
@@ -2008,6 +2007,7 @@ l:rpv
 l:Stream.Overlay
 l:T.Viewer
 l:againrom-engine
+l:DeepAI
 l:Halo_3_Reloaded
 l:Leonflix
 l:Doc77
@@ -2355,7 +2355,6 @@ l:TransKit_Desktop
 l:todometer
 l:Caesar
 l:Steem_Messenger
-l:Seqora
 l:Wireboi
 l:NS2Bench
 l:OSRS_Tools
@@ -2484,6 +2483,7 @@ l:magSNES
 l:Decomp_Buddy
 l:admin-tools
 l:FM-1_Emulator
+l:Beam_Research_Toolkit
 l:Agent_Companion
 l:TorChat
 l:Crypter
@@ -2521,6 +2521,7 @@ l:OpenADE
 l:StellarHub
 l:fuseport
 l:autoremesher
+l:CuteCut-Pro
 l:Geph
 l:BYDLO
 l:OpenUML
@@ -2654,7 +2655,6 @@ l:GT-DAYN
 l:PaperDuet
 l:Shannon_Calculator
 l:ReEmu
-l:DeepAI
 l:mutool
 l:Althar
 l:Ebook_Reader
@@ -2949,6 +2949,7 @@ l:Git-AI-Studio
 l:PI-Desktop
 l:Arduino_IDE
 l:Open_Recruiter
+l:Seqora
 l:Kurumi
 l:Nomi_AI
 l:CapsuleCraft
@@ -3851,7 +3852,6 @@ l:JsonForge
 l:Lee_Label
 l:EternalModManager
 l:PS2-Servers
-l:Alpine_Client
 l:LastWave_Desktop
 l:Codex_App
 l:Slopera
@@ -3985,6 +3985,7 @@ l:Godot
 l:Siril
 l:ZCodium
 l:Kotatogram_Desktop
+l:DuoDesk
 l:CompareCraft
 l:GyShell
 l:LayoutCraft
@@ -4084,6 +4085,7 @@ l:CorePins
 l:CK3_DNA_Manager_Qt
 l:PS5-USB-Formatierer
 l:CrossPlatformDownloadManager
+l:Cryptocam_Companion
 l:Prism_Desktop
 l:Okilum
 l:CodeDen
@@ -4162,7 +4164,6 @@ l:piwi
 l:SimpleNotes
 l:PPUX
 l:WorkFlowy
-l:DuoDesk
 l:ImExample
 l:BaijiMangaViewer
 l:youtube-music-desktop
@@ -4721,5 +4722,5 @@ l:EdgeStation
 l:Open_Game_Master
 l:Trinity_Desktop
 l:celer
-l:Cryptocam_Companion
+l:Alpine_Client
 l:Crescat
