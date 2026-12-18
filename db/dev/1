@@ -2007,7 +2007,6 @@ l:rpv
 l:Stream.Overlay
 l:T.Viewer
 l:againrom-engine
-l:DeepAI
 l:Halo_3_Reloaded
 l:Leonflix
 l:Doc77
@@ -2483,7 +2482,6 @@ l:magSNES
 l:Decomp_Buddy
 l:admin-tools
 l:FM-1_Emulator
-l:Beam_Research_Toolkit
 l:Agent_Companion
 l:TorChat
 l:Crypter
@@ -2664,6 +2662,7 @@ l:AutoSlides_Extractor
 l:grid-apps
 l:Kiln
 l:dotsafe
+l:Beam_Research_Toolkit
 l:Zipply
 l:NuvioDesktop
 l:GDownloader
@@ -2949,7 +2948,6 @@ l:Git-AI-Studio
 l:PI-Desktop
 l:Arduino_IDE
 l:Open_Recruiter
-l:Seqora
 l:Kurumi
 l:Nomi_AI
 l:CapsuleCraft
@@ -3295,6 +3293,7 @@ l:Mirage
 l:SpectralFilmLUT
 l:etichetta
 l:Scribus
+l:Seqora
 l:biowatch
 l:Boofer
 l:CrossMobile
@@ -3975,6 +3974,7 @@ l:Upscayl
 l:Scarborough
 l:QQ
 l:Lucy
+l:DuoDesk
 l:HushMic
 l:QuickTwitch
 l:Crocell
@@ -3985,7 +3985,6 @@ l:Godot
 l:Siril
 l:ZCodium
 l:Kotatogram_Desktop
-l:DuoDesk
 l:CompareCraft
 l:GyShell
 l:LayoutCraft
@@ -4044,6 +4043,7 @@ l:FreeSCP
 l:Deckle
 l:stash-electron
 l:Radmin_VPN
+l:Alpine_Client
 l:VR-WakerHD
 l:Chronicle_Keeper
 l:Typewriter_Nocturne
@@ -4085,7 +4085,6 @@ l:CorePins
 l:CK3_DNA_Manager_Qt
 l:PS5-USB-Formatierer
 l:CrossPlatformDownloadManager
-l:Cryptocam_Companion
 l:Prism_Desktop
 l:Okilum
 l:CodeDen
@@ -4175,6 +4174,7 @@ l:SlackBackup
 l:redcolumn
 l:mrmd-electron
 l:santacita
+l:DeepAI
 l:Vorynth
 l:fre:ac
 l:gleditor
@@ -4722,5 +4722,5 @@ l:EdgeStation
 l:Open_Game_Master
 l:Trinity_Desktop
 l:celer
-l:Alpine_Client
+l:Cryptocam_Companion
 l:Crescat
