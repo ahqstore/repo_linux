@@ -1964,7 +1964,6 @@ l:Git_City
 l:SynfigStudio
 l:TYSA
 l:Scatter
-l:Beam_Research_Toolkit
 l:MacroHard_Todo
 l:CDPlayer
 l:ARAnyM
@@ -2378,7 +2377,6 @@ l:TransKit_Desktop
 l:todometer
 l:Caesar
 l:Steem_Messenger
-l:DeepAI
 l:Wireboi
 l:NS2Bench
 l:OSRS_Tools
@@ -2646,7 +2644,7 @@ l:Player432Hz-3.0
 l:Aurora_Music
 l:Deviload
 l:Inkscape
-l:Seqora
+l:Beam_Research_Toolkit
 l:stl-sherpa
 l:Patchwork
 l:HATS
@@ -2768,6 +2766,7 @@ l:Mudlet
 l:FileShows
 l:XC3-PC-PORT
 l:Espanso
+l:Seqora
 l:CleanCode
 l:Tidewater
 l:hyprland-camera
@@ -3270,6 +3269,7 @@ l:Qawl
 l:Kodeida
 l:Minetest
 l:DM32_Web_CPS_Flasher
+l:DeepAI
 l:Get_It
 l:sales-claw-ts
 l:BulkURLOpener
@@ -3733,7 +3733,6 @@ l:NEST_Desktop
 l:Gulden
 l:Song_Maker
 l:Surface3D
-l:Cryptocam_Companion
 l:DBPTK_Desktop
 l:Mojo_Voice
 l:sipgate_Softphone
@@ -3742,7 +3741,6 @@ l:WP_Sites_HQ
 l:vibeconf
 l:PhotosBackup_desktop
 l:Notion_Electron
-l:DuoDesk
 l:XCX_Recomp
 l:myCeloJs
 l:neovim
@@ -4464,6 +4462,7 @@ l:FireVoice
 l:Tiled
 l:Aztek
 l:WispTerm
+l:Cryptocam_Companion
 l:Ater-ugly_fork
 l:ReSettlered2
 l:CVEase
@@ -4762,5 +4761,6 @@ l:EdgeStation
 l:Open_Game_Master
 l:Trinity_Desktop
 l:celer
+l:DuoDesk
 l:Alpine_Client
 l:Crescat
