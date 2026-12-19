@@ -810,7 +810,6 @@ l:DataForge
 l:GlobalPlatform
 l:m8c
 l:ehdev-shell
-l:Spires_of_Azeroth
 l:VibeBasic
 l:Pi_Pilot
 l:Neuron
@@ -2545,7 +2544,6 @@ l:OpenADE
 l:StellarHub
 l:fuseport
 l:autoremesher
-l:CuteCut-Pro
 l:Geph
 l:BYDLO
 l:OpenUML
@@ -2611,6 +2609,7 @@ l:Multron_Download_Manager
 l:Flota
 l:Genesis
 l:QuickRedis
+l:Beam_Research_Toolkit
 l:CPod
 l:Qtraktor
 l:WFHelper
@@ -2644,7 +2643,6 @@ l:Player432Hz-3.0
 l:Aurora_Music
 l:Deviload
 l:Inkscape
-l:Beam_Research_Toolkit
 l:stl-sherpa
 l:Patchwork
 l:HATS
@@ -2725,6 +2723,7 @@ l:ContraRecomp
 l:Trezor_Suite
 l:PromptOptimizer
 l:jsBudbrainsPackOr
+l:DeepAI
 l:OpenComic
 l:Eleven
 l:KMCG
@@ -2766,7 +2765,6 @@ l:Mudlet
 l:FileShows
 l:XC3-PC-PORT
 l:Espanso
-l:Seqora
 l:CleanCode
 l:Tidewater
 l:hyprland-camera
@@ -2964,6 +2962,7 @@ l:IA-Interact
 l:Believers_Sword
 l:VivifyScrum
 l:Lotti
+l:Seqora
 l:TriCoreDownloader
 l:Sup
 l:Licasa
@@ -3269,7 +3268,6 @@ l:Qawl
 l:Kodeida
 l:Minetest
 l:DM32_Web_CPS_Flasher
-l:DeepAI
 l:Get_It
 l:sales-claw-ts
 l:BulkURLOpener
@@ -3443,6 +3441,7 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
+l:Alpine_Client
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -3609,6 +3608,7 @@ l:Nuclino
 l:Glissando
 l:Mob
 l:WE_Manager
+l:DuoDesk
 l:TeleDrive
 l:Omnicross
 l:ConstructCraft
@@ -3934,6 +3934,7 @@ l:Godot_Hub
 l:Kcov
 l:Blockheads_PC
 l:DotMorph
+l:Cryptocam_Companion
 l:Light_Phone_Manager
 l:sunshine
 l:Aula-F75-software
@@ -4462,7 +4463,6 @@ l:FireVoice
 l:Tiled
 l:Aztek
 l:WispTerm
-l:Cryptocam_Companion
 l:Ater-ugly_fork
 l:ReSettlered2
 l:CVEase
@@ -4727,40 +4727,8 @@ l:siyuan-patch
 l:Stello
 l:Editora
 l:DSPi_Console
-l:Zeroed
-l:FactWallet
-l:Kage
-l:Personal_Jarvis
-l:Immage
 l:YubiKey_Manager
-l:VibeSuperTonic
-l:wavebit
-l:todo-bash
-l:keqdroid
 l:FarmIsFun
-l:Responsively
-l:X-Plane_737NG_Maintenance_Toolkit
-l:hero-display
-l:Termos
-l:K1tty_Tools
-l:AIChat-UI
-l:Termurion
-l:Omnio
-l:TabForge
-l:trilium
-l:Halo_3
-l:MediaElch
-l:Penna
-l:sample-client-for-amazon-bedrock
-l:UDCAP_Control
 l:Psi+
 l:Bitfighter
-l:Vigil
-l:ima2-gen
-l:EdgeStation
-l:Open_Game_Master
-l:Trinity_Desktop
-l:celer
-l:DuoDesk
-l:Alpine_Client
 l:Crescat
