@@ -52,6 +52,7 @@ l:Vellium
 l:Huma
 l:voyageai-cli
 l:OpenHUD
+l:AirLink
 l:HPC_Hub
 l:Museeks
 l:BeeBranch
@@ -381,6 +382,7 @@ l:Orkestrai
 l:CalmMD
 l:DeepVibe
 l:avogadroapp
+l:JAB
 l:Draggy
 l:Patchy
 l:levior
@@ -513,6 +515,7 @@ l:smile
 l:Symphonium
 l:Tartan
 l:SnipForge
+l:LocalMCP
 l:dlsite-manager
 l:Obsidian
 l:ClearSkies
@@ -537,6 +540,7 @@ l:Omapdf
 l:deckwerk
 l:Viber
 l:Retro_Multi_Tools
+l:tpm2-library
 l:MEASUR
 l:Subsurface
 l:Wormhole
@@ -666,6 +670,7 @@ l:README_Templates
 l:marlin-conf
 l:Iceworks
 l:preFlight
+l:LyricPane
 l:QuickDoc
 l:SteelSeries_GG
 l:Stremio_Offline
@@ -958,6 +963,7 @@ l:py-wk
 l:Tumblr_Scraper
 l:GDLauncher
 l:RongYou
+l:Kalm
 l:QmidiNet
 l:TheMAGI
 l:NullChat
@@ -1310,6 +1316,7 @@ l:yoinks-gui-fork
 l:halo2-recomp
 l:LEGION2
 l:Lexi_Game_Translator
+l:calepin
 l:bioanimation
 l:Lasso
 l:CopyPaste
@@ -1624,6 +1631,7 @@ l:BlankClean
 l:Doorman
 l:Exportoo
 l:Wiz
+l:Lobby
 l:NeoHtop
 l:PureVox
 l:Chatpane
@@ -1715,6 +1723,7 @@ l:dfDemo
 l:Dodaios
 l:Voltra
 l:doka-site
+l:Wat
 l:Omega_Star
 l:SS14_Editor
 l:CRITERIA1D_PRO
@@ -2308,6 +2317,7 @@ l:SheetBro
 l:rea-colin-mcrae
 l:apollo-patcher
 l:Blender_Config_Manager
+l:Beam_Research_Toolkit
 l:TorrentPlayer
 l:Kitab
 l:NetworkHelm
@@ -2527,6 +2537,7 @@ l:LocalWrap_Electron
 l:storyboarder
 l:OVideo
 l:FileTerm
+l:Pilothouse
 l:APIWeave
 l:ImapSyncClient
 l:Datcord
@@ -2552,6 +2563,7 @@ l:autoremesher
 l:Geph
 l:BYDLO
 l:OpenUML
+l:UnrealHub
 l:Murmur
 l:Cardloader
 l:ProtoFlow_AI
@@ -2596,7 +2608,6 @@ l:Qemux
 l:YangDownloader-3.0
 l:artifactize
 l:DragonsCrownProPC
-l:Beam_Research_Toolkit
 l:SHELF
 l:SimpleX
 l:Onenote
@@ -2648,12 +2659,12 @@ l:Player432Hz-3.0
 l:Aurora_Music
 l:Deviload
 l:Inkscape
-l:DeepAI
 l:stl-sherpa
 l:Patchwork
 l:HATS
 l:GnuCash
 l:index0-releases
+l:Seqora
 l:AppImagePool
 l:ARStack61850
 l:Varve
@@ -2802,6 +2813,7 @@ l:Typst_IDE
 l:Raw2Film
 l:pmca-re-reloaded
 l:dsh-codex-desktop
+l:img-prompt
 l:QDiskInfo
 l:PanWriter
 l:Gaia_Sky
@@ -2831,6 +2843,7 @@ l:Dota2_CFG_Changer
 l:CaretFlow
 l:Orfeo
 l:Pulsar
+l:DeepAI
 l:PlayMe
 l:TakeoffCraft
 l:Flashback
@@ -2878,6 +2891,7 @@ l:ShuttleSCP
 l:XC2_Recomp
 l:rox
 l:FrightWorks-no100f
+l:partnerit
 l:Adventure_Mods
 l:Frog_Pond
 l:hsinstall
@@ -2939,9 +2953,11 @@ l:DarkSlide
 l:Bdash
 l:Installer
 l:OpsDeck
+l:AssetStudio
 l:desk
 l:Arkdraw
 l:ChainlessChain
+l:KChess-V2
 l:RBDL-Toolkit
 l:QuickViewer
 l:TranscribeAIUI
@@ -2950,6 +2966,7 @@ l:JiV-881-synth
 l:ChemCanvas
 l:Mukyu_Launcher
 l:jsBudbrainFindDblsOrRenameIt
+l:Rigby_Launcher
 l:OpenRGB
 l:AQW_Lodestar
 l:Lithic_UK
@@ -3021,6 +3038,7 @@ l:magN64
 l:agent_remote_control
 l:FlightGear
 l:Lite
+l:Refrain
 l:Mundus
 l:GreenBoy
 l:Hearthlight
@@ -3319,7 +3337,6 @@ l:Pile
 l:PDF-Equilibrist
 l:GameHub
 l:Tang_FPGA_Studio
-l:Seqora
 l:SiliconSneaker
 l:SWHub
 l:py-tuner
@@ -3521,6 +3538,7 @@ l:DevCleaner
 l:Tesserin-pro
 l:Tauridium
 l:ZY_Player
+l:IE_Recomp
 l:ByTune
 l:cabal-desktop
 l:fireform-backend
@@ -3656,6 +3674,7 @@ l:DFileManager
 l:Country-Box
 l:6502-EMULATOR
 l:langly
+l:Cryptocam_Companion
 l:dopeIPTV
 l:triagem-touch
 l:Jackify
@@ -3704,7 +3723,6 @@ l:Codealong
 l:Field_Notes
 l:Cafe_Code
 l:React2Shell_Toolbox
-l:Alpine_Client
 l:Pinta
 l:TorReaderPDF
 l:CubicleCrew
@@ -3783,6 +3801,7 @@ l:Quorb
 l:PiWright
 l:Simple_Shot
 l:electron-vvt
+l:Corvus_GCS
 l:Arma_3_Unix_Launcher
 l:Elements_Extract
 l:Timenaut
@@ -3819,7 +3838,6 @@ l:Desktop_Browserbase
 l:FlyingCarpet
 l:GDevelop
 l:Light_Matter
-l:Cryptocam_Companion
 l:ExoShelf
 l:Tobe
 l:EpsonReset
@@ -3946,6 +3964,7 @@ l:Aula-F75-software
 l:Veldra_Mesh
 l:todofy
 l:NeoST
+l:Lataris
 l:DiagramCraft
 l:shell
 l:EmotionalSense-P3
@@ -4004,6 +4023,7 @@ l:mapton
 l:RedDiamond
 l:Relink_Logs
 l:lydia-releases
+l:Open-Catbox-Project
 l:Armagetron_Advanced
 l:GifEngine
 l:Rasgo_Modular
@@ -4050,6 +4070,7 @@ l:OVALE
 l:lightning-peach-wallet
 l:DRH_Launcher
 l:VibeiDE
+l:FrameWork
 l:OrigRead-Desktop
 l:xonsh
 l:Kettu
@@ -4279,6 +4300,7 @@ l:Open_Work_Work
 l:lanes
 l:Super3D
 l:Pullwave
+l:Alpine_Client
 l:Instaladores---JearCastApp
 l:nimbus-weather
 l:jsonquery_gui
@@ -4299,7 +4321,6 @@ l:MirrorShard
 l:TiboTattle
 l:SpecWithCode
 l:ProtasovVPN
-l:DuoDesk
 l:Carriole
 l:Circle-Z
 l:LocalLeaf
@@ -4407,6 +4428,7 @@ l:MellowPlayer
 l:NotebookLM_Chunker
 l:TMPlayer
 l:ASAPS_New
+l:Saturnus
 l:conky
 l:GridPlayer
 l:Nova_Browser
@@ -4646,6 +4668,7 @@ l:GospelPdfViewer
 l:EUMETCastView
 l:Dataset-Editor
 l:DuckStation
+l:Pigoune
 l:VLC
 l:OpenFIRE_App
 l:Comfer_Wallpaper
@@ -4667,6 +4690,7 @@ l:FjordLauncher
 l:mosaic
 l:KOBridge
 l:Friday_Code
+l:larpVIT
 l:YouTube-Music-Player
 l:YFitops
 l:OFX_Raw_Host
@@ -4706,6 +4730,7 @@ l:vid_translate
 l:jsDevCleaner
 l:Proton_Drive_Sync
 l:MahoDown
+l:Persona_PSP_recomp
 l:Meridian
 l:SideSpeed
 l:Weave_Fleet
@@ -4754,6 +4779,7 @@ l:K1tty_Tools
 l:AIChat-UI
 l:Termurion
 l:Omnio
+l:FromDust_CommunityPatch
 l:TabForge
 l:trilium
 l:Halo_3
@@ -4769,4 +4795,5 @@ l:EdgeStation
 l:Open_Game_Master
 l:Trinity_Desktop
 l:celer
+l:DuoDesk
 l:Crescat
