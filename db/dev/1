@@ -60,6 +60,7 @@ l:Museeks
 l:BeeBranch
 l:Focalizzare
 l:parsec-linux-appimage
+l:ARC
 l:Memoria
 l:Skycoin
 l:text-diff-view
@@ -732,6 +733,7 @@ l:red_labeling
 l:jsMediaEditor
 l:TweakPHP
 l:Metroid_Dread_Recomp
+l:VibeBar
 l:kraken-player
 l:CoreImage
 l:sharkfin
@@ -758,6 +760,7 @@ l:codex-context-switch
 l:Pac-Land_MD
 l:Quantm
 l:KuroCat
+l:x21Lab
 l:FreeDV_GUI
 l:omp_GUI
 l:OpenFlow
@@ -1379,6 +1382,7 @@ l:opensuite
 l:Simple_Label_Designer
 l:Vessel_Browser
 l:GLIMPSE
+l:long-screenshot-desktop
 l:nxshell
 l:Brewtarget
 l:Pomodoro
@@ -1700,6 +1704,7 @@ l:RegionBool
 l:Torosu
 l:HastyHeroes
 l:WhisperNow
+l:SAMBA_Util
 l:CineVault
 l:Lablee
 l:XnViewMP
@@ -1853,6 +1858,7 @@ l:xDelta3_Cross_Gui
 l:i3X_Explorer
 l:T3_Code
 l:MultiClaude
+l:VI_Launcher
 l:lotei-qflipper
 l:ISDT_Charge_Utility
 l:tpdf
@@ -1874,6 +1880,7 @@ l:ossia_score
 l:Arterm
 l:Focus_Diff
 l:Sloth_Clash
+l:Marquee_Launcher
 l:UVtools
 l:ANT_Downloader
 l:agent-mesh
@@ -2421,6 +2428,7 @@ l:Invoice_Builder
 l:HelloContest
 l:cit-pdf
 l:CATcher
+l:Fluxora
 l:Lab_Ledger_Dental
 l:dpanahub-rdm
 l:Portablr
@@ -2505,6 +2513,7 @@ l:Password_Manager
 l:quick-share
 l:tubCloud
 l:Anime_Cursor
+l:Kucedr
 l:Rakazo
 l:Alduin
 l:jsMahjong
@@ -2546,6 +2555,7 @@ l:Crypter
 l:BATorrent
 l:OpenTRAP
 l:Halorim
+l:KubeDesk
 l:CorsixTH
 l:Hexinator
 l:UrBudget
@@ -2611,7 +2621,6 @@ l:hyper
 l:cue
 l:Qortal_UI
 l:SysDManager
-l:Beam_Research_Toolkit
 l:ParCAD
 l:dukto
 l:Shiv
@@ -2646,8 +2655,8 @@ l:BarkOS
 l:Multron_Download_Manager
 l:Flota
 l:Genesis
-l:DeepAI
 l:QuickRedis
+l:Beam_Research_Toolkit
 l:CPod
 l:Qtraktor
 l:WFHelper
@@ -2679,6 +2688,7 @@ l:Musical_Clock
 l:CoreUniverse
 l:GPT_Image_2_Skill
 l:Player432Hz-3.0
+l:Unfour
 l:Aurora_Music
 l:Deviload
 l:Inkscape
@@ -2687,6 +2697,7 @@ l:Patchwork
 l:HATS
 l:GnuCash
 l:index0-releases
+l:Seqora
 l:AppImagePool
 l:ARStack61850
 l:Varve
@@ -2803,6 +2814,7 @@ l:Mudlet
 l:FileShows
 l:XC3-PC-PORT
 l:Espanso
+l:DeepAI
 l:CleanCode
 l:Tidewater
 l:hyprland-camera
@@ -2970,7 +2982,6 @@ l:vox_obscurus
 l:Pink_Parquet
 l:Tuim
 l:snapshot-slider
-l:Seqora
 l:vidmask
 l:Re3-PSP-DX
 l:DarkSlide
@@ -3060,7 +3071,6 @@ l:feebas
 l:jsFluffel
 l:FreeLaserCut
 l:magN64
-l:agent_remote_control
 l:FlightGear
 l:Lite
 l:Refrain
@@ -3258,6 +3268,7 @@ l:Video_Cut
 l:PredatorVPN
 l:MultiworldGG
 l:Exponential
+l:InputBridge
 l:Gifcurry
 l:Kestrel
 l:Sepio
@@ -3494,7 +3505,6 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
-l:Cryptocam_Companion
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -3658,6 +3668,7 @@ l:openrb-338
 l:Superset
 l:Culprit_SQL_Studio
 l:KNID
+l:Haul
 l:Microemacs
 l:ForgeHub
 l:MarioKartSuperCircuitRecomp
@@ -3693,6 +3704,7 @@ l:Peruse
 l:CoreStuff
 l:Sshairy
 l:Winboat
+l:ProgViewer
 l:Cultiva
 l:SwitchHosts
 l:Claude_Code_Studio
@@ -3721,6 +3733,7 @@ l:Donut_Browser
 l:Micser
 l:DeepSync
 l:OpenDrop_VJ
+l:Alpine_Client
 l:Skrifa
 l:MiniVibe
 l:BioManager
@@ -3770,6 +3783,7 @@ l:AITracker
 l:TombLauncher
 l:lumi
 l:Whalebird
+l:Malhound
 l:Nirvana_Desktop
 l:GitHuttBr
 l:DonutRadio
@@ -3852,12 +3866,14 @@ l:Nanna_Baby_Monitor
 l:Seeksy
 l:MepMail
 l:Mirada
+l:GT4_Revisited
 l:Speaky_MiniPlayer
 l:omp-ui
 l:Around
 l:chaton
 l:Lyra_Music
 l:ente
+l:Cryptocam_Companion
 l:System-SL
 l:colorstatic-bash
 l:SSHSpan
@@ -3963,6 +3979,7 @@ l:VibeShot
 l:autobyteus-workspace
 l:Mineradio_for
 l:open-codesign
+l:DuoDesk
 l:TLKRecomp
 l:Elysian_Code
 l:live-plus-plus
@@ -4441,6 +4458,7 @@ l:hoerbert-software
 l:ani2xcursor
 l:appimagetool
 l:Sheafwriter
+l:CF-Compass
 l:TaskManagerOG
 l:iPuissance_4D
 l:sourcegit
@@ -4724,19 +4742,6 @@ l:FontForge
 l:JeikCode
 l:Aptakube
 l:Demonizer
-l:BeanDesk
-l:Manga_Reader
-l:VANTA_Dota2_Hub
-l:MooshieUI
-l:FjordLauncher
-l:mosaic
-l:KOBridge
-l:Friday_Code
-l:larpVIT
-l:YouTube-Music-Player
-l:YFitops
-l:OFX_Raw_Host
-l:RetroArch
 l:Sayonara
 l:jsDevCleaner
 l:jsBudbrainCompressor
@@ -4746,6 +4751,4 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:DuoDesk
-l:Alpine_Client
 l:Crescat
