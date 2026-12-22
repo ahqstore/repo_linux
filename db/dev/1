@@ -524,6 +524,7 @@ l:KVision
 l:SilentDragonLite
 l:smile
 l:Symphonium
+l:Kanban_Pro
 l:Tartan
 l:SnipForge
 l:LocalMCP
@@ -2486,6 +2487,7 @@ l:Mediathek_Plus
 l:eNoseAnnotator
 l:Drawx
 l:SBLauncher
+l:Beam_Research_Toolkit
 l:Onicord
 l:sleek
 l:Dhewm3
@@ -2654,7 +2656,6 @@ l:Qemux
 l:YangDownloader-3.0
 l:artifactize
 l:DragonsCrownProPC
-l:Beam_Research_Toolkit
 l:SHELF
 l:SimpleX
 l:Onenote
@@ -2770,6 +2771,7 @@ l:My_Jira
 l:EMWaver
 l:Fleet
 l:Beyond_All_Reason
+l:Seqora
 l:AI_Agent_Session_Center
 l:Gitty
 l:Ports_PC
@@ -3319,7 +3321,6 @@ l:SDF_Flash_GUI
 l:Tesla_Coil_Calculator
 l:PRAW
 l:pier-dock
-l:Seqora
 l:MarkMello
 l:Nexis
 l:SpamBuster
@@ -3783,7 +3784,6 @@ l:SupraFit
 l:Zune_Explorer
 l:Fidget
 l:privacy.sexy
-l:Alpine_Client
 l:Linedancer
 l:Caprock
 l:jsBudbrainsFxStudio
@@ -3838,6 +3838,7 @@ l:WP_Sites_HQ
 l:vibeconf
 l:PhotosBackup_desktop
 l:Notion_Electron
+l:Cryptocam_Companion
 l:XCX_Recomp
 l:myCeloJs
 l:neovim
@@ -3899,6 +3900,7 @@ l:Around
 l:chaton
 l:Lyra_Music
 l:ente
+l:Alpine_Client
 l:System-SL
 l:colorstatic-bash
 l:SSHSpan
@@ -4462,7 +4464,6 @@ l:Aspect
 l:getswell
 l:Cron_Manager
 l:Vitomu
-l:DuoDesk
 l:Kitestring
 l:simple-s3-uploader
 l:Silo
@@ -4653,7 +4654,6 @@ l:Overseer
 l:Super_MD
 l:YerazNotes
 l:DBDelve
-l:Cryptocam_Companion
 l:termimus-ssh
 l:Rockchip_Flash_Tool
 l:muxr
@@ -4692,7 +4692,6 @@ l:WFInfo
 l:Ransack
 l:TMOP
 l:StreamVault
-l:Scribl
 l:OpenMausBot
 l:Planetary
 l:ACP_Inspector
@@ -4753,4 +4752,5 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
+l:DuoDesk
 l:Crescat
