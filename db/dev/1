@@ -2086,6 +2086,7 @@ l:Doc77
 l:CRIC
 l:Bango
 l:Bezique
+l:ISCSI-Util
 l:ExeForge
 l:EveIntelChecker
 l:souldew
@@ -2653,6 +2654,7 @@ l:Qemux
 l:YangDownloader-3.0
 l:artifactize
 l:DragonsCrownProPC
+l:Beam_Research_Toolkit
 l:SHELF
 l:SimpleX
 l:Onenote
@@ -2787,7 +2789,6 @@ l:ContraRecomp
 l:Trezor_Suite
 l:PromptOptimizer
 l:jsBudbrainsPackOr
-l:Beam_Research_Toolkit
 l:OpenComic
 l:Eleven
 l:KMCG
@@ -3206,7 +3207,6 @@ l:Whisperio
 l:Open_Cowork
 l:lifeGLANCE
 l:ahhhh
-l:DeepAI
 l:ag-repatch
 l:MaterialX_Playground
 l:ebalistyka
@@ -3319,6 +3319,7 @@ l:SDF_Flash_GUI
 l:Tesla_Coil_Calculator
 l:PRAW
 l:pier-dock
+l:Seqora
 l:MarkMello
 l:Nexis
 l:SpamBuster
@@ -3362,6 +3363,7 @@ l:Launchpad
 l:Flippy_Qualitative_Testbench
 l:bootstrap-love2d-project
 l:Servez
+l:DeepAI
 l:ImagePlay
 l:attu
 l:Electrum
@@ -3459,7 +3461,6 @@ l:Defile
 l:XenonLive_Launcher
 l:PixelCraft
 l:tastee-ui
-l:Seqora
 l:gowc-pc
 l:ai-bot-workspace
 l:UDCalc
@@ -3528,7 +3529,6 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
-l:DuoDesk
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -3783,6 +3783,7 @@ l:SupraFit
 l:Zune_Explorer
 l:Fidget
 l:privacy.sexy
+l:Alpine_Client
 l:Linedancer
 l:Caprock
 l:jsBudbrainsFxStudio
@@ -4073,7 +4074,6 @@ l:Veld
 l:BibaVPN
 l:DB_Toolkit
 l:ProjectMind
-l:Cryptocam_Companion
 l:AK820
 l:SoundCloud_Mod
 l:k10s
@@ -4462,6 +4462,7 @@ l:Aspect
 l:getswell
 l:Cron_Manager
 l:Vitomu
+l:DuoDesk
 l:Kitestring
 l:simple-s3-uploader
 l:Silo
@@ -4622,7 +4623,6 @@ l:OpenScreenPLUS
 l:Malice
 l:Devsy
 l:Acestes_Agent
-l:Alpine_Client
 l:tweet-tray
 l:tagspaces
 l:GeeTree
@@ -4653,6 +4653,7 @@ l:Overseer
 l:Super_MD
 l:YerazNotes
 l:DBDelve
+l:Cryptocam_Companion
 l:termimus-ssh
 l:Rockchip_Flash_Tool
 l:muxr
@@ -4740,8 +4741,6 @@ l:Whisper
 l:zyfun
 l:Ragnarok_Offline
 l:MakroPlus
-l:Roxy
-l:Grand_Theft_Auto_2_Recompiled
 l:Kristall
 l:Rokkr
 l:Aptakube
