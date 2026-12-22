@@ -883,6 +883,7 @@ l:Rainbow_Board
 l:middle-earth-player
 l:GeneralsAlpha
 l:turul-app
+l:WiiUDownloader
 l:Kalka
 l:AgISOVirtualTerminal
 l:EggOfTime
@@ -2000,6 +2001,7 @@ l:github-mobile-maxxing
 l:Agent_Inbox
 l:Clearcote_Profile_Manager
 l:Jan
+l:RDESK-Util
 l:1DevTool_Releases
 l:Synkopa
 l:Meshtastic-Android
@@ -2487,7 +2489,6 @@ l:Mediathek_Plus
 l:eNoseAnnotator
 l:Drawx
 l:SBLauncher
-l:Beam_Research_Toolkit
 l:Onicord
 l:sleek
 l:Dhewm3
@@ -2656,6 +2657,7 @@ l:Qemux
 l:YangDownloader-3.0
 l:artifactize
 l:DragonsCrownProPC
+l:Beam_Research_Toolkit
 l:SHELF
 l:SimpleX
 l:Onenote
@@ -2674,6 +2676,7 @@ l:Multron_Download_Manager
 l:Flota
 l:Genesis
 l:QuickRedis
+l:DeepAI
 l:CPod
 l:Qtraktor
 l:WFHelper
@@ -2771,7 +2774,6 @@ l:My_Jira
 l:EMWaver
 l:Fleet
 l:Beyond_All_Reason
-l:Seqora
 l:AI_Agent_Session_Center
 l:Gitty
 l:Ports_PC
@@ -2791,6 +2793,7 @@ l:ContraRecomp
 l:Trezor_Suite
 l:PromptOptimizer
 l:jsBudbrainsPackOr
+l:Seqora
 l:OpenComic
 l:Eleven
 l:KMCG
@@ -3364,7 +3367,6 @@ l:Launchpad
 l:Flippy_Qualitative_Testbench
 l:bootstrap-love2d-project
 l:Servez
-l:DeepAI
 l:ImagePlay
 l:attu
 l:Electrum
@@ -3838,7 +3840,6 @@ l:WP_Sites_HQ
 l:vibeconf
 l:PhotosBackup_desktop
 l:Notion_Electron
-l:Cryptocam_Companion
 l:XCX_Recomp
 l:myCeloJs
 l:neovim
@@ -3900,7 +3901,6 @@ l:Around
 l:chaton
 l:Lyra_Music
 l:ente
-l:Alpine_Client
 l:System-SL
 l:colorstatic-bash
 l:SSHSpan
@@ -3950,6 +3950,7 @@ l:WriterStudio
 l:Moji
 l:Seafari
 l:Winds
+l:Cryptocam_Companion
 l:PREVU
 l:pawse-music
 l:C-evo
@@ -4738,8 +4739,6 @@ l:ipe
 l:Diagrams
 l:Whisper
 l:zyfun
-l:Ragnarok_Offline
-l:MakroPlus
 l:Kristall
 l:Rokkr
 l:Aptakube
@@ -4747,10 +4746,11 @@ l:Sayonara
 l:jsDevCleaner
 l:jsBudbrainCompressor
 l:alan-connect
+l:DuoDesk
 l:Stello
 l:YubiKey_Manager
 l:FarmIsFun
+l:Alpine_Client
 l:Psi+
 l:Bitfighter
-l:DuoDesk
 l:Crescat
