@@ -1,1 +1,1 @@
-{"time":1798047059,"data":{"x86_64":null,"aarch64":null,"tag_name":"0.42.1-android"}}
+{"time":1798068332,"data":{"x86_64":"https://github.com/bramble-sh/bramble/releases/download/0.29.1-desktop/Bramble_0.29.1_amd64.AppImage","aarch64":"https://github.com/bramble-sh/bramble/releases/download/0.29.1-desktop/Bramble_0.29.1_aarch64.AppImage","tag_name":"0.29.1-desktop"}}

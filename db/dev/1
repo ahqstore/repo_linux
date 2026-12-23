@@ -675,7 +675,6 @@ l:ALEAPP
 l:Simple-Code-GUI
 l:PiX
 l:Siderkit_Break
-l:melo
 l:NextDJ
 l:Voiden
 l:bb-imager-gui
@@ -878,6 +877,7 @@ l:MCPI++
 l:Toph
 l:CapacityTester
 l:Libre_Calculator
+l:timestep
 l:Voidstrap
 l:Spectral
 l:sbe
@@ -2620,7 +2620,6 @@ l:OpenADE
 l:StellarHub
 l:fuseport
 l:autoremesher
-l:CuteCut-Pro
 l:Geph
 l:BYDLO
 l:OpenUML
@@ -2726,11 +2725,13 @@ l:Unfour
 l:Aurora_Music
 l:Deviload
 l:Inkscape
+l:Beam_Research_Toolkit
 l:stl-sherpa
 l:Patchwork
 l:HATS
 l:GnuCash
 l:index0-releases
+l:DeepAI
 l:AppImagePool
 l:ARStack61850
 l:Varve
@@ -2836,7 +2837,6 @@ l:PHPBlitz
 l:OwnBase
 l:SubCast
 l:GridCast
-l:Beam_Research_Toolkit
 l:ScrapeLens
 l:CrewCode
 l:Exam1-Desktop
@@ -2913,6 +2913,7 @@ l:CaretFlow
 l:Orfeo
 l:auralyne
 l:Pulsar
+l:Seqora
 l:PlayMe
 l:TakeoffCraft
 l:Flashback
@@ -3046,7 +3047,6 @@ l:Lithic_UK
 l:MolvAI
 l:Mes_outils
 l:JetBrains_Toolbox
-l:DeepAI
 l:EtherPK_Client
 l:Drill
 l:Mini_MQTT_Client
@@ -3372,7 +3372,6 @@ l:Qawl
 l:Kodeida
 l:Minetest
 l:DM32_Web_CPS_Flasher
-l:Seqora
 l:Offroad_Recomp
 l:Get_It
 l:sales-claw-ts
@@ -3515,7 +3514,6 @@ l:Moonitor
 l:AlienResurrectionRecompilation
 l:OpenQuest_Hub
 l:ProQuaere
-l:CNC_Craft
 l:AdventShow
 l:SilexNib
 l:Updainium
@@ -3554,7 +3552,6 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
-l:Alpine_Client
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -4245,7 +4242,6 @@ l:Reframe
 l:gerbv
 l:Barcode-to-PC-server
 l:Magnolia
-l:Cryptocam_Companion
 l:Mesh_UI
 l:Local_Browser
 l:mpz
@@ -4336,6 +4332,7 @@ l:Splitlane
 l:Media_Sort
 l:MaterialCraft
 l:piwi
+l:Cryptocam_Companion
 l:SimpleNotes
 l:PPUX
 l:WorkFlowy
@@ -4516,7 +4513,6 @@ l:Lepton
 l:QCADesigner-E
 l:Envelopes
 l:Silux
-l:DuoDesk
 l:hoerbert-software
 l:ani2xcursor
 l:appimagetool
@@ -4724,6 +4720,7 @@ l:WFInfo
 l:Ransack
 l:TMOP
 l:StreamVault
+l:Scribl
 l:OpenMausBot
 l:Planetary
 l:ACP_Inspector
@@ -4737,6 +4734,7 @@ l:Carpenters
 l:Panorama_Secure_Access
 l:feedseries
 l:Agent_Speed
+l:VSCode
 l:OpenSCAD
 l:JSplacement
 l:OCVvid2fulldome.txt
@@ -4753,4 +4751,6 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
+l:Alpine_Client
+l:DuoDesk
 l:Crescat
