@@ -2709,7 +2709,6 @@ l:QuickRedis
 l:CPod
 l:Qtraktor
 l:WFHelper
-l:Beam_Research_Toolkit
 l:dingtalk
 l:DozerEncore
 l:NoHAL
@@ -2744,6 +2743,7 @@ l:Unfour
 l:Aurora_Music
 l:Deviload
 l:Inkscape
+l:DeepAI
 l:stl-sherpa
 l:Patchwork
 l:HATS
@@ -2825,7 +2825,7 @@ l:ContraRecomp
 l:Trezor_Suite
 l:PromptOptimizer
 l:jsBudbrainsPackOr
-l:DeepAI
+l:Beam_Research_Toolkit
 l:OpenComic
 l:Eleven
 l:KMCG
@@ -2841,6 +2841,7 @@ l:jsBudbrainWorld
 l:Twitch-Retold-Desktop-Android
 l:vCloudcam
 l:flightgear-airports
+l:FileCat
 l:EVE_Console
 l:Kuhlers_GELUMPE
 l:Mailove
@@ -2957,6 +2958,7 @@ l:Etude
 l:CogineBot
 l:YNOdesktop
 l:DustBunny
+l:Seqora
 l:KarPur
 l:trader
 l:OMP_Desktop
@@ -3395,7 +3397,6 @@ l:Offroad_Recomp
 l:Get_It
 l:sales-claw-ts
 l:EmblemWeave
-l:Seqora
 l:BulkURLOpener
 l:RemNote
 l:Atropos
@@ -3575,6 +3576,7 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
+l:Wipzy
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -3592,7 +3594,6 @@ l:Sugarizer
 l:ocsstore
 l:GenOffice
 l:Twisted_Builds_Harness_Designer
-l:Wipzy
 l:AssayPlot
 l:YellowFruit
 l:DS_Bot
@@ -3891,7 +3892,6 @@ l:PhotosBackup_desktop
 l:Notion_Electron
 l:XCX_Recomp
 l:myCeloJs
-l:Alpine_Client
 l:neovim
 l:Parallel-Code
 l:Crannia
@@ -4149,6 +4149,7 @@ l:OpenXcom
 l:Executioner
 l:Metabuli.App
 l:lastGLANCE
+l:Alpine_Client
 l:Quotum
 l:penguins-gui
 l:SMS_Launcher
@@ -4422,8 +4423,8 @@ l:Workbench
 l:kanivet-oss
 l:KiTTY-ng
 l:Savvy-MTG-Life-Counter
-l:Cryptocam_Companion
 l:MyShows_Scrobbler
+l:Cryptocam_Companion
 l:Textilosaurus
 l:Morph
 l:PkgDeck
@@ -4745,7 +4746,6 @@ l:Sayonara
 l:jsDevCleaner
 l:jsBudbrainCompressor
 l:alan-connect
-l:DuoDesk
 l:Stello
 l:YubiKey_Manager
 l:FarmIsFun
