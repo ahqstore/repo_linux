@@ -1684,6 +1684,7 @@ l:Starbase
 l:Sailyn
 l:Kate
 l:BrowserOS
+l:Veeria
 l:LiteIDE
 l:Remember_Me
 l:CowBot
@@ -2358,7 +2359,6 @@ l:Open_Nectar
 l:Kizuna_Voice_Studio
 l:Sia-UI
 l:jsNetMonitor
-l:DeepAI
 l:Bridge
 l:Hiraku_Setup_Manager
 l:Muse_Desktop
@@ -2378,6 +2378,7 @@ l:ideaMaker
 l:Little_Planet
 l:Homematic-Manager
 l:HiDPI-Fixer
+l:Beam_Research_Toolkit
 l:paferashare
 l:AI_Shell_Desktop
 l:CaptainRecomp
@@ -2486,7 +2487,6 @@ l:NS2Bench
 l:FinalFantasyMysticQuestSNESRecomp
 l:OSRS_Tools
 l:Siderus_Orion
-l:Beam_Research_Toolkit
 l:EdenText
 l:Universal_Session_Viewer
 l:Open_Markup_Editor
@@ -2637,6 +2637,7 @@ l:Pilothouse
 l:APIWeave
 l:ImapSyncClient
 l:Datcord
+l:Vita3K
 l:RimArcho
 l:Forkline
 l:Quarry
@@ -2762,6 +2763,7 @@ l:Unfour
 l:Aurora_Music
 l:Deviload
 l:Inkscape
+l:DeepAI
 l:stl-sherpa
 l:Patchwork
 l:HATS
@@ -2932,7 +2934,6 @@ l:YouTube_Desktop
 l:Streambert
 l:Mixdog
 l:twitch-wrapper
-l:Seqora
 l:FontBase
 l:Archtoys
 l:NetMode
@@ -3428,6 +3429,7 @@ l:Launchpad
 l:Flippy_Qualitative_Testbench
 l:bootstrap-love2d-project
 l:Servez
+l:Seqora
 l:ImagePlay
 l:attu
 l:Electrum
@@ -3528,7 +3530,6 @@ l:Defile
 l:XenonLive_Launcher
 l:PixelCraft
 l:tastee-ui
-l:Wipzy
 l:gowc-pc
 l:ai-bot-workspace
 l:UDCalc
@@ -3599,6 +3600,7 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
+l:Wipzy
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -3807,7 +3809,6 @@ l:Winboat
 l:ProgViewer
 l:Cultiva
 l:SwitchHosts
-l:Cryptocam_Companion
 l:Claude_Code_Studio
 l:AutoPosterAI
 l:WebObsidian
@@ -4103,7 +4104,6 @@ l:MovieCat
 l:Propel
 l:Freelens
 l:AstraPlay
-l:light-git-client
 l:AlterSend
 l:AbsentMotion
 l:Serial_Studio
@@ -4206,7 +4206,6 @@ l:QuickTwitch
 l:Crocell
 l:Unchained
 l:Brave_Browser
-l:DuoDesk
 l:anclav
 l:Lumela
 l:Godot
@@ -4590,6 +4589,7 @@ l:TaskManagerOG
 l:iPuissance_4D
 l:Repressurizer
 l:sourcegit
+l:Alpine_Client
 l:Mise_Browser
 l:doom-ascii
 l:MQTTCute
@@ -4735,6 +4735,7 @@ l:File_Commander
 l:Deployer
 l:Nobi
 l:Microbot_Launcher
+l:BenTo
 l:Makagiga
 l:Syncthing_Tray
 l:TVALB
@@ -4743,6 +4744,7 @@ l:JSplacement
 l:OCVvid2fulldome.txt
 l:ipe
 l:Kristall
+l:Cryptocam_Companion
 l:Rokkr
 l:Aptakube
 l:Sayonara
@@ -4754,5 +4756,5 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:Alpine_Client
+l:DuoDesk
 l:Crescat
