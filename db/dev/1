@@ -1402,7 +1402,6 @@ l:Canoe
 l:Xyra
 l:GBA_Emulator
 l:TodoBench
-l:Auryo
 l:daggerfall-js-source
 l:NitroAI
 l:CHAMP
@@ -2073,6 +2072,7 @@ l:SynfigStudio
 l:TYSA
 l:Scatter
 l:MacroHard_Todo
+l:Beam_Research_Toolkit
 l:CDPlayer
 l:ARAnyM
 l:SuperNova1
@@ -2583,6 +2583,7 @@ l:Astonischika
 l:Mira
 l:waydroid-helper
 l:xg2-decomp
+l:DeepAI
 l:RIFT_Intel_Fusion_Tool
 l:PacketSender
 l:Project_Carminium
@@ -2788,12 +2789,12 @@ l:Patchwork
 l:HATS
 l:GnuCash
 l:index0-releases
+l:Seqora
 l:AppImagePool
 l:ARStack61850
 l:Varve
 l:Open_Frame_Studio
 l:Picasso
-l:Beam_Research_Toolkit
 l:Tday
 l:zeltrez
 l:document-ai-assistant
@@ -3165,7 +3166,6 @@ l:RyoWallet
 l:xtralab
 l:linuxdeployqt
 l:Cubicle
-l:Seqora
 l:Bitwarden_Connector
 l:Flowie
 l:Tonuino_Toolbox
@@ -3362,7 +3362,6 @@ l:Control_Center
 l:bytepad
 l:tomarigi-desktop
 l:TOST
-l:DeepAI
 l:CitrusMail
 l:OctoShrink
 l:CasterSoundboard
@@ -3529,6 +3528,7 @@ l:PICO_Store_Lab
 l:GlyphVisualizer
 l:postman-gpui
 l:cordlauncher
+l:Cryptocam_Companion
 l:Breader
 l:ZeroNet
 l:Cloaker
@@ -3559,7 +3559,6 @@ l:XenonLive_Launcher
 l:PixelCraft
 l:tastee-ui
 l:gowc-pc
-l:Wipzy
 l:ai-bot-workspace
 l:UDCalc
 l:BibleMultiTheLife
@@ -4124,6 +4123,7 @@ l:VibeShot
 l:autobyteus-workspace
 l:Mineradio_for
 l:open-codesign
+l:Wipzy
 l:TLKRecomp
 l:Elysian_Code
 l:live-plus-plus
@@ -4363,7 +4363,6 @@ l:CodeDen
 l:Hermes_Desktop_Pet
 l:jsPicPuzzler
 l:Slopus
-l:Cryptocam_Companion
 l:kryu-android-sdk-manager
 l:nheko
 l:Espanso.GUI
@@ -4529,7 +4528,6 @@ l:sqlitebrowser
 l:DonutStudio
 l:ZabbLeaf
 l:Make_My_Figure
-l:Alpine_Client
 l:QAddApp
 l:Meiro
 l:GeoShield
@@ -4755,10 +4753,11 @@ l:Sayonara
 l:jsDevCleaner
 l:jsBudbrainCompressor
 l:alan-connect
+l:Alpine_Client
 l:Stello
 l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:Crescat
 l:Markdific
+l:Crescat
