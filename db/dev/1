@@ -2340,7 +2340,6 @@ l:Open_Planner_Studio
 l:Castcut
 l:ImageMagick
 l:Nodus
-l:Beam_Research_Toolkit
 l:ekstre-desktop
 l:Kinodisc
 l:PaperOtter
@@ -2789,12 +2788,12 @@ l:Patchwork
 l:HATS
 l:GnuCash
 l:index0-releases
-l:Seqora
 l:AppImagePool
 l:ARStack61850
 l:Varve
 l:Open_Frame_Studio
 l:Picasso
+l:Beam_Research_Toolkit
 l:Tday
 l:zeltrez
 l:document-ai-assistant
@@ -3166,6 +3165,7 @@ l:RyoWallet
 l:xtralab
 l:linuxdeployqt
 l:Cubicle
+l:Seqora
 l:Bitwarden_Connector
 l:Flowie
 l:Tonuino_Toolbox
@@ -3362,6 +3362,7 @@ l:Control_Center
 l:bytepad
 l:tomarigi-desktop
 l:TOST
+l:DeepAI
 l:CitrusMail
 l:OctoShrink
 l:CasterSoundboard
@@ -3462,7 +3463,6 @@ l:attu
 l:Electrum
 l:MapperoGeotagger
 l:Vitaeum_AC
-l:Cryptocam_Companion
 l:avogadro
 l:Hash-GUI
 l:Mathilda
@@ -4363,6 +4363,7 @@ l:CodeDen
 l:Hermes_Desktop_Pet
 l:jsPicPuzzler
 l:Slopus
+l:Cryptocam_Companion
 l:kryu-android-sdk-manager
 l:nheko
 l:Espanso.GUI
@@ -4424,7 +4425,6 @@ l:LikeTaskManager
 l:MonTally
 l:SpyDE
 l:Glyphr_Studio_Desktop
-l:Alpine_Client
 l:jsonui
 l:FreeShape
 l:Bloodborne_Android_Rebuild_Tool
@@ -4529,6 +4529,7 @@ l:sqlitebrowser
 l:DonutStudio
 l:ZabbLeaf
 l:Make_My_Figure
+l:Alpine_Client
 l:QAddApp
 l:Meiro
 l:GeoShield
@@ -4732,7 +4733,6 @@ l:kiwix-js-pwa
 l:JeTTY
 l:Pathephone
 l:WMap
-l:Asura
 l:CoreRenamer
 l:Media_Trim
 l:O3
@@ -4740,10 +4740,10 @@ l:Chess_Opening_Tool
 l:Ripcord
 l:tagspaces
 l:QTaskWarrior
+l:DuoDesk
 l:Makagiga
 l:Syncthing_Tray
 l:TVALB
-l:DuoDesk
 l:OpenSCAD
 l:JSplacement
 l:OCVvid2fulldome.txt
@@ -4760,6 +4760,5 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:Markdific
 l:Crescat
-l:DeepAI
+l:Markdific
