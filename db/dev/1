@@ -2138,6 +2138,7 @@ l:xiangxuema
 l:Webamp
 l:Media_Hoarder
 l:AstroBurst
+l:Beam_Research_Toolkit
 l:FolderSpan
 l:MQTTProbe
 l:Bifrost-RO
@@ -2441,6 +2442,7 @@ l:SheetBro
 l:rea-colin-mcrae
 l:apollo-patcher
 l:Blender_Config_Manager
+l:Seqora
 l:TorrentPlayer
 l:Kitab
 l:NetworkHelm
@@ -2503,7 +2505,6 @@ l:AI_Gist
 l:Eaon_Desktop
 l:Pairlet
 l:jsChess
-l:Beam_Research_Toolkit
 l:Ounce2NX
 l:pi-agent-dashboard
 l:Tyslin_Studio
@@ -2516,6 +2517,7 @@ l:TransKit_Desktop
 l:todometer
 l:Caesar
 l:Steem_Messenger
+l:DeepAI
 l:Wireboi
 l:NS2Bench
 l:FinalFantasyMysticQuestSNESRecomp
@@ -2975,7 +2977,6 @@ l:YouTube_Desktop
 l:Streambert
 l:Mixdog
 l:twitch-wrapper
-l:DeepAI
 l:FontBase
 l:Archtoys
 l:NetMode
@@ -3383,7 +3384,6 @@ l:nRF_Connect
 l:Control_Center
 l:bytepad
 l:tomarigi-desktop
-l:Seqora
 l:TOST
 l:CitrusMail
 l:OctoShrink
@@ -3655,6 +3655,7 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
+l:Wipzy
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -4044,6 +4045,7 @@ l:Around
 l:chaton
 l:Lyra_Music
 l:ente
+l:Cryptocam_Companion
 l:System-SL
 l:colorstatic-bash
 l:SSHSpan
@@ -4094,7 +4096,6 @@ l:GPUTube
 l:DiffStation
 l:WriterStudio
 l:Moji
-l:Alpine_Client
 l:Seafari
 l:Winds
 l:PREVU
@@ -4299,6 +4300,7 @@ l:Oxbow
 l:ArcadeManager
 l:Astro_Dwarf
 l:formatusb
+l:DuoDesk
 l:Zalos
 l:Stealth_Mission_89
 l:Calypso
@@ -4456,7 +4458,6 @@ l:Kun
 l:YumeShelf
 l:Lorenz
 l:LikeTaskManager
-l:Cryptocam_Companion
 l:MonTally
 l:SpyDE
 l:Glyphr_Studio_Desktop
@@ -4487,6 +4488,7 @@ l:routegen
 l:Jam
 l:SlackBackup
 l:redcolumn
+l:Alpine_Client
 l:mrmd-electron
 l:santacita
 l:Vorynth
@@ -4760,6 +4762,5 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:DuoDesk
 l:Markdific
 l:Crescat
