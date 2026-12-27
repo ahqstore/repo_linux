@@ -1,6 +1,7 @@
 l:Agent_Garrett
 l:Diddy
 l:RTHextion
+l:NotLogi
 l:TokenClock
 l:ColorGenerator
 l:convt
@@ -694,6 +695,7 @@ l:Drawish
 l:Metrik
 l:ALEAPP
 l:Simple-Code-GUI
+l:OpenGTM
 l:PiX
 l:Siderkit_Break
 l:NextDJ
@@ -2138,7 +2140,6 @@ l:xiangxuema
 l:Webamp
 l:Media_Hoarder
 l:AstroBurst
-l:Beam_Research_Toolkit
 l:FolderSpan
 l:MQTTProbe
 l:Bifrost-RO
@@ -2442,7 +2443,6 @@ l:SheetBro
 l:rea-colin-mcrae
 l:apollo-patcher
 l:Blender_Config_Manager
-l:Seqora
 l:TorrentPlayer
 l:Kitab
 l:NetworkHelm
@@ -2511,13 +2511,13 @@ l:Tyslin_Studio
 l:HashVerifier
 l:Cool_Retro_Term
 l:MMapper
+l:APL_TV
 l:Electrum-NMC
 l:leolink
 l:TransKit_Desktop
 l:todometer
 l:Caesar
 l:Steem_Messenger
-l:DeepAI
 l:Wireboi
 l:NS2Bench
 l:FinalFantasyMysticQuestSNESRecomp
@@ -2568,6 +2568,7 @@ l:FSW_Launcher
 l:IngeCAD
 l:Rebost
 l:TermTube
+l:Beam_Research_Toolkit
 l:Silverium---open-source
 l:Kubiki
 l:cubing-cmos
@@ -2685,6 +2686,7 @@ l:ElectrumFair
 l:Pennywise
 l:Smoothy
 l:Gerbil
+l:Export2
 l:linux_czkawka_gui
 l:Wirely
 l:Pomodoro_Logger_Enhanced
@@ -2749,6 +2751,7 @@ l:Qemux
 l:YangDownloader-3.0
 l:artifactize
 l:DragonsCrownProPC
+l:CreaVideoLyrics
 l:SHELF
 l:SimpleX
 l:Onenote
@@ -2888,6 +2891,7 @@ l:ContraRecomp
 l:Trezor_Suite
 l:PromptOptimizer
 l:jsBudbrainsPackOr
+l:Seqora
 l:OpenComic
 l:Eleven
 l:KMCG
@@ -2997,6 +3001,7 @@ l:auralyne
 l:Pulsar
 l:PlayMe
 l:TakeoffCraft
+l:DeepAI
 l:Flashback
 l:IGdm
 l:HappyVibe
@@ -3189,6 +3194,7 @@ l:xtralab
 l:linuxdeployqt
 l:Cubicle
 l:Bitwarden_Connector
+l:NetPanzer
 l:Flowie
 l:Tonuino_Toolbox
 l:LucidSSH
@@ -3410,6 +3416,7 @@ l:Sepio
 l:OurNotes
 l:DashHub
 l:githoard
+l:olw-player
 l:Marrow
 l:miniserve_gui
 l:PiST
@@ -3655,7 +3662,6 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
-l:Wipzy
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -3905,6 +3911,7 @@ l:PS2-ISO-Batch-Renamer-
 l:Race_Track_Visualizer
 l:memry
 l:LibreFastbootFirmwareFlasher
+l:jsBudbrainRackPlayer
 l:MoneyUnderBed-DeskPet
 l:Ferdium
 l:meta-grabber
@@ -3969,6 +3976,7 @@ l:Pensieve
 l:OwnCord
 l:OkBot
 l:NEST_Desktop
+l:Wipzy
 l:Gulden
 l:Song_Maker
 l:Surface3D
@@ -4045,7 +4053,6 @@ l:Around
 l:chaton
 l:Lyra_Music
 l:ente
-l:Cryptocam_Companion
 l:System-SL
 l:colorstatic-bash
 l:SSHSpan
@@ -4128,6 +4135,7 @@ l:BSV-Desktop
 l:Token_Dashboard
 l:Agentrix
 l:Harnss
+l:Alpine_Client
 l:CLASP
 l:ipodrocks-js
 l:Puzzle-Moppet
@@ -4158,6 +4166,7 @@ l:Mineradio_for
 l:open-codesign
 l:TLKRecomp
 l:Elysian_Code
+l:Switchyard
 l:live-plus-plus
 l:Snakie
 l:NetSonar
@@ -4218,6 +4227,7 @@ l:SlideCraft
 l:Lore
 l:Volyx_Lens
 l:MikroTitan
+l:PeaZip
 l:PurinBox
 l:Repot
 l:Etcher
@@ -4300,7 +4310,6 @@ l:Oxbow
 l:ArcadeManager
 l:Astro_Dwarf
 l:formatusb
-l:DuoDesk
 l:Zalos
 l:Stealth_Mission_89
 l:Calypso
@@ -4415,6 +4424,7 @@ l:VE_Foundry_Client
 l:Papilot
 l:DeepTags
 l:loki
+l:Context_Garden
 l:chimera-agent
 l:ClaudeLens
 l:XPEViewer
@@ -4430,6 +4440,7 @@ l:Jellykit_Desktop
 l:ConstructCAD
 l:SigCurve
 l:DetailCraft
+l:PersonalClaw
 l:dsd-neo
 l:jsBudbrainEqualizer
 l:K-Lens
@@ -4488,7 +4499,6 @@ l:routegen
 l:Jam
 l:SlackBackup
 l:redcolumn
-l:Alpine_Client
 l:mrmd-electron
 l:santacita
 l:Vorynth
@@ -4511,6 +4521,7 @@ l:Harnesst
 l:Beatmap_Backup
 l:Typsastra
 l:plexamp
+l:Cryptocam_Companion
 l:Game_Release_Tracker
 l:BscanFFTwebcam
 l:Canifol
@@ -4641,6 +4652,7 @@ l:Kitestring
 l:simple-s3-uploader
 l:Silo
 l:SmallBASIC
+l:OpenPE
 l:SynthAxis_Slicer
 l:openEHR_Explorer
 l:Puzzle_Moppet
@@ -4728,14 +4740,8 @@ l:mpc-qt
 l:Sidetone
 l:KeyStore_Explorer
 l:Numa
-l:HDRMerge
-l:snake.js
-l:Fiamy
-l:Dualion
-l:RapidHLS
-l:Keibo-MoneyTracker-x86_64
-l:NCSA_Mosaic
 l:Agora
+l:DuoDesk
 l:CoreRenamer
 l:Media_Trim
 l:O3
@@ -4762,5 +4768,5 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:Markdific
 l:Crescat
+l:Markdific
