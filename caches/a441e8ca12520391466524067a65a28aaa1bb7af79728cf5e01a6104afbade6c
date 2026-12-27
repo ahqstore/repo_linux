@@ -1,1 +1,1 @@
-{"time":1798396749,"data":{"x86_64":null,"aarch64":null,"tag_name":"v5.3.0"}}
+{"time":1798414245,"data":{"x86_64":"https://github.com/phuryn/grok-build-vscode/releases/download/v5.3.1/Grok-Build-Desktop-5.3.1-linux-x86_64.AppImage","aarch64":null,"tag_name":"v5.3.1"}}
