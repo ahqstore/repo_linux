@@ -2822,6 +2822,7 @@ l:Unfour
 l:Aurora_Music
 l:Deviload
 l:Inkscape
+l:DeepAI
 l:stl-sherpa
 l:Patchwork
 l:HATS
@@ -2844,6 +2845,7 @@ l:SeriousSamClassic-VK
 l:Cliniface
 l:Loginized
 l:Astroffers
+l:Beam_Research_Toolkit
 l:Alter_Ego_Desktop_Assistant
 l:uvcs-desktop-client
 l:Evermist
@@ -2884,7 +2886,6 @@ l:My_Jira
 l:EMWaver
 l:Fleet
 l:Beyond_All_Reason
-l:DeepAI
 l:AI_Agent_Session_Center
 l:Gitty
 l:Ports_PC
@@ -3184,7 +3185,6 @@ l:CapsuleCraft
 l:Qt_JSON_diff
 l:calibration-rs
 l:Drone_Path
-l:Beam_Research_Toolkit
 l:WeekToDo
 l:PlayOnTV
 l:SigmaSpectra
@@ -3538,6 +3538,7 @@ l:Terndesk
 l:Pile
 l:PDF-Equilibrist
 l:GameHub
+l:Cryptocam_Companion
 l:Exile_Loom
 l:Tang_FPGA_Studio
 l:SiliconSneaker
@@ -3560,7 +3561,6 @@ l:FAT_Wallet
 l:Pool
 l:K
 l:converse_desktop
-l:Seqora
 l:RMG
 l:NODAYSIDLE_Cascade
 l:schneidi
@@ -3576,6 +3576,7 @@ l:PICO_Store_Lab
 l:GlyphVisualizer
 l:postman-gpui
 l:cordlauncher
+l:Wipzy
 l:Breader
 l:ZeroNet
 l:Cloaker
@@ -3607,7 +3608,6 @@ l:XenonLive_Launcher
 l:PixelCraft
 l:tastee-ui
 l:gowc-pc
-l:Wipzy
 l:ai-bot-workspace
 l:UDCalc
 l:BibleMultiTheLife
@@ -3733,6 +3733,7 @@ l:QmidiCtl
 l:Raml_KQL
 l:BasiliskII
 l:LeAgent
+l:Alpine_Client
 l:GodTerm
 l:VisualLVMRemote.yml
 l:dpcc-harness
@@ -3759,6 +3760,7 @@ l:Scrum-Retroboard
 l:Sentry_Drive
 l:DevCleaner
 l:Tesserin-pro
+l:DuoDesk
 l:Tauridium
 l:ZY_Player
 l:IE_Recomp
@@ -3797,7 +3799,6 @@ l:Paper
 l:Chess_Auto_Prep
 l:AYA
 l:HSync
-l:Alpine_Client
 l:GWeatherRouting
 l:SubnetDesk
 l:Dawsha
@@ -3808,7 +3809,6 @@ l:Invoice-Generator
 l:Atomic_Bomberman
 l:Cate-Desktop
 l:CodexManager
-l:DuoDesk
 l:patrimonio
 l:sequence-arch-tool
 l:PC6001VX
@@ -4128,6 +4128,7 @@ l:Moji
 l:Seafari
 l:Winds
 l:PREVU
+l:Seqora
 l:pawse-music
 l:C-evo
 l:MuseScore
@@ -4737,6 +4738,7 @@ l:RigRoom
 l:QaterialHotReload
 l:PIA
 l:Mages
+l:Tonnet_Browser
 l:Hypnos
 l:Heroic
 l:Agora
@@ -4748,7 +4750,6 @@ l:Ripcord
 l:tagspaces
 l:QTaskWarrior
 l:Makagiga
-l:Cryptocam_Companion
 l:Syncthing_Tray
 l:TVALB
 l:OpenSCAD
