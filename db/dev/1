@@ -384,6 +384,7 @@ l:ModelCraft
 l:Kibo
 l:Nine
 l:dojo-learn
+l:Cuevivo
 l:OpenSnap
 l:Data_Plotter
 l:ConsoleWorkbench
@@ -1380,6 +1381,7 @@ l:One-Click_Coding_Agent
 l:Haarness
 l:NanoVault
 l:Dory
+l:ScienceCraft
 l:pocketnet.gui
 l:TetaNES
 l:Digitales_Klassenzimmer
@@ -1596,6 +1598,7 @@ l:Pawse
 l:Minecraft_Pi_Reborn_Client
 l:arqN64
 l:Dust3D
+l:WhatsDesk
 l:Pneuma_Skills
 l:Tomrade
 l:NodebookMD
@@ -2810,6 +2813,7 @@ l:Flota
 l:Genesis
 l:QuickRedis
 l:Worklyn
+l:Beam_Research_Toolkit
 l:CPod
 l:Qtraktor
 l:WFHelper
@@ -2853,7 +2857,6 @@ l:Patchwork
 l:HATS
 l:GnuCash
 l:index0-releases
-l:Beam_Research_Toolkit
 l:AppImagePool
 l:ARStack61850
 l:Varve
@@ -3040,7 +3043,6 @@ l:CaretFlow
 l:Orfeo
 l:auralyne
 l:Pulsar
-l:Seqora
 l:PlayMe
 l:TakeoffCraft
 l:Flashback
@@ -3064,6 +3066,7 @@ l:pd200x-control
 l:PikoPixel
 l:tinyclerk
 l:Atomic_Agent
+l:DeepAI
 l:Etude
 l:CogineBot
 l:YNOdesktop
@@ -3453,6 +3456,7 @@ l:LibrePCB
 l:Liney
 l:NoteConnection
 l:MesenOrion
+l:Seqora
 l:Video_Cut
 l:PredatorVPN
 l:MultiworldGG
@@ -3495,7 +3499,6 @@ l:Ciel_Web
 l:MarkMello
 l:Nexis
 l:SpamBuster
-l:DeepAI
 l:ArtMoon
 l:jsSodoku
 l:CircuitBlocks
@@ -3613,6 +3616,7 @@ l:PICO_Store_Lab
 l:GlyphVisualizer
 l:postman-gpui
 l:cordlauncher
+l:Wipzy
 l:Breader
 l:ZeroNet
 l:Cloaker
@@ -3656,7 +3660,6 @@ l:Numera_Video_Sub_Finder
 l:ngrev
 l:Open_Terminal
 l:MetroFuse
-l:Wipzy
 l:Algorand_Studio
 l:wirely-.github.io
 l:Altitude
@@ -4017,6 +4020,7 @@ l:lumi
 l:Whalebird
 l:Malhound
 l:Nirvana_Desktop
+l:SculptForge
 l:GitHuttBr
 l:DonutRadio
 l:Knowte
@@ -4055,10 +4059,12 @@ l:Crannia
 l:Lagrange
 l:SmeggTuner
 l:Zlack
+l:Alpine_Client
 l:pi-fategui
 l:JFXChess
 l:EasyShell
 l:elcalc
+l:DuoDesk
 l:Ruston_Mail
 l:zmd-charge-plus
 l:Kino
@@ -4173,7 +4179,6 @@ l:PREVU
 l:pawse-music
 l:C-evo
 l:MuseScore
-l:Alpine_Client
 l:Vibe_Pet
 l:readm3
 l:Treeix
@@ -4295,6 +4300,7 @@ l:MikroTitan
 l:PeaZip
 l:PurinBox
 l:Repot
+l:Cryptocam_Companion
 l:Etcher
 l:Electron_Cash
 l:MiniTune
@@ -4456,7 +4462,6 @@ l:Reframe
 l:gerbv
 l:Barcode-to-PC-server
 l:Magnolia
-l:Cryptocam_Companion
 l:Mesh_UI
 l:Local_Browser
 l:mpz
@@ -4646,6 +4651,7 @@ l:sqlitebrowser
 l:DonutStudio
 l:ZabbLeaf
 l:Make_My_Figure
+l:BeatBoss
 l:QAddApp
 l:Meiro
 l:GeoShield
@@ -4728,9 +4734,6 @@ l:openEHR_Explorer
 l:Puzzle_Moppet
 l:Polymerium
 l:Stellarium
-l:pi-gui
-l:ThreadLens
-l:Zylra
 l:Sheafwriter
 l:TaskManagerOG
 l:iPuissance_4D
@@ -4740,7 +4743,6 @@ l:Revisionary
 l:Ferry
 l:Hypnos
 l:Heroic
-l:DuoDesk
 l:Agora
 l:CoreRenamer
 l:Media_Trim
@@ -4768,5 +4770,5 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:Crescat
 l:Markdific
+l:Crescat
