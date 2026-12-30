@@ -54,6 +54,7 @@ l:TractEdit
 l:SWC-Minecraft-Launcher
 l:Filey
 l:Skali
+l:Toa
 l:Figma
 l:WSHawk
 l:Vellium
@@ -90,6 +91,7 @@ l:KlausVibe
 l:excalidraw-desktop
 l:Tellie
 l:Yukari
+l:Layered
 l:Firefox_Beta
 l:SSH-MITM
 l:Orbital_X
@@ -193,6 +195,7 @@ l:xrevive
 l:RondoRecomp
 l:Subway_Surfers
 l:Katvan
+l:nudlr
 l:Clawdmeter
 l:Agents
 l:UniSSH
@@ -364,6 +367,7 @@ l:Robota
 l:GitChef
 l:Clipmer
 l:Vease
+l:Ovenbird
 l:Mumble
 l:OpenKara
 l:RestifEye
@@ -526,6 +530,7 @@ l:Emc2
 l:WAllie
 l:VNote
 l:Homeport
+l:xray-olr-patches
 l:KADE
 l:DABstar
 l:SplatCraft
@@ -1027,6 +1032,7 @@ l:Meguri
 l:FrameFlow
 l:oh-dsh
 l:RapidRAW
+l:ByteTrim
 l:VibeHub
 l:OpenSSH_GUI
 l:Vyact
@@ -1144,6 +1150,7 @@ l:Copilot-API
 l:QOwnNotes
 l:Minions
 l:ClementineRemote
+l:Semper
 l:brainproxy
 l:ScreenArc
 l:CIAA_Suite
@@ -1158,6 +1165,7 @@ l:UltraDive
 l:Spanright_Calibrate
 l:GPUpad
 l:Aladdin_Collection
+l:Mailboat
 l:PrixumLauncher
 l:FFUI
 l:MazeSolver
@@ -1681,6 +1689,7 @@ l:Chiral-FTP
 l:Terrascope
 l:audex-player
 l:MusePi
+l:AudioRelaySharp
 l:Alpaka_Desktop
 l:Jarvis
 l:NiLLM
@@ -1823,9 +1832,11 @@ l:qpdf
 l:Oryxis
 l:wetype-ime
 l:sidplaywx
+l:Cromaleta
 l:vuerd
 l:foxfolio
 l:Pathio
+l:nx2upload
 l:Clipaste
 l:Periskopos
 l:Twitch_Retold
@@ -1849,6 +1860,8 @@ l:LeanStudio
 l:Kitty
 l:Orchbee
 l:TileSmith
+l:GL-Player-Official
+l:Outro
 l:wikiLYNX
 l:Woohoo_Flight_School
 l:VKN
@@ -1857,6 +1870,7 @@ l:Agent_Campus
 l:Apache_NetBeans
 l:Surge
 l:Nightjar
+l:W3Proj_Studio
 l:Vaultite
 l:InferencePort_AI
 l:Noble_Archimedes
@@ -1955,6 +1969,7 @@ l:Miqaat
 l:PopDroidCam
 l:Shiny_Egg
 l:Kute
+l:The_Found_Expedition
 l:MerakCode
 l:Paranoia
 l:ResearcherOS
@@ -2055,6 +2070,7 @@ l:Prism
 l:Friday
 l:qrl-wallet
 l:Open-Typer
+l:ultrastar_pitch
 l:marktext
 l:perms-desktop
 l:Gaphor
@@ -2405,6 +2421,7 @@ l:Phoneboard
 l:Vibe_Typer
 l:Wukong
 l:Kdevelop
+l:ComfyPDF
 l:Vivi
 l:RetroShare
 l:KryPolybot
@@ -2501,12 +2518,14 @@ l:core
 l:DeadGame-2048
 l:FlacCompagnon
 l:Beluga
+l:Beam_Research_Toolkit
 l:yourLyrics
 l:kickstartfx
 l:MDZip_Studio
 l:OpenMathpix
 l:raven-nest
 l:Ettin_Edit
+l:TeleBento
 l:ChatMCP
 l:claudget
 l:StormDesk
@@ -2656,6 +2675,7 @@ l:Kiyeovo
 l:DataBeam
 l:local-upscale
 l:OpenEmux
+l:FormPublisher
 l:Password_Manager
 l:quick-share
 l:tubCloud
@@ -2663,6 +2683,7 @@ l:Anime_Cursor
 l:Kucedr
 l:Rakazo
 l:Alduin
+l:DeepAI
 l:jsMahjong
 l:enUi
 l:SimpleInstaBot
@@ -2813,7 +2834,6 @@ l:Flota
 l:Genesis
 l:QuickRedis
 l:Worklyn
-l:Beam_Research_Toolkit
 l:CPod
 l:Qtraktor
 l:WFHelper
@@ -3048,6 +3068,7 @@ l:TakeoffCraft
 l:Flashback
 l:IGdm
 l:HappyVibe
+l:Cortana_Electron
 l:Whisper_Transcriber_Suite
 l:Bramble
 l:powder_toy
@@ -3066,7 +3087,6 @@ l:pd200x-control
 l:PikoPixel
 l:tinyclerk
 l:Atomic_Agent
-l:DeepAI
 l:Etude
 l:CogineBot
 l:YNOdesktop
@@ -3243,6 +3263,7 @@ l:Cubicle
 l:Bitwarden_Connector
 l:NetPanzer
 l:Flowie
+l:Seqora
 l:Tonuino_Toolbox
 l:LucidSSH
 l:Ploq
@@ -3252,6 +3273,7 @@ l:agentglass
 l:feebas
 l:jsFluffel
 l:FreeLaserCut
+l:EvoNet_Desktop
 l:magN64
 l:FlightGear
 l:Lite
@@ -3308,6 +3330,7 @@ l:drig-race-driver
 l:CyberKoala_Calls
 l:Ton_of_Able
 l:TweakSophia
+l:Red_Wings
 l:Kapture
 l:Harness_Relay
 l:Luffy_Create
@@ -3338,6 +3361,7 @@ l:Gitust
 l:Twinverse
 l:SkinsTrackr
 l:LiberTEM
+l:Yapdeck
 l:Hatoba
 l:Nocsif_Firmware
 l:SteamCAD
@@ -3456,7 +3480,6 @@ l:LibrePCB
 l:Liney
 l:NoteConnection
 l:MesenOrion
-l:Seqora
 l:Video_Cut
 l:PredatorVPN
 l:MultiworldGG
@@ -3591,6 +3614,7 @@ l:SpectralFilmLUT
 l:etichetta
 l:Scribus
 l:biowatch
+l:plumari
 l:Boofer
 l:CrossMobile
 l:FriendlyTerminal
@@ -3611,12 +3635,12 @@ l:SealedLore
 l:boardown
 l:Sei
 l:LibreMines
+l:tokyo_xtreme_racer_drift_2
 l:Open_Model_Viewer
 l:PICO_Store_Lab
 l:GlyphVisualizer
 l:postman-gpui
 l:cordlauncher
-l:Wipzy
 l:Breader
 l:ZeroNet
 l:Cloaker
@@ -3625,6 +3649,7 @@ l:Agaric
 l:Aphelion_Wallet
 l:biblioteca-traducciones
 l:CloudVoyager
+l:Uncharted-Multiplayer-on-PC
 l:devo
 l:Pelusica
 l:meshtastic-plus
@@ -3982,6 +4007,7 @@ l:Pond
 l:Stream_Deck_Emulator
 l:android-messages-desktop
 l:MailX
+l:Resona_Studio
 l:HexoClient
 l:Marky
 l:Vizier
@@ -4042,6 +4068,7 @@ l:NEST_Desktop
 l:Gulden
 l:Song_Maker
 l:Surface3D
+l:luducat
 l:DBPTK_Desktop
 l:Mojo_Voice
 l:PS5_REBORN
@@ -4051,6 +4078,7 @@ l:WP_Sites_HQ
 l:vibeconf
 l:PhotosBackup_desktop
 l:Notion_Electron
+l:DuoDesk
 l:XCX_Recomp
 l:myCeloJs
 l:neovim
@@ -4059,12 +4087,10 @@ l:Crannia
 l:Lagrange
 l:SmeggTuner
 l:Zlack
-l:Alpine_Client
 l:pi-fategui
 l:JFXChess
 l:EasyShell
 l:elcalc
-l:DuoDesk
 l:Ruston_Mail
 l:zmd-charge-plus
 l:Kino
@@ -4076,6 +4102,7 @@ l:revya-desktop
 l:TuxEnc
 l:EnvKey
 l:Rockbot
+l:Lissajous_Phase_Harmonograph
 l:Slippi
 l:de_rclone
 l:ytdlpd
@@ -4234,6 +4261,7 @@ l:VibeShot
 l:autobyteus-workspace
 l:Mineradio_for
 l:open-codesign
+l:Wipzy
 l:TLKRecomp
 l:Elysian_Code
 l:Switchyard
@@ -4262,6 +4290,7 @@ l:igotu2gpx
 l:bdinfo-rs
 l:MagicFountain
 l:Godot_Hub
+l:remaster_havoc
 l:Kcov
 l:Blockheads_PC
 l:DotMorph
@@ -4299,8 +4328,8 @@ l:Volyx_Lens
 l:MikroTitan
 l:PeaZip
 l:PurinBox
+l:UnSynapsed
 l:Repot
-l:Cryptocam_Companion
 l:Etcher
 l:Electron_Cash
 l:MiniTune
@@ -4326,6 +4355,7 @@ l:foxhole-vpn
 l:SuperCelik
 l:PDF_Bunny
 l:Musicalypse
+l:OpenTerm
 l:OpenXcom
 l:Executioner
 l:Metabuli.App
@@ -4388,6 +4418,7 @@ l:Calypso
 l:Smaragd
 l:OVALE
 l:lightning-peach-wallet
+l:Cryptocam_Companion
 l:DRH_Launcher
 l:VibeiDE
 l:FrameWork
@@ -4443,6 +4474,7 @@ l:bookmark-dlp
 l:map-matching-2
 l:Kiro_Crew
 l:AC1Recomp
+l:ezgi
 l:SpelaionDB
 l:Harbor
 l:Sup3rTB
@@ -4617,6 +4649,7 @@ l:Workbench
 l:kanivet-oss
 l:KiTTY-ng
 l:Savvy-MTG-Life-Counter
+l:radium-browser
 l:MyShows_Scrobbler
 l:Textilosaurus
 l:Morph
@@ -4676,6 +4709,7 @@ l:bawkterm
 l:retail
 l:LockRoot
 l:Legio
+l:Lectoscan
 l:landfern
 l:macaco
 l:NetworkClient
@@ -4701,39 +4735,10 @@ l:Drawpile-Server
 l:Glass_Music
 l:Abbon
 l:MegaBasterd
-l:CiteFox
-l:Producer_Player
-l:Flac_Cast
-l:PerMark
-l:Network_Monitor
-l:pixal-releases
-l:O2_Cloud
-l:SVGWall
-l:DriveDeck
 l:PicoLog
-l:Rats_on_The_Boat
-l:Open-Merchant
-l:Gall
-l:Safe_Multisig
-l:Proview
-l:SlimStudio
-l:BAR_Lobby
-l:PGSketch
-l:MooerLooperManager
 l:Aspect
-l:getswell
-l:Cron_Manager
-l:Vitomu
-l:Kitestring
-l:simple-s3-uploader
-l:Silo
-l:SmallBASIC
-l:OpenPE
 l:SynthAxis_Slicer
-l:openEHR_Explorer
 l:Puzzle_Moppet
-l:Polymerium
-l:Stellarium
 l:Sheafwriter
 l:TaskManagerOG
 l:iPuissance_4D
@@ -4770,5 +4775,6 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
+l:Alpine_Client
 l:Markdific
 l:Crescat
