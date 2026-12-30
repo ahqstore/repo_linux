@@ -2518,7 +2518,6 @@ l:core
 l:DeadGame-2048
 l:FlacCompagnon
 l:Beluga
-l:Beam_Research_Toolkit
 l:yourLyrics
 l:kickstartfx
 l:MDZip_Studio
@@ -2683,7 +2682,6 @@ l:Anime_Cursor
 l:Kucedr
 l:Rakazo
 l:Alduin
-l:DeepAI
 l:jsMahjong
 l:enUi
 l:SimpleInstaBot
@@ -2832,6 +2830,7 @@ l:BarkOS
 l:Multron_Download_Manager
 l:Flota
 l:Genesis
+l:Beam_Research_Toolkit
 l:QuickRedis
 l:Worklyn
 l:CPod
@@ -3223,6 +3222,7 @@ l:Lotti
 l:TriCoreDownloader
 l:CoinLackey
 l:Sup
+l:Seqora
 l:Licasa
 l:Tauthy
 l:Tagstoo
@@ -3263,7 +3263,6 @@ l:Cubicle
 l:Bitwarden_Connector
 l:NetPanzer
 l:Flowie
-l:Seqora
 l:Tonuino_Toolbox
 l:LucidSSH
 l:Ploq
@@ -3544,6 +3543,7 @@ l:Pilot_Harness
 l:VideoJaNai
 l:PDF_Scholar
 l:Vibeyard
+l:DeepAI
 l:Qawl
 l:Kodeida
 l:Minetest
@@ -3745,6 +3745,7 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
+l:Wipzy
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -3844,6 +3845,7 @@ l:ComplianceGuard
 l:Files.fm_Sync
 l:Athas
 l:rezonator
+l:Alpine_Client
 l:TranscriptionSuite
 l:TaratorMusic
 l:Booth
@@ -4078,7 +4080,6 @@ l:WP_Sites_HQ
 l:vibeconf
 l:PhotosBackup_desktop
 l:Notion_Electron
-l:DuoDesk
 l:XCX_Recomp
 l:myCeloJs
 l:neovim
@@ -4261,7 +4262,6 @@ l:VibeShot
 l:autobyteus-workspace
 l:Mineradio_for
 l:open-codesign
-l:Wipzy
 l:TLKRecomp
 l:Elysian_Code
 l:Switchyard
@@ -4354,6 +4354,7 @@ l:Orivon_Browser
 l:foxhole-vpn
 l:SuperCelik
 l:PDF_Bunny
+l:Cryptocam_Companion
 l:Musicalypse
 l:OpenTerm
 l:OpenXcom
@@ -4418,7 +4419,6 @@ l:Calypso
 l:Smaragd
 l:OVALE
 l:lightning-peach-wallet
-l:Cryptocam_Companion
 l:DRH_Launcher
 l:VibeiDE
 l:FrameWork
@@ -4557,6 +4557,7 @@ l:Shelfish
 l:streamcapture2
 l:OpenOnyx
 l:Immuch360
+l:DuoDesk
 l:Gorilla_Wallet
 l:everything-imu
 l:QueryCraft
@@ -4734,7 +4735,6 @@ l:Negibox
 l:Drawpile-Server
 l:Glass_Music
 l:Abbon
-l:MegaBasterd
 l:PicoLog
 l:Aspect
 l:SynthAxis_Slicer
@@ -4775,6 +4775,5 @@ l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:Alpine_Client
-l:Markdific
 l:Crescat
+l:Markdific
