@@ -1144,6 +1144,7 @@ l:Corv-GCS
 l:lolPing
 l:MeshInspector
 l:slingshot-animals-recomp
+l:Di-111-synth
 l:GM-Companion
 l:YangDownloader
 l:Copilot-API
@@ -2830,7 +2831,6 @@ l:BarkOS
 l:Multron_Download_Manager
 l:Flota
 l:Genesis
-l:Beam_Research_Toolkit
 l:QuickRedis
 l:Worklyn
 l:CPod
@@ -2870,12 +2870,14 @@ l:Player432Hz-3.0
 l:Unfour
 l:Aurora_Music
 l:Deviload
+l:Beam_Research_Toolkit
 l:Inkscape
 l:stl-sherpa
 l:Patchwork
 l:HATS
 l:GnuCash
 l:index0-releases
+l:DeepAI
 l:AppImagePool
 l:ARStack61850
 l:Varve
@@ -3222,7 +3224,6 @@ l:Lotti
 l:TriCoreDownloader
 l:CoinLackey
 l:Sup
-l:Seqora
 l:Licasa
 l:Tauthy
 l:Tagstoo
@@ -3439,6 +3440,7 @@ l:Desktop_Pet_Launcher
 l:Atermio
 l:OpenWick
 l:git-updater
+l:Seqora
 l:Elpis
 l:YouputDesk
 l:pi-app
@@ -3543,7 +3545,6 @@ l:Pilot_Harness
 l:VideoJaNai
 l:PDF_Scholar
 l:Vibeyard
-l:DeepAI
 l:Qawl
 l:Kodeida
 l:Minetest
@@ -3745,7 +3746,6 @@ l:Daphne
 l:ControlTogether
 l:Kement
 l:Jorvik
-l:Wipzy
 l:Birds_Kitchen
 l:electron-xiami
 l:Elevenpoint
@@ -3774,6 +3774,7 @@ l:caprine
 l:Prismux
 l:ProcSpin
 l:Sliver_GUI
+l:Wipzy
 l:Openterface_QT
 l:Screen_Lens
 l:DeskPanel
@@ -3845,7 +3846,6 @@ l:ComplianceGuard
 l:Files.fm_Sync
 l:Athas
 l:rezonator
-l:Alpine_Client
 l:TranscriptionSuite
 l:TaratorMusic
 l:Booth
@@ -4083,6 +4083,7 @@ l:Notion_Electron
 l:XCX_Recomp
 l:myCeloJs
 l:neovim
+l:Cryptocam_Companion
 l:Parallel-Code
 l:Crannia
 l:Lagrange
@@ -4354,7 +4355,6 @@ l:Orivon_Browser
 l:foxhole-vpn
 l:SuperCelik
 l:PDF_Bunny
-l:Cryptocam_Companion
 l:Musicalypse
 l:OpenTerm
 l:OpenXcom
@@ -4557,7 +4557,6 @@ l:Shelfish
 l:streamcapture2
 l:OpenOnyx
 l:Immuch360
-l:DuoDesk
 l:Gorilla_Wallet
 l:everything-imu
 l:QueryCraft
@@ -4643,6 +4642,7 @@ l:CanvasTTY
 l:armGBA
 l:openairstrike
 l:NoraGO
+l:Alpine_Client
 l:Cogvivo
 l:CopyCraft
 l:denokv-gui-client
@@ -4734,7 +4734,6 @@ l:Flucto
 l:Negibox
 l:Drawpile-Server
 l:Glass_Music
-l:Abbon
 l:PicoLog
 l:Aspect
 l:SynthAxis_Slicer
@@ -4770,10 +4769,11 @@ l:Sayonara
 l:jsDevCleaner
 l:jsBudbrainCompressor
 l:alan-connect
+l:DuoDesk
 l:Stello
 l:YubiKey_Manager
 l:FarmIsFun
 l:Psi+
 l:Bitfighter
-l:Crescat
 l:Markdific
+l:Crescat
