@@ -2245,6 +2245,7 @@ l:CivilCraft
 l:Cogpit
 l:Pybient
 l:SigDigger
+l:Beam_Research_Toolkit
 l:Subtitld
 l:Kryoto_Desktop
 l:OpenMango
@@ -2412,6 +2413,7 @@ l:ImageMagick
 l:Nodus
 l:mcview
 l:ekstre-desktop
+l:Seqora
 l:Kinodisc
 l:PaperOtter
 l:OpenDoctrines
@@ -2870,14 +2872,12 @@ l:Player432Hz-3.0
 l:Unfour
 l:Aurora_Music
 l:Deviload
-l:Beam_Research_Toolkit
 l:Inkscape
 l:stl-sherpa
 l:Patchwork
 l:HATS
 l:GnuCash
 l:index0-releases
-l:DeepAI
 l:AppImagePool
 l:ARStack61850
 l:Varve
@@ -3092,6 +3092,7 @@ l:Etude
 l:CogineBot
 l:YNOdesktop
 l:DustBunny
+l:DeepAI
 l:KarPur
 l:trader
 l:OMP_Desktop
@@ -3440,7 +3441,6 @@ l:Desktop_Pet_Launcher
 l:Atermio
 l:OpenWick
 l:git-updater
-l:Seqora
 l:Elpis
 l:YouputDesk
 l:pi-app
@@ -3774,7 +3774,6 @@ l:caprine
 l:Prismux
 l:ProcSpin
 l:Sliver_GUI
-l:Wipzy
 l:Openterface_QT
 l:Screen_Lens
 l:DeskPanel
@@ -4033,6 +4032,7 @@ l:ZeroQuota
 l:Field_Notes
 l:Cafe_Code
 l:React2Shell_Toolbox
+l:DuoDesk
 l:Pinta
 l:TorReaderPDF
 l:CubicleCrew
@@ -4080,10 +4080,10 @@ l:WP_Sites_HQ
 l:vibeconf
 l:PhotosBackup_desktop
 l:Notion_Electron
+l:Cryptocam_Companion
 l:XCX_Recomp
 l:myCeloJs
 l:neovim
-l:Cryptocam_Companion
 l:Parallel-Code
 l:Crannia
 l:Lagrange
@@ -4350,6 +4350,7 @@ l:PatchForge
 l:Magnolie-Organizer
 l:Ruum
 l:ImageMosaicWall
+l:Wipzy
 l:NSD3Recomp
 l:Orivon_Browser
 l:foxhole-vpn
@@ -4642,7 +4643,6 @@ l:CanvasTTY
 l:armGBA
 l:openairstrike
 l:NoraGO
-l:Alpine_Client
 l:Cogvivo
 l:CopyCraft
 l:denokv-gui-client
@@ -4683,6 +4683,7 @@ l:Kiibohd_Configurator
 l:ReVC-PSP-DX
 l:sqlitebrowser
 l:DonutStudio
+l:Alpine_Client
 l:ZabbLeaf
 l:Make_My_Figure
 l:BeatBoss
@@ -4769,7 +4770,6 @@ l:Sayonara
 l:jsDevCleaner
 l:jsBudbrainCompressor
 l:alan-connect
-l:DuoDesk
 l:Stello
 l:YubiKey_Manager
 l:FarmIsFun
