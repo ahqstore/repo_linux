@@ -1,1 +1,1 @@
-{"time":1798724634,"data":{"x86_64":null,"aarch64":null,"tag_name":"auralyne-release-0.3.1"}}
+{"time":1798751518,"data":{"x86_64":"https://github.com/auralyne/auralyne/releases/download/auralyne-release-0.3.2/auralyne_0.3.2_amd64.AppImage","aarch64":"https://github.com/auralyne/auralyne/releases/download/auralyne-release-0.3.2/auralyne_0.3.2_aarch64.AppImage","tag_name":"auralyne-release-0.3.2"}}
