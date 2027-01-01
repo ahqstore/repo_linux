@@ -1,1 +1,1 @@
-{"time":1798800347,"data":{"x86_64":null,"aarch64":null,"tag_name":"windows-CI-10"}}
+{"time":1798830363,"data":{"x86_64":"https://github.com/ttdm/Symphonium/releases/download/v1.1.0/Symphonium-linux-x86_64.AppImage","aarch64":null,"tag_name":"v1.1.0"}}
