@@ -2647,7 +2647,6 @@ l:Gall
 l:ToastWallet
 l:Sparks_of_Hope_Revamped
 l:Pingendo
-l:AMuseic
 l:Concat
 l:HDRView
 l:Relief_Forge
@@ -2714,6 +2713,7 @@ l:open-hf-2800
 l:Extreme.InfiniTV
 l:Ardia
 l:Water
+l:Alpine_Client
 l:flipflop
 l:Zune_Explorer
 l:HATS
@@ -3093,7 +3093,6 @@ l:NidoOffice
 l:Arma_3_Unix_Launcher
 l:mjml-app
 l:Mukyu_Launcher
-l:Alpine_Client
 l:flare-releases
 l:Stunts_HD
 l:chatvas
@@ -3384,6 +3383,7 @@ l:Markion
 l:melia-app
 l:Qunica
 l:Axe_Electrum
+l:Beam_Research_Toolkit
 l:Open_Nectar
 l:CrossCode_Map_Editor
 l:Bittorium_Wallet
@@ -3549,7 +3549,6 @@ l:JobFoundry
 l:Zeno
 l:Werk
 l:HermesMessenger
-l:Seqora
 l:Nomi_AI
 l:Sayso
 l:KOTOR_Reforged
@@ -3687,7 +3686,7 @@ l:Legio
 l:KizamuBeam
 l:MakroPlus
 l:PanePilot
-l:Beam_Research_Toolkit
+l:Cryptocam_Companion
 l:SimpleNotes
 l:OpenConverter
 l:Phi2ray
@@ -4461,7 +4460,6 @@ l:Ravenswatch_Mod_Manager
 l:InventCraft
 l:Cogvivo
 l:smrpg-recompiled
-l:Cryptocam_Companion
 l:NullChat
 l:FontForge
 l:FlatCAM_EVO
@@ -4674,6 +4672,7 @@ l:LHSync
 l:Apparition
 l:Myanmar.Glyph.Studio
 l:Bytescape
+l:Seqora
 l:TraceScope
 l:vuerd
 l:Multistream
@@ -4692,7 +4691,6 @@ l:EncryptPad
 l:WhatsApp_MCP_Server
 l:D2RLoader
 l:ZenPod
-l:PsyTags
 l:iKoch
 l:Kotatogram_Desktop
 l:Immich-Go_GUI
@@ -4701,7 +4699,9 @@ l:PhotoQuick
 l:Updainium
 l:ScreenArc
 l:paperflow
+l:TreeSheets
 l:RawTherapee
+l:Markdific
 l:quick-share
 l:XnViewMP
 l:Standard_Notes
@@ -4711,7 +4711,6 @@ l:Visual_Define-XML_Editor
 l:Laber
 l:CoreStats
 l:Gaia_Sky
-l:Markdific
 l:jsGasKostenRechner
 l:MailMover
 l:cric
@@ -4753,5 +4752,5 @@ l:MapperoGeotagger
 l:CoCoMusic
 l:DuoDesk
 l:Wipzy
-l:DeepAI
 l:Crescat
+l:DeepAI
