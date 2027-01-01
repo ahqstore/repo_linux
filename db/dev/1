@@ -105,8 +105,10 @@ l:OpenCloud_Desktop
 l:han-notes
 l:Country-Box
 l:OnAir_SDR
+l:Mira_Terminal
 l:Pandia
 l:VE_Foundry_Client
+l:KomaBot
 l:BotArk
 l:SessionForge
 l:FjordLauncher
@@ -160,6 +162,7 @@ l:VSL
 l:CoreHunt
 l:LayoutCraft
 l:GitHuttBr
+l:Elephicon
 l:AI_Command_Center
 l:PolkaKey
 l:VelaShell
@@ -199,7 +202,6 @@ l:Qemux
 l:RemoteKu
 l:OpenChamber
 l:WhereDidMyStorageGo
-l:OpenAudible
 l:TeXada
 l:AppuBot
 l:Metroid_Dread_Recomp
@@ -404,6 +406,7 @@ l:Termoso
 l:Tuvora
 l:Lentigram
 l:Tikkocampus
+l:totk-sw2-recomp
 l:RustDLNA
 l:K-Shell
 l:bakasub
@@ -496,6 +499,7 @@ l:Chiral-FTP
 l:sbe
 l:gamepad-io
 l:Hexinator
+l:GreenCam
 l:xDelta3_Cross_Gui
 l:SavvyCAN
 l:SubCast
@@ -637,6 +641,7 @@ l:Bloodborne_Android_Rebuild_Tool
 l:Zelda-OOT-Port
 l:T3-Remix
 l:Ploq
+l:MAGI
 l:TTYDRecomp
 l:desktop
 l:claude-devtools
@@ -675,6 +680,7 @@ l:NanoPrint
 l:tc
 l:psx-vagrant-story
 l:PluginBlueprint
+l:Hero_s_Tail_Recompiled
 l:Cryptr
 l:Mechvibes
 l:Pomodoro_Logger_Enhanced
@@ -848,6 +854,7 @@ l:lanes
 l:MahoDown
 l:Dig_Dug_native
 l:OpenTerm5
+l:RCT_Power_Control
 l:OurPrompt
 l:Puffin
 l:Scintillator
@@ -985,6 +992,7 @@ l:Pragma
 l:Stargate_Command
 l:laravel-kit
 l:ComplianceGuard
+l:CrawlCraft
 l:KeyManager
 l:Poddr
 l:eNoseAnnotator
@@ -1305,6 +1313,7 @@ l:TennoWorth
 l:FreeCAD2
 l:Typsastra
 l:deepiri-emotion
+l:OpenRCT
 l:LocalHeart
 l:PanWriter
 l:Todoist
@@ -1349,6 +1358,7 @@ l:Lyra_Music
 l:OCPQ
 l:CP2130_Commander
 l:Jellykit_Desktop
+l:QM-Transform
 l:vibeconf
 l:Ruum
 l:DVD_Forge
@@ -1363,6 +1373,7 @@ l:Emacs
 l:Pawse
 l:Scrcpy.GUI
 l:Jan
+l:OneSort
 l:Frink
 l:Mailboat
 l:DayApp
@@ -1394,6 +1405,7 @@ l:Qurioso
 l:claude-swarm
 l:Mango
 l:OpenRA
+l:Lycosa
 l:SoundTube
 l:Robota
 l:PS5-USB-Formatierer
@@ -1568,6 +1580,7 @@ l:ZabbLeaf
 l:unsloth
 l:FreeTunnel
 l:SOLIDSO
+l:9Hub
 l:school-sections
 l:Invoice-Generator
 l:iota1k
@@ -1790,6 +1803,7 @@ l:local-upscale
 l:SeriousSamClassic-VK
 l:AQW_Lodestar
 l:Anime_Cursor
+l:Rose_Garden
 l:PaperReader
 l:Fjord
 l:Thunderbird_Beta
@@ -1976,6 +1990,7 @@ l:Mirroid
 l:Digisensus_Recorder
 l:Otis
 l:AWS_SSM_Manager
+l:EarthBoundBeginningsSNESRecomp
 l:NiceVault
 l:VRCD
 l:Serika_Code
@@ -1993,6 +2008,7 @@ l:MemoSync
 l:XC2_Recomp
 l:QCalc
 l:XClicker
+l:Subspace
 l:ADOSMissionControlGCS
 l:wLib
 l:OpenBurn
@@ -2195,6 +2211,7 @@ l:Bango
 l:CoreGarage
 l:MazeSolver
 l:Kiibohd_Configurator
+l:Automatio
 l:pz-mod-manager
 l:oh-dsh
 l:6502-EMULATOR
@@ -2231,6 +2248,7 @@ l:Alien_RPG
 l:TweakSophia
 l:Postgly
 l:Simple_Notes_Desktop
+l:psx-crash
 l:Nevermore
 l:MhlFileVerify
 l:whatsie
@@ -2328,6 +2346,7 @@ l:Git_City
 l:lnxngfmsdm
 l:MuWire
 l:Aktar
+l:Xenon2-Enhanced-Recomp
 l:ONLYOFFICE
 l:RayTeX
 l:Playhead
@@ -2384,6 +2403,7 @@ l:nan-desktop
 l:Open_Frame_Studio
 l:ReSettlered2
 l:mimi
+l:Zenshi
 l:Infection_Monkey
 l:OpenBone
 l:Culprit_SQL_Studio
@@ -2474,6 +2494,7 @@ l:Beatconnect_Client
 l:talk-electron
 l:GitQlient
 l:DSPi_Console
+l:KiteSpaces
 l:saphyr
 l:orca-imboss
 l:SupraFit
@@ -2838,6 +2859,7 @@ l:FSAE-Recomp
 l:GuidedReel
 l:arqPSX
 l:OpenDoctrines
+l:Nevumi
 l:DeepVibe
 l:Running-Dinner-Tool
 l:OnAir
@@ -2850,6 +2872,7 @@ l:NumDeck
 l:Numa
 l:Leafdesk
 l:jsBudbrainQuasarion
+l:SayType
 l:Apache_NetBeans
 l:camber
 l:PDF4QT
@@ -2876,6 +2899,7 @@ l:dcat
 l:VibeSuperTonic
 l:ironwail
 l:Jotter
+l:Alpine_Client
 l:Portkeeper
 l:Open_Stomp_Manager
 l:Link705
@@ -3080,11 +3104,13 @@ l:DevCleaner
 l:dsd-neo
 l:Kubermeister
 l:RimArcho
+l:Finoinc
 l:PushFPS
 l:Sukoon
 l:MellowPlayer
 l:Flac_Cast
 l:Kwesi
+l:psx-crash-team-racing
 l:OpenCraft
 l:doom-ascii
 l:Wispr_Flow
@@ -3141,6 +3167,7 @@ l:BingWallpaperLib
 l:McPodcast
 l:EnvKey
 l:Fate_UI
+l:VectorEvolved
 l:SerialPlot
 l:My-Honda-Plus-for-desktop
 l:POM2
@@ -3214,6 +3241,7 @@ l:SlopAMP
 l:ImgConvert
 l:WebObsidian
 l:Agent_Inbox
+l:Obsidra
 l:BAR_Lobby
 l:NextDJ
 l:FormLedger
@@ -3304,7 +3332,6 @@ l:feebas
 l:AtCore
 l:FH2MP
 l:Android_Rapid_Transfer
-l:Alpine_Client
 l:biowatch
 l:RPE_Redux
 l:Password_Manager
@@ -3341,6 +3368,7 @@ l:Janice
 l:light-git-client
 l:MyCrypto
 l:baum
+l:Beam_Research_Toolkit
 l:Kite_Pack
 l:Sous_Chef
 l:Voxarium
@@ -3409,6 +3437,7 @@ l:BoltTorrent
 l:core
 l:PI-Desktop
 l:trilium
+l:Super_Mario_World
 l:OpenToonz
 l:Shadow
 l:R36S-Autoinstaller-releases
@@ -3492,9 +3521,11 @@ l:CatherineFullBodyPC
 l:Exile_Loom
 l:formatusb
 l:Nootka
+l:Goldenrod
 l:Waypaper-Engine
 l:Open_Work_Work
 l:ColorYourModel
+l:ApkStudio
 l:Agent_Durbar
 l:NovaPersonalAgent
 l:Aether_HF
@@ -3509,6 +3540,7 @@ l:Repot
 l:Janus
 l:ebloid_desktop
 l:madhav-releases
+l:Qufla
 l:PhotoTeleport
 l:Kite
 l:JobFoundry
@@ -3517,6 +3549,7 @@ l:Werk
 l:HermesMessenger
 l:Nomi_AI
 l:Sayso
+l:KOTOR_Reforged
 l:CAL_Audio_Analyzer
 l:pingviewer
 l:Gnarlyr
@@ -3634,6 +3667,7 @@ l:ksnip
 l:radium-browser
 l:Defile
 l:Discratcher
+l:Seqora
 l:Mirada
 l:timestep
 l:go2tv
@@ -3651,7 +3685,6 @@ l:Legio
 l:KizamuBeam
 l:MakroPlus
 l:PanePilot
-l:Seqora
 l:SimpleNotes
 l:OpenConverter
 l:Phi2ray
@@ -3892,7 +3925,6 @@ l:mrmd-electron
 l:ECOS_Studio
 l:Flashback
 l:MAngbandClient
-l:Beam_Research_Toolkit
 l:xuan
 l:Ports_PC
 l:OrbitPS2Manager
@@ -3918,9 +3950,11 @@ l:OpenDaw
 l:RisuNest
 l:gsubs
 l:Retro-Burner
+l:MultiMuse
 l:13SentinelsAegisRimPC
 l:OrigamiRecomp
 l:Skiller
+l:Cryptocam_Companion
 l:Agent_Pulse
 l:KaizerHUD_Studio
 l:Still
@@ -3966,6 +4000,7 @@ l:Terndesk
 l:Light_Phone_Manager
 l:vidmask
 l:Cafe_Code
+l:omniget
 l:OpenHUD
 l:Wusim
 l:SkeletonGame
@@ -3983,6 +4018,7 @@ l:r2-youloader
 l:VOSK_Dictation
 l:SSX3-recomp
 l:qr-code-generator-desktop
+l:Borne
 l:YouputDesk
 l:Stream_Deck_Emulator
 l:Fastctx
@@ -3997,6 +4033,7 @@ l:QmidiCtl
 l:Meshmill
 l:qikQR
 l:Skrifa
+l:ReSA-PSP-DX
 l:Radix_Wallet
 l:Multi_Codex
 l:PDF-Equilibrist
@@ -4005,6 +4042,7 @@ l:Ressac
 l:Lab_Ledger
 l:wnr
 l:ElectronMail
+l:AirCast
 l:BottleBats
 l:Frozen-Bubble_SDL3
 l:Materialious
@@ -4135,7 +4173,6 @@ l:QCADesigner-E
 l:Iceworks
 l:Deimos
 l:Makagiga
-l:Cryptocam_Companion
 l:Time_Series_Explorer
 l:Postern
 l:Tanzo
@@ -4146,6 +4183,7 @@ l:Snap_Desk
 l:Thunderbird
 l:eDEX-UI
 l:devo
+l:landstrip
 l:linux-intel-undervolt-gui
 l:ClaudeLens
 l:Revisionary
@@ -4155,6 +4193,7 @@ l:rox
 l:BBM-Tube
 l:DBV_Markdown_Reader
 l:jira-timer
+l:AutomataStudio
 l:NCSA_Mosaic
 l:JAB
 l:Easy_SCSModManager
@@ -4355,6 +4394,7 @@ l:PromptOptimizer
 l:Skykeep
 l:Invoiso
 l:eBIRForms
+l:Markdific
 l:gogstash
 l:prismlauncher
 l:Zuse
@@ -4444,6 +4484,7 @@ l:Voice_Key
 l:DropShrink
 l:Context_Hub
 l:grid-apps
+l:GT4_R-Spec
 l:Ascora_ADE
 l:WhisperNib
 l:Spectrum
@@ -4487,6 +4528,7 @@ l:wfweb
 l:ChemThisTry
 l:Astro_Editor
 l:IllusionAgent
+l:ZN_Viewer
 l:Sheafwriter
 l:QElectroTech
 l:HexoClient
@@ -4511,6 +4553,7 @@ l:CallMeClaude
 l:Nagome
 l:Dript
 l:Ultimatter
+l:NestDeck
 l:NativePi
 l:Sentry_Drive
 l:DW5XL_Recomp
@@ -4537,6 +4580,7 @@ l:OpsTrellis
 l:SDRME_SDR-Releases
 l:Hostdeck
 l:PaperOtter
+l:Hooman
 l:GDLauncher
 l:Mapeo
 l:yolo-label-tool
@@ -4657,48 +4701,8 @@ l:ScreenArc
 l:paperflow
 l:TreeSheets
 l:open-codesign
-l:Phoneboard
-l:DomoLens
-l:Floorp
-l:unoffical-sonos-controller-for-linux
-l:SVGWall
-l:FRequest
-l:VapourBox
-l:Rakazo
-l:Drone_Path
-l:Pulse_DNS
-l:FrameFlow
-l:Medal.tv
-l:Caelo
-l:Bible_Song_Pro_Studio
-l:zyfun
-l:Lekis_Music
-l:QUANT
-l:catenary-releases
-l:Xodus_Nexus
-l:Plexo
-l:Resona_Studio
-l:qtrfpowermeter
-l:SWHub
-l:Couchtunes
-l:deckwerk
-l:Pigoune
-l:PillsNative
-l:Orgamnesia
 l:RawTherapee
-l:mandelbulber2
-l:SocketSweep
-l:Simple_Shot
-l:StillSound_Studio
-l:soa-launcher-qt
-l:Kubushka
-l:x-markdown
-l:WallCycle
-l:Soothsayer
-l:SimplEOS
-l:Kibo
 l:quick-share
-l:Markdific
 l:XnViewMP
 l:Standard_Notes
 l:jsChess
@@ -4747,6 +4751,6 @@ l:jsFestiveDesk
 l:MapperoGeotagger
 l:CoCoMusic
 l:DuoDesk
-l:DeepAI
 l:Wipzy
+l:DeepAI
 l:Crescat
