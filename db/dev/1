@@ -99,6 +99,7 @@ l:pi-web-ui
 l:Omapdf
 l:Acestes_Agent
 l:sideswapclient
+l:Bokfri
 l:Qwarks_Awakening
 l:CodeMux
 l:OpenCloud_Desktop
@@ -220,6 +221,7 @@ l:ngPost
 l:Terrako
 l:Another
 l:PopDroidCam
+l:Skitter
 l:cerberus-term
 l:Agentrix
 l:OpenMerge
@@ -314,6 +316,7 @@ l:MrCode
 l:SSHFire
 l:Atech_Atelier
 l:electron-object-builder
+l:Pill
 l:Vivify_Live
 l:ParCAD
 l:reqable-app
@@ -347,6 +350,7 @@ l:NiceDB
 l:tubeless-publik
 l:clorio-desktop
 l:Pane
+l:hideCore
 l:RaiPal
 l:OpenTodoList
 l:uvcs-desktop-client
@@ -383,6 +387,7 @@ l:MotlySCL
 l:Kitab
 l:EmotionalSense-P3
 l:BunnyChen-DailyCost
+l:TunesBack
 l:ubpm
 l:memry
 l:Substrate_IDE
@@ -786,6 +791,7 @@ l:GenieEngine
 l:GPUpad
 l:WhatsApp-Desktop
 l:BluetoothDeviceControl
+l:gStone_WoT_Replay_Player
 l:YT-GO
 l:3s-PokeMMO-Tool
 l:ResumeForge
@@ -855,6 +861,7 @@ l:MahoDown
 l:Dig_Dug_native
 l:OpenTerm5
 l:RCT_Power_Control
+l:Loreweaver_Studio
 l:OurPrompt
 l:Puffin
 l:Scintillator
@@ -875,6 +882,7 @@ l:Tag_Editor
 l:keyrier-json
 l:RITMO_Music_Tracker
 l:Vegha
+l:Paint_Splash
 l:tmuxy
 l:Stud
 l:desktop-application
@@ -1025,6 +1033,7 @@ l:dukto
 l:pi-fategui
 l:drafter
 l:PromptDe
+l:AniParser
 l:Orchestrator
 l:Timeline
 l:FLAC_Verifier
@@ -1250,6 +1259,7 @@ l:TetaNES
 l:Podman
 l:Emc2
 l:PPSSPP
+l:Onebis
 l:Zelda-TOTK-Port
 l:sticker-star-pc
 l:LumaBrowser
@@ -1400,6 +1410,7 @@ l:Bodhi
 l:Battery_Notifier
 l:clippy
 l:Weavit_UI
+l:FreBot
 l:TRIM
 l:Qurioso
 l:claude-swarm
@@ -1512,6 +1523,7 @@ l:Joy2DroidX
 l:CCG_Gateway
 l:Playbox
 l:Cate-Desktop
+l:TinyVoice
 l:Mnemai
 l:Blakecoin
 l:lolPing
@@ -1605,6 +1617,7 @@ l:DM32_Web_CPS_Flasher
 l:Dataset-Editor
 l:Kanon
 l:Arkeyan_Launcher
+l:NoExcuse_Launcher
 l:W3Proj_Studio
 l:ready2rip
 l:YubiKey_Manager
@@ -1612,6 +1625,7 @@ l:Catpasswd_Hash_Extract
 l:The_Found_Expedition
 l:Ciel_Web
 l:AnyMeal
+l:Rekarina
 l:Grimoire
 l:opensynapse
 l:CozyDrive
@@ -1948,6 +1962,7 @@ l:audex-player
 l:EverInst
 l:wsdr-studio
 l:Kindling
+l:LapDoc
 l:ClaudeBot
 l:MySort
 l:adminlr
@@ -2180,6 +2195,7 @@ l:Snap_Prompt
 l:HA-Desktop-Widget
 l:Master_PDF_Editor_5.9.90-x86_64.AppImage
 l:xdesign
+l:Polyphone
 l:Minions
 l:LocalWrap_Electron
 l:Ember
@@ -2284,6 +2300,7 @@ l:Lablee
 l:GlobalPlatform
 l:Ferricone
 l:Winds
+l:gStone_Hardware_Audit
 l:Bridge
 l:dlsite-manager
 l:Codex_App
@@ -2344,6 +2361,7 @@ l:Less3
 l:Volum
 l:Memento
 l:Git_City
+l:ALWAYSWISPR
 l:lnxngfmsdm
 l:MuWire
 l:Aktar
@@ -2373,6 +2391,7 @@ l:p2p-chat
 l:Oryxis
 l:Eaon_Desktop
 l:Cafe.Launcher.Avalonia
+l:Reprimed
 l:Mio_Music
 l:AppGlider
 l:EliteForce-MacOS-Marino
@@ -2422,6 +2441,7 @@ l:Shantae_Recomp
 l:emuze
 l:AstroBurst
 l:AstralOps
+l:Alpine_Client
 l:PyQuark
 l:Hoard
 l:SheetBro
@@ -2713,7 +2733,6 @@ l:open-hf-2800
 l:Extreme.InfiniTV
 l:Ardia
 l:Water
-l:Alpine_Client
 l:flipflop
 l:Zune_Explorer
 l:HATS
@@ -2836,6 +2855,7 @@ l:voyageai-cli
 l:TopoSaic
 l:playyourdamnturn.com
 l:qcut
+l:Cerium
 l:RTHextion
 l:AI_Agent_Session_Center
 l:blubVolley
@@ -2872,6 +2892,7 @@ l:Locademy
 l:FreeVideo
 l:MQ3T
 l:NumDeck
+l:CoD2_Unbound
 l:Numa
 l:Leafdesk
 l:jsBudbrainQuasarion
@@ -3383,7 +3404,6 @@ l:Markion
 l:melia-app
 l:Qunica
 l:Axe_Electrum
-l:Beam_Research_Toolkit
 l:Open_Nectar
 l:CrossCode_Map_Editor
 l:Bittorium_Wallet
@@ -3413,6 +3433,7 @@ l:MultiView
 l:CardMirror
 l:Bitcoin_Safe
 l:Metabuli.App
+l:Beam_Research_Toolkit
 l:KiVi
 l:remWOL-Moonlight
 l:ArcadeManager
@@ -3555,6 +3576,7 @@ l:KOTOR_Reforged
 l:CAL_Audio_Analyzer
 l:pingviewer
 l:Gnarlyr
+l:gStone_Sound_Equaliser
 l:Noyau
 l:Recordly
 l:FactWallet
@@ -3638,6 +3660,7 @@ l:whitelist-bypass-iran
 l:Glassline
 l:Iridium_Wallet
 l:Lorenz
+l:Macroni
 l:CorePaint
 l:ChainX_Signer
 l:ORAG
@@ -3686,7 +3709,6 @@ l:Legio
 l:KizamuBeam
 l:MakroPlus
 l:PanePilot
-l:Cryptocam_Companion
 l:SimpleNotes
 l:OpenConverter
 l:Phi2ray
@@ -3799,6 +3821,7 @@ l:Swift
 l:pgNimbus
 l:XPipe_PTB
 l:everything-imu
+l:Arolia
 l:ProjectMind
 l:Muninn
 l:Karyon
@@ -3934,11 +3957,13 @@ l:PS2-ISO-Batch-Renamer-
 l:Rambox
 l:Amplitude_Soundboard
 l:Termindo
+l:gStone_Sticky_Notes
 l:ai-opensubtitles-desktop-client
 l:BigText
 l:SkyPort
 l:Pokopia_Editor
 l:ThreadLens
+l:Jumping_Take_Off
 l:StickyNotesCanvas
 l:Girru
 l:mockoon
@@ -4422,6 +4447,7 @@ l:Atermio
 l:Suzune
 l:Control_Center
 l:jsBudbrainSoundEditor
+l:Seqora
 l:CourseGrab
 l:dvdisaster
 l:ZCashflow
@@ -4650,6 +4676,7 @@ l:Yardmaster
 l:Vita3K
 l:exhale
 l:CP_Editor
+l:RBWR_Utility
 l:PlayMe
 l:py-words
 l:FreeCrawl_SEO_Tool
@@ -4672,36 +4699,11 @@ l:LHSync
 l:Apparition
 l:Myanmar.Glyph.Studio
 l:Bytescape
-l:Seqora
-l:TraceScope
-l:vuerd
-l:Multistream
-l:unified-communications
 l:jsBudbrainWorld
-l:Radar_RSS
-l:Hokusai_Bench
-l:VirtScreen
-l:ZCode-CE
-l:MMapper
-l:FreeDPI
-l:Wireshark
-l:Keelson
-l:Chat2API-WXS
-l:EncryptPad
-l:WhatsApp_MCP_Server
-l:D2RLoader
-l:ZenPod
-l:iKoch
-l:Kotatogram_Desktop
-l:Immich-Go_GUI
 l:Mudlet
-l:PhotoQuick
-l:Updainium
-l:ScreenArc
-l:paperflow
-l:TreeSheets
-l:RawTherapee
+l:Cryptocam_Companion
 l:Markdific
+l:RawTherapee
 l:quick-share
 l:XnViewMP
 l:Standard_Notes
@@ -4751,6 +4753,7 @@ l:jsFestiveDesk
 l:MapperoGeotagger
 l:CoCoMusic
 l:DuoDesk
+l:PDFDossier
 l:Wipzy
-l:Crescat
 l:DeepAI
+l:Crescat
